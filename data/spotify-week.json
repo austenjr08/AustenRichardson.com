@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-22T05:00:00.000Z",
-  "cursor": "2026-11-28T08:15:31.465Z",
-  "updated": "2026-11-28T17:00:10.909Z",
+  "cursor": "2026-11-28T20:30:42.290Z",
+  "updated": "2026-11-28T22:52:46.777Z",
   "tracks": {
     "34tz0eDhGuFErIuW3q4mPX": {
       "name": "On BS",
@@ -184,8 +184,8 @@
       "artist": "Mac Miller, Ty Dolla $ign",
       "art": "https://i.scdn.co/image/ab67616d00001e022e92f776279eaf45d14a33fd",
       "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
-      "plays": 1,
-      "last": "2026-11-24T02:10:31.523Z"
+      "plays": 2,
+      "last": "2026-11-28T18:19:34.595Z"
     },
     "5w10naLxZ0NwN4NnzzfFQt": {
       "name": "Kills",
@@ -712,8 +712,8 @@
       "artist": "Jeff Buckley",
       "art": "https://i.scdn.co/image/ab67616d00001e02afc2d1d2c8703a10aeded0af",
       "url": "https://open.spotify.com/track/6Jv7kjGkhY2fT4yuBF3aTz",
-      "plays": 1,
-      "last": "2026-11-28T06:51:21.278Z"
+      "plays": 2,
+      "last": "2026-11-28T19:45:07.168Z"
     },
     "10nyNJ6zNy2YVYLrcwLccB": {
       "name": "No Surprises",
@@ -874,6 +874,70 @@
       "url": "https://open.spotify.com/track/4UW4GsTVETXP2mzXfMT2iC",
       "plays": 1,
       "last": "2026-11-28T08:10:59.565Z"
+    },
+    "5WDLRQ3VCdVrKw0njWe5E5": {
+      "name": "Careless Whisper",
+      "artist": "George Michael",
+      "art": "https://i.scdn.co/image/ab67616d00001e02813629baee66b2ec5f90ebee",
+      "url": "https://open.spotify.com/track/5WDLRQ3VCdVrKw0njWe5E5",
+      "plays": 1,
+      "last": "2026-11-28T18:27:22.222Z"
+    },
+    "5jrdCoLpJSvHHorevXBATy": {
+      "name": "Dark Horse",
+      "artist": "Katy Perry, Juicy J",
+      "art": "https://i.scdn.co/image/ab67616d00001e0247f930accd8ac01686401fa2",
+      "url": "https://open.spotify.com/track/5jrdCoLpJSvHHorevXBATy",
+      "plays": 1,
+      "last": "2026-11-28T18:32:33.481Z"
+    },
+    "0RiRZpuVRbi7oqRdSMwhQY": {
+      "name": "Sunflower - Spider-Man: Into the Spider-Verse",
+      "artist": "Post Malone, Swae Lee",
+      "art": "https://i.scdn.co/image/ab67616d00001e029478c87599550dd73bfa7e02",
+      "url": "https://open.spotify.com/track/0RiRZpuVRbi7oqRdSMwhQY",
+      "plays": 1,
+      "last": "2026-11-28T18:36:39.880Z"
+    },
+    "31AOj9sFz2gM0O3hMARRBx": {
+      "name": "Losing My Religion",
+      "artist": "R.E.M.",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e2dd4e821bcc3f70dc0c8ffd",
+      "url": "https://open.spotify.com/track/31AOj9sFz2gM0O3hMARRBx",
+      "plays": 1,
+      "last": "2026-11-28T18:41:08.777Z"
+    },
+    "2bL2gyO6kBdLkNSkxXNh6x": {
+      "name": "Animals",
+      "artist": "Maroon 5",
+      "art": "https://i.scdn.co/image/ab67616d00001e02442b53773d50e1b5369bb16c",
+      "url": "https://open.spotify.com/track/2bL2gyO6kBdLkNSkxXNh6x",
+      "plays": 1,
+      "last": "2026-11-28T18:49:30.915Z"
+    },
+    "2G1tXoGBaEMJ7FKGnkf6ud": {
+      "name": "Wake Up in the Sky",
+      "artist": "Gucci Mane, Bruno Mars, Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e026e4366b5308fd1c5462eb3ab",
+      "url": "https://open.spotify.com/track/2G1tXoGBaEMJ7FKGnkf6ud",
+      "plays": 1,
+      "last": "2026-11-28T18:50:24.081Z"
+    },
+    "703fzperBa4pQsFYAANQZf": {
+      "name": "Have Yourself a Merry Little Christmas (feat. Frank Sinatra)",
+      "artist": "Sol Kaplan, Frank Sinatra",
+      "art": "https://i.scdn.co/image/ab67616d00001e02ab4f1a78198527c0c8e0c8f4",
+      "url": "https://open.spotify.com/track/703fzperBa4pQsFYAANQZf",
+      "plays": 1,
+      "last": "2026-11-28T20:29:21.873Z"
+    },
+    "4tHqQMWSqmL6YjXwsqthDI": {
+      "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "artist": "John Williams",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f497846e25233023ca7cb8b1",
+      "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+      "plays": 1,
+      "last": "2026-11-28T20:30:42.290Z"
     }
   }
 }
