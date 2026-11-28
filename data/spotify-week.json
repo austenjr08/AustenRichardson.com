@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-22T05:00:00.000Z",
-  "cursor": "2026-11-28T08:03:23.271Z",
-  "updated": "2026-11-28T08:07:07.710Z",
+  "cursor": "2026-11-28T08:15:31.465Z",
+  "updated": "2026-11-28T17:00:10.909Z",
   "tracks": {
     "34tz0eDhGuFErIuW3q4mPX": {
       "name": "On BS",
@@ -328,8 +328,8 @@
       "artist": "Kanye West, PARTYNEXTDOOR",
       "art": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2",
       "url": "https://open.spotify.com/track/7vgTNTaEz3CsBZ1N4YQalM",
-      "plays": 1,
-      "last": "2026-11-24T23:56:48.107Z"
+      "plays": 2,
+      "last": "2026-11-28T08:15:31.465Z"
     },
     "0wXjZ7aSrgM2BYZaTNpjdh": {
       "name": "CN TOWER",
@@ -858,6 +858,22 @@
       "url": "https://open.spotify.com/track/7mDTvYD2ieE4Q28XFziMfJ",
       "plays": 1,
       "last": "2026-11-28T08:03:23.271Z"
+    },
+    "0awWj9Wzj375IL5etqa1Dk": {
+      "name": "Die For You",
+      "artist": "The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e028ad8f5243d6534e03b656c8b",
+      "url": "https://open.spotify.com/track/0awWj9Wzj375IL5etqa1Dk",
+      "plays": 1,
+      "last": "2026-11-28T08:07:43.969Z"
+    },
+    "4UW4GsTVETXP2mzXfMT2iC": {
+      "name": "ball w/o you",
+      "artist": "21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cce1ca6942d29857e254043d",
+      "url": "https://open.spotify.com/track/4UW4GsTVETXP2mzXfMT2iC",
+      "plays": 1,
+      "last": "2026-11-28T08:10:59.565Z"
     }
   }
 }
