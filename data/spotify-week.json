@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-22T05:00:00.000Z",
-  "cursor": "2026-11-28T20:30:42.290Z",
-  "updated": "2026-11-28T22:52:46.777Z",
+  "cursor": "2026-11-29T03:34:26.974Z",
+  "updated": "2026-11-29T03:49:38.393Z",
   "tracks": {
     "34tz0eDhGuFErIuW3q4mPX": {
       "name": "On BS",
@@ -936,8 +936,248 @@
       "artist": "John Williams",
       "art": "https://i.scdn.co/image/ab67616d00001e02f497846e25233023ca7cb8b1",
       "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+      "plays": 2,
+      "last": "2026-11-29T00:35:12.518Z"
+    },
+    "2EjXfH91m7f8HiJN1yQg97": {
+      "name": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "art": "https://i.scdn.co/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
       "plays": 1,
-      "last": "2026-11-28T20:30:42.290Z"
+      "last": "2026-11-29T00:16:13.106Z"
+    },
+    "2FRnf9qhLbvw8fu4IBXx78": {
+      "name": "Last Christmas",
+      "artist": "Wham!",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "plays": 1,
+      "last": "2026-11-29T00:21:11.701Z"
+    },
+    "3YZE5qDV7u1ZD1gZc47ZeR": {
+      "name": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bd7d6900edd4d3f7d0f160a1",
+      "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR",
+      "plays": 1,
+      "last": "2026-11-29T00:25:01.797Z"
+    },
+    "2uFaJJtFpPDc5Pa95XzTvg": {
+      "name": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "art": "https://i.scdn.co/image/ab67616d00001e026d88028a85c771f37374c8ea",
+      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+      "plays": 1,
+      "last": "2026-11-29T00:26:59.459Z"
+    },
+    "7vQbuQcyTflfCIOu3Uzzya": {
+      "name": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+      "plays": 1,
+      "last": "2026-11-29T00:29:10.993Z"
+    },
+    "0oPdaY4dXtc3ZsaG17V972": {
+      "name": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "art": "https://i.scdn.co/image/ab67616d00001e02ddf52275ffabcc1151c65cae",
+      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
+      "plays": 1,
+      "last": "2026-11-29T00:32:13.254Z"
+    },
+    "47ohYW8e7dxCYn9qbUMBCI": {
+      "name": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "art": "https://i.scdn.co/image/ab67616d00001e024bd42504ca3569f71af64fc8",
+      "url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
+      "plays": 1,
+      "last": "2026-11-29T00:35:05.434Z"
+    },
+    "2cYqizR4lgvp4Qu6IQ3qGN": {
+      "name": "BUTTERFLY EFFECT",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/2cYqizR4lgvp4Qu6IQ3qGN",
+      "plays": 1,
+      "last": "2026-11-29T00:45:20.119Z"
+    },
+    "0r1Az9a4ReL7dpBvtHjq5A": {
+      "name": "MISS MY DAWG (feat. Drake)",
+      "artist": "Yeat, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e027013f42ca4a4d0965d5ad6c1",
+      "url": "https://open.spotify.com/track/0r1Az9a4ReL7dpBvtHjq5A",
+      "plays": 2,
+      "last": "2026-11-29T02:24:54.042Z"
+    },
+    "1v6NeahKlnhPEMmpQhAwYy": {
+      "name": "Fighting My Demons",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/1v6NeahKlnhPEMmpQhAwYy",
+      "plays": 1,
+      "last": "2026-11-29T02:28:26.742Z"
+    },
+    "1Z9EIP7nkgftNEo2r0eWNg": {
+      "name": "5G",
+      "artist": "HXG",
+      "art": "https://i.scdn.co/image/ab67616d00001e027a41d325876e99007e3a128c",
+      "url": "https://open.spotify.com/track/1Z9EIP7nkgftNEo2r0eWNg",
+      "plays": 1,
+      "last": "2026-11-29T02:31:53.940Z"
+    },
+    "2epSrh6IjiIb2F0O4QLu4b": {
+      "name": "Kryptonite",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/2epSrh6IjiIb2F0O4QLu4b",
+      "plays": 1,
+      "last": "2026-11-29T02:34:41.538Z"
+    },
+    "6O3WfmAQIgnLBGVzZJVS40": {
+      "name": "Talk My Shit",
+      "artist": "BossMan Dlow",
+      "art": "https://i.scdn.co/image/ab67616d00001e028fe24c3289268d8ff4534eb3",
+      "url": "https://open.spotify.com/track/6O3WfmAQIgnLBGVzZJVS40",
+      "plays": 1,
+      "last": "2026-11-29T02:36:26.438Z"
+    },
+    "20oVyPvaVROUvQi0Z9vgWg": {
+      "name": "LOVE HURTS (with Lil Uzi Vert)",
+      "artist": "Destroy Lonely, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02dca2deff544636f1ad1d9d96",
+      "url": "https://open.spotify.com/track/20oVyPvaVROUvQi0Z9vgWg",
+      "plays": 1,
+      "last": "2026-11-29T02:41:01.235Z"
+    },
+    "1xpXnpIpuvzpx9jz15baJF": {
+      "name": "Call Me",
+      "artist": "NAV, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e02000d429a820f8d8501f861ed",
+      "url": "https://open.spotify.com/track/1xpXnpIpuvzpx9jz15baJF",
+      "plays": 1,
+      "last": "2026-11-29T02:44:36.832Z"
+    },
+    "5O9zs6G6RcB6yP1OKwnwiM": {
+      "name": "Choppa Won't Miss (feat. Young Thug)",
+      "artist": "Playboi Carti, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194",
+      "url": "https://open.spotify.com/track/5O9zs6G6RcB6yP1OKwnwiM",
+      "plays": 1,
+      "last": "2026-11-29T02:48:15.327Z"
+    },
+    "1qX0mxg5taLckYXMybNyMb": {
+      "name": "Fuck Up Chos'",
+      "artist": "ohsxnta",
+      "art": "https://i.scdn.co/image/ab67616d00001e02418e5fc369fe02648c31ca48",
+      "url": "https://open.spotify.com/track/1qX0mxg5taLckYXMybNyMb",
+      "plays": 1,
+      "last": "2026-11-29T02:53:29.024Z"
+    },
+    "3OTSZ4ymx10oOtzsKOt4oS": {
+      "name": "Pipe Down (feat. Travis Scott)",
+      "artist": "Young Thug, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e021578bc9b0a7a0fed0636c7b9",
+      "url": "https://open.spotify.com/track/3OTSZ4ymx10oOtzsKOt4oS",
+      "plays": 1,
+      "last": "2026-11-29T02:57:12.395Z"
+    },
+    "4ea9w8c4ROqiZpJVhfBA3m": {
+      "name": "Hot (Remix) [feat. Gunna and Travis Scott]",
+      "artist": "Young Thug, Travis Scott, Gunna",
+      "art": "https://i.scdn.co/image/ab67616d00001e02caca74e1aa8e32cd44bb5c8f",
+      "url": "https://open.spotify.com/track/4ea9w8c4ROqiZpJVhfBA3m",
+      "plays": 1,
+      "last": "2026-11-29T03:01:52.691Z"
+    },
+    "1uJiHxYj2jMgbSTNiuf6zV": {
+      "name": "PB&J (with Ken Carson)",
+      "artist": "HXG, Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e027a41d325876e99007e3a128c",
+      "url": "https://open.spotify.com/track/1uJiHxYj2jMgbSTNiuf6zV",
+      "plays": 1,
+      "last": "2026-11-29T03:04:22.789Z"
+    },
+    "7qdFz1dTJqgdVe6NA4F4DP": {
+      "name": "Beef FloMix",
+      "artist": "Flo Milli",
+      "art": "https://i.scdn.co/image/ab67616d00001e02dda9b4c261703fa8575f73bd",
+      "url": "https://open.spotify.com/track/7qdFz1dTJqgdVe6NA4F4DP",
+      "plays": 1,
+      "last": "2026-11-29T03:06:50.993Z"
+    },
+    "5KE9b4x7Zj2A8XtbkqhqTe": {
+      "name": "Staring At The Sun (feat. SZA)",
+      "artist": "Post Malone, SZA",
+      "art": "https://i.scdn.co/image/ab67616d00001e029478c87599550dd73bfa7e02",
+      "url": "https://open.spotify.com/track/5KE9b4x7Zj2A8XtbkqhqTe",
+      "plays": 1,
+      "last": "2026-11-29T03:09:39.792Z"
+    },
+    "5BbdKBZO0TH0GhfxUfyhL9": {
+      "name": "Freestyle",
+      "artist": "Lil Baby",
+      "art": "https://i.scdn.co/image/ab67616d00001e025067cc9332e2fdc69ea7b7a9",
+      "url": "https://open.spotify.com/track/5BbdKBZO0TH0GhfxUfyhL9",
+      "plays": 1,
+      "last": "2026-11-29T03:12:22.290Z"
+    },
+    "46mT9NR7N9Zf5MolcrBgE3": {
+      "name": "Chrome Heart Tags",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e025267529d83ab73cf102fcbbd",
+      "url": "https://open.spotify.com/track/46mT9NR7N9Zf5MolcrBgE3",
+      "plays": 1,
+      "last": "2026-11-29T03:15:55.587Z"
+    },
+    "1GXj5hng2c7W42ZCwhjxna": {
+      "name": "interlude",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/1GXj5hng2c7W42ZCwhjxna",
+      "plays": 1,
+      "last": "2026-11-29T03:17:24.521Z"
+    },
+    "29TPjc8wxfz4XMn21O7VsZ": {
+      "name": "Sky",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/29TPjc8wxfz4XMn21O7VsZ",
+      "plays": 1,
+      "last": "2026-11-29T03:20:38.185Z"
+    },
+    "1h6kgem1ai8vUgO1rZOwfB": {
+      "name": "I Don't Like",
+      "artist": "Chief Keef, Lil Reese",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/1h6kgem1ai8vUgO1rZOwfB",
+      "plays": 1,
+      "last": "2026-11-29T03:25:32.379Z"
+    },
+    "6zJ68ym0Buv2TpuUu8tw9A": {
+      "name": "HELICOPTER",
+      "artist": "A$AP Rocky",
+      "art": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413",
+      "url": "https://open.spotify.com/track/6zJ68ym0Buv2TpuUu8tw9A",
+      "plays": 1,
+      "last": "2026-11-29T03:28:13.930Z"
+    },
+    "6gWzuZHMKNtjLUsTPHCX10": {
+      "name": "Lo Mein",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02128d95d09561d556c65bc08b",
+      "url": "https://open.spotify.com/track/6gWzuZHMKNtjLUsTPHCX10",
+      "plays": 1,
+      "last": "2026-11-29T03:31:29.721Z"
+    },
+    "4OtrV0qxORlHxndu3AlW9Y": {
+      "name": "Like Lil Mexico",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bbf536c192db2db8dca36e2e",
+      "url": "https://open.spotify.com/track/4OtrV0qxORlHxndu3AlW9Y",
+      "plays": 1,
+      "last": "2026-11-29T03:34:26.974Z"
     }
   }
 }
