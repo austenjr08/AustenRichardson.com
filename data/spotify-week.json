@@ -1,6 +1,47 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-11-29T03:34:26.974Z",
-  "updated": "2026-11-29T13:35:56.407Z",
-  "tracks": {}
+  "cursor": "2026-11-29T20:59:44.125Z",
+  "updated": "2026-11-29T21:51:11.741Z",
+  "tracks": {
+    "1rfofaqEpACxVEHIZBJe6W": {
+      "name": "Havana (feat. Young Thug)",
+      "artist": "Camila Cabello, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02652c9f55dfbf3cfe1800daea",
+      "url": "https://open.spotify.com/track/1rfofaqEpACxVEHIZBJe6W",
+      "plays": 1,
+      "last": "2026-11-29T18:21:29.580Z"
+    },
+    "6Uj2XaahtYXK2WeD7GGwBY": {
+      "name": "Gasoline",
+      "artist": "The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02ade87e5f9c3764f0a1e5df64",
+      "url": "https://open.spotify.com/track/6Uj2XaahtYXK2WeD7GGwBY",
+      "plays": 1,
+      "last": "2026-11-29T18:24:26.734Z"
+    },
+    "0BkvZes677Mcp5WVUQjRxD": {
+      "name": "ZEZE (feat. Travis Scott & Offset)",
+      "artist": "Kodak Black, Offset, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e0286313cadbc8fe0d5d2e70b8c",
+      "url": "https://open.spotify.com/track/0BkvZes677Mcp5WVUQjRxD",
+      "plays": 1,
+      "last": "2026-11-29T19:08:45.352Z"
+    },
+    "6ZoZ4KGIDD23DohdVk0Ybw": {
+      "name": "Wants and Needs (feat. Lil Baby)",
+      "artist": "Drake, Lil Baby",
+      "art": "https://i.scdn.co/image/ab67616d00001e02aeb93e49c14980e947fdda58",
+      "url": "https://open.spotify.com/track/6ZoZ4KGIDD23DohdVk0Ybw",
+      "plays": 1,
+      "last": "2026-11-29T19:10:12.533Z"
+    },
+    "4NeioZ97QrelO02IXj4uYf": {
+      "name": "Monster",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
+      "url": "https://open.spotify.com/track/4NeioZ97QrelO02IXj4uYf",
+      "plays": 2,
+      "last": "2026-11-29T20:59:44.125Z"
+    }
+  }
 }
