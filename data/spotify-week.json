@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-11-29T20:59:44.125Z",
-  "updated": "2026-11-29T21:51:11.741Z",
+  "cursor": "2026-11-30T01:37:35.582Z",
+  "updated": "2026-11-30T03:33:35.831Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -42,6 +42,62 @@
       "url": "https://open.spotify.com/track/4NeioZ97QrelO02IXj4uYf",
       "plays": 2,
       "last": "2026-11-29T20:59:44.125Z"
+    },
+    "4zeHjqkfuIQISyCGHmsCPZ": {
+      "name": "GO2WORK (FEAT. SUMMRS)",
+      "artist": "Yeat, Summrs",
+      "art": "https://i.scdn.co/image/ab67616d00001e0250332d1d23d28482b2a72cdd",
+      "url": "https://open.spotify.com/track/4zeHjqkfuIQISyCGHmsCPZ",
+      "plays": 1,
+      "last": "2026-11-29T21:04:57.842Z"
+    },
+    "1MrsUkWFWkP3DjK9b8E7pR": {
+      "name": "Smoke",
+      "artist": "MPH, Eloise Keeble",
+      "art": "https://i.scdn.co/image/ab67616d00001e027ad9ef75b57196521f4f775d",
+      "url": "https://open.spotify.com/track/1MrsUkWFWkP3DjK9b8E7pR",
+      "plays": 1,
+      "last": "2026-11-30T00:10:42.648Z"
+    },
+    "4Q3N4Ct4zCuIHuZ65E3BD4": {
+      "name": "Tunnel Vision",
+      "artist": "Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e021541a676423805fc68ff3e66",
+      "url": "https://open.spotify.com/track/4Q3N4Ct4zCuIHuZ65E3BD4",
+      "plays": 1,
+      "last": "2026-11-30T00:26:45.440Z"
+    },
+    "5wJAqGjFPUPZVqk1f3k3PO": {
+      "name": "flamethrower",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/5wJAqGjFPUPZVqk1f3k3PO",
+      "plays": 1,
+      "last": "2026-11-30T00:59:28.264Z"
+    },
+    "1bAv1DWUibxCIjAk9SlzRi": {
+      "name": "2024",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026da4ec0bce9baf42436db10a",
+      "url": "https://open.spotify.com/track/1bAv1DWUibxCIjAk9SlzRi",
+      "plays": 1,
+      "last": "2026-11-30T01:02:58.157Z"
+    },
+    "4tMhjP02FRQ0KIUUEJ2oGK": {
+      "name": "DIS 1 GOT IT",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/4tMhjP02FRQ0KIUUEJ2oGK",
+      "plays": 1,
+      "last": "2026-11-30T01:05:02.456Z"
+    },
+    "7DEUKE2pcULIGCDMh19TrZ": {
+      "name": "I Don't Care... - Bonus",
+      "artist": "LUCKI, Lil Yachty",
+      "art": "https://i.scdn.co/image/ab67616d00001e0265fc93b5c819602262be24d4",
+      "url": "https://open.spotify.com/track/7DEUKE2pcULIGCDMh19TrZ",
+      "plays": 1,
+      "last": "2026-11-30T01:37:35.582Z"
     }
   }
 }
