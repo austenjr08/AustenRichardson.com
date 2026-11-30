@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-11-30T01:37:35.582Z",
-  "updated": "2026-11-30T03:33:35.831Z",
+  "cursor": "2026-11-30T14:57:22.925Z",
+  "updated": "2026-11-30T15:49:22.020Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -98,6 +98,254 @@
       "url": "https://open.spotify.com/track/7DEUKE2pcULIGCDMh19TrZ",
       "plays": 1,
       "last": "2026-11-30T01:37:35.582Z"
+    },
+    "6bnF93Rx87YqUBLSgjiMU8": {
+      "name": "Heartless",
+      "artist": "The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36",
+      "url": "https://open.spotify.com/track/6bnF93Rx87YqUBLSgjiMU8",
+      "plays": 1,
+      "last": "2026-11-30T02:07:41.056Z"
+    },
+    "0BCPKOYdS2jbQ8iyB56Zns": {
+      "name": "Clocks",
+      "artist": "Coldplay",
+      "art": "https://i.scdn.co/image/ab67616d00001e02de09e02aa7febf30b7c02d82",
+      "url": "https://open.spotify.com/track/0BCPKOYdS2jbQ8iyB56Zns",
+      "plays": 1,
+      "last": "2026-11-30T04:44:01.416Z"
+    },
+    "6rY5FAWxCdAGllYEOZMbjW": {
+      "name": "SLOW DANCING IN THE DARK",
+      "artist": "Joji",
+      "art": "https://i.scdn.co/image/ab67616d00001e024cc52cd7a712842234e4fce2",
+      "url": "https://open.spotify.com/track/6rY5FAWxCdAGllYEOZMbjW",
+      "plays": 1,
+      "last": "2026-11-30T04:47:31.210Z"
+    },
+    "4feXcsElKIVsGwkbnTHAfV": {
+      "name": "Somethin' Stupid",
+      "artist": "Frank Sinatra, Nancy Sinatra",
+      "art": "https://i.scdn.co/image/ab67616d00001e023e2331ff09f59ea3c87fe5d6",
+      "url": "https://open.spotify.com/track/4feXcsElKIVsGwkbnTHAfV",
+      "plays": 1,
+      "last": "2026-11-30T04:50:14.215Z"
+    },
+    "7ghKr0pCYyPPyp7t1FH8k4": {
+      "name": "Les",
+      "artist": "Childish Gambino",
+      "art": "https://i.scdn.co/image/ab67616d00001e026182cfe2e2a090d125c81dc0",
+      "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4",
+      "plays": 1,
+      "last": "2026-11-30T04:59:32.459Z"
+    },
+    "29EdNlJQqStWhNkSGpkuFQ": {
+      "name": "Something Stupid (From \"Better Call Saul\")",
+      "artist": "Lola Marsh",
+      "art": "https://i.scdn.co/image/ab67616d00001e02263e48c2162aaa9ae5104daf",
+      "url": "https://open.spotify.com/track/29EdNlJQqStWhNkSGpkuFQ",
+      "plays": 1,
+      "last": "2026-11-30T05:04:01.729Z"
+    },
+    "5hnyJvgoWiQUYZttV4wXy6": {
+      "name": "Chasing Cars",
+      "artist": "Snow Patrol",
+      "art": "https://i.scdn.co/image/ab67616d00001e025da2756220da9b6f17924f8f",
+      "url": "https://open.spotify.com/track/5hnyJvgoWiQUYZttV4wXy6",
+      "plays": 1,
+      "last": "2026-11-30T05:08:30.194Z"
+    },
+    "3s7MCdXyWmwjdcWh7GWXas": {
+      "name": "Violent Crimes",
+      "artist": "Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2",
+      "url": "https://open.spotify.com/track/3s7MCdXyWmwjdcWh7GWXas",
+      "plays": 1,
+      "last": "2026-11-30T05:12:06.004Z"
+    },
+    "6NMtzpDQBTOfJwMzgMX0zl": {
+      "name": "SKELETONS",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
+      "plays": 1,
+      "last": "2026-11-30T05:14:32.118Z"
+    },
+    "3Y4rUyw7XBCK6hGHCOt6rp": {
+      "name": "Call It Fate, Call It Karma",
+      "artist": "The Strokes",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f07ef193e0bb6a238ea37f0a",
+      "url": "https://open.spotify.com/track/3Y4rUyw7XBCK6hGHCOt6rp",
+      "plays": 1,
+      "last": "2026-11-30T05:17:57.389Z"
+    },
+    "7yq4Qj7cqayVTp3FF9CWbm": {
+      "name": "Riptide",
+      "artist": "Vance Joy",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d3ce97395ff522b0d70c1094",
+      "url": "https://open.spotify.com/track/7yq4Qj7cqayVTp3FF9CWbm",
+      "plays": 1,
+      "last": "2026-11-30T05:21:22.220Z"
+    },
+    "5WwqdeavrQrbeAMDxGawse": {
+      "name": "Can't Fight This Feeling",
+      "artist": "REO Speedwagon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b815265c56ecfa5136a4015d",
+      "url": "https://open.spotify.com/track/5WwqdeavrQrbeAMDxGawse",
+      "plays": 1,
+      "last": "2026-11-30T05:26:17.412Z"
+    },
+    "3w3y8KPTfNeOKPiqUTakBh": {
+      "name": "Locked out of Heaven",
+      "artist": "Bruno Mars",
+      "art": "https://i.scdn.co/image/ab67616d00001e02926f43e7cce571e62720fd46",
+      "url": "https://open.spotify.com/track/3w3y8KPTfNeOKPiqUTakBh",
+      "plays": 1,
+      "last": "2026-11-30T05:30:11.413Z"
+    },
+    "3FAclTFfvUuQYnEsptbK8w": {
+      "name": "Back To Black",
+      "artist": "Amy Winehouse",
+      "art": "https://i.scdn.co/image/ab67616d00001e0276ffb5b5ab045d22c81235c1",
+      "url": "https://open.spotify.com/track/3FAclTFfvUuQYnEsptbK8w",
+      "plays": 1,
+      "last": "2026-11-30T05:34:13.211Z"
+    },
+    "7otCGmgp9h4CsR2LhwB6gt": {
+      "name": "Another Love",
+      "artist": "Tom Odell",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c894dbea54813d89d2e92f12",
+      "url": "https://open.spotify.com/track/7otCGmgp9h4CsR2LhwB6gt",
+      "plays": 1,
+      "last": "2026-11-30T05:38:18.108Z"
+    },
+    "5TxRUOsGeWeRl3xOML59Ai": {
+      "name": "ARE WE STILL FRIENDS?",
+      "artist": "Tyler, The Creator",
+      "art": "https://i.scdn.co/image/ab67616d00001e0230a635de2bb0caa4e26f6abb",
+      "url": "https://open.spotify.com/track/5TxRUOsGeWeRl3xOML59Ai",
+      "plays": 1,
+      "last": "2026-11-30T05:42:44.106Z"
+    },
+    "4waPZF96vX1Oz5pzH6dB0h": {
+      "name": "I'll Take Care of You (feat. Yebba)",
+      "artist": "Tyler, The Creator, Yebba",
+      "art": "https://i.scdn.co/image/ab67616d00001e024b7fbb849ed845ddedcce346",
+      "url": "https://open.spotify.com/track/4waPZF96vX1Oz5pzH6dB0h",
+      "plays": 1,
+      "last": "2026-11-30T05:46:05.404Z"
+    },
+    "285pBltuF7vW8TeWk8hdRR": {
+      "name": "Lucid Dreams",
+      "artist": "Juice WRLD",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4",
+      "url": "https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR",
+      "plays": 1,
+      "last": "2026-11-30T05:50:05.802Z"
+    },
+    "2X485T9Z5Ly0xyaghN73ed": {
+      "name": "Let It Happen",
+      "artist": "Tame Impala",
+      "art": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+      "url": "https://open.spotify.com/track/2X485T9Z5Ly0xyaghN73ed",
+      "plays": 1,
+      "last": "2026-11-30T05:57:53.795Z"
+    },
+    "1zwMYTA5nlNjZxYrvBB2pV": {
+      "name": "Someone Like You",
+      "artist": "Adele",
+      "art": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+      "url": "https://open.spotify.com/track/1zwMYTA5nlNjZxYrvBB2pV",
+      "plays": 1,
+      "last": "2026-11-30T06:02:39.592Z"
+    },
+    "7mDTvYD2ieE4Q28XFziMfJ": {
+      "name": "Cry",
+      "artist": "Cigarettes After Sex",
+      "art": "https://i.scdn.co/image/ab67616d00001e028324db1ae37be249aed887e7",
+      "url": "https://open.spotify.com/track/7mDTvYD2ieE4Q28XFziMfJ",
+      "plays": 1,
+      "last": "2026-11-30T06:06:56.890Z"
+    },
+    "1i9lZvlaDdWDPyXEE95aiq": {
+      "name": "TELEKINESIS (feat. SZA & Future)",
+      "artist": "Travis Scott, SZA, Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/1i9lZvlaDdWDPyXEE95aiq",
+      "plays": 1,
+      "last": "2026-11-30T06:09:08.355Z"
+    },
+    "7EiZI6JVHllARrX9PUvAdX": {
+      "name": "Low Life (feat. The Weeknd)",
+      "artist": "Future, The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e022f62a05cc754995b544ec1f6",
+      "url": "https://open.spotify.com/track/7EiZI6JVHllARrX9PUvAdX",
+      "plays": 1,
+      "last": "2026-11-30T14:10:13.596Z"
+    },
+    "3Yu772IqmNu1WM1kOK9X9B": {
+      "name": "Diamond Stitching - Bonus",
+      "artist": "LUCKI",
+      "art": "https://i.scdn.co/image/ab67616d00001e0265fc93b5c819602262be24d4",
+      "url": "https://open.spotify.com/track/3Yu772IqmNu1WM1kOK9X9B",
+      "plays": 1,
+      "last": "2026-11-30T14:19:57.193Z"
+    },
+    "4BLWggOkXE4uUcEQzn2Wcp": {
+      "name": "Succubus",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/4BLWggOkXE4uUcEQzn2Wcp",
+      "plays": 1,
+      "last": "2026-11-30T14:29:28.684Z"
+    },
+    "3iEUDvanZwQhLCIqUmCR7N": {
+      "name": "The Spins",
+      "artist": "Mac Miller, Empire Of The Sun",
+      "art": "https://i.scdn.co/image/ab67616d00001e027414c28a11a87cbfd91dce10",
+      "url": "https://open.spotify.com/track/3iEUDvanZwQhLCIqUmCR7N",
+      "plays": 1,
+      "last": "2026-11-30T14:32:44.989Z"
+    },
+    "2ZL7WZcjuYKi1KUDtp4kCC": {
+      "name": "Spin Bout U",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/2ZL7WZcjuYKi1KUDtp4kCC",
+      "plays": 1,
+      "last": "2026-11-30T14:36:24.582Z"
+    },
+    "0M9ydKzuF3oZTfYYPfaGX1": {
+      "name": "Bad and Boujee (feat. Lil Uzi Vert)",
+      "artist": "Migos, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e026275aeac316378b0dd4f31fd",
+      "url": "https://open.spotify.com/track/0M9ydKzuF3oZTfYYPfaGX1",
+      "plays": 1,
+      "last": "2026-11-30T14:49:51.874Z"
+    },
+    "1BpKJw4RZxaFB88NE5uxXf": {
+      "name": "ILoveUIHateU",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/1BpKJw4RZxaFB88NE5uxXf",
+      "plays": 1,
+      "last": "2026-11-30T14:53:02.510Z"
+    },
+    "5TRPicyLGbAF2LGBFbHGvO": {
+      "name": "Flashing Lights",
+      "artist": "Kanye West, Dwele",
+      "art": "https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a",
+      "url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+      "plays": 1,
+      "last": "2026-11-30T14:57:00.476Z"
+    },
+    "66z5CuZkqkb18VhFTRwbZk": {
+      "name": "Hard To Choose One",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e027459c852e9479c56eceae52a",
+      "url": "https://open.spotify.com/track/66z5CuZkqkb18VhFTRwbZk",
+      "plays": 1,
+      "last": "2026-11-30T14:57:22.925Z"
     }
   }
 }
