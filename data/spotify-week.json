@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-11-30T14:57:22.925Z",
-  "updated": "2026-11-30T15:49:22.020Z",
+  "cursor": "2026-11-30T23:07:14.800Z",
+  "updated": "2026-12-01T07:04:29.189Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -136,8 +136,8 @@
       "artist": "Childish Gambino",
       "art": "https://i.scdn.co/image/ab67616d00001e026182cfe2e2a090d125c81dc0",
       "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4",
-      "plays": 1,
-      "last": "2026-11-30T04:59:32.459Z"
+      "plays": 2,
+      "last": "2026-11-30T22:02:21.556Z"
     },
     "29EdNlJQqStWhNkSGpkuFQ": {
       "name": "Something Stupid (From \"Better Call Saul\")",
@@ -346,6 +346,198 @@
       "url": "https://open.spotify.com/track/66z5CuZkqkb18VhFTRwbZk",
       "plays": 1,
       "last": "2026-11-30T14:57:22.925Z"
+    },
+    "3akio0rlxak4x6LUuHQUZ7": {
+      "name": "Dance Dance",
+      "artist": "Yuno Miles",
+      "art": "https://i.scdn.co/image/ab67616d00001e0224d34ccf7061fffa34b05888",
+      "url": "https://open.spotify.com/track/3akio0rlxak4x6LUuHQUZ7",
+      "plays": 2,
+      "last": "2026-11-30T16:45:16.163Z"
+    },
+    "5Yb7tXruqWeSS0A1WZXtSO": {
+      "name": "Rok da House",
+      "artist": "KETTAMA",
+      "art": "https://i.scdn.co/image/ab67616d00001e02426e0858872e7e78fcc98dc8",
+      "url": "https://open.spotify.com/track/5Yb7tXruqWeSS0A1WZXtSO",
+      "plays": 1,
+      "last": "2026-11-30T18:10:06.794Z"
+    },
+    "0wlsgzAk1LaO8MMoXxpz7W": {
+      "name": "Duvet - Acoustic",
+      "artist": "bôa",
+      "art": "https://i.scdn.co/image/ab67616d00001e026173e498401502583046f42c",
+      "url": "https://open.spotify.com/track/0wlsgzAk1LaO8MMoXxpz7W",
+      "plays": 1,
+      "last": "2026-11-30T18:10:31.438Z"
+    },
+    "1h6kgem1ai8vUgO1rZOwfB": {
+      "name": "I Don't Like",
+      "artist": "Chief Keef, Lil Reese",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/1h6kgem1ai8vUgO1rZOwfB",
+      "plays": 1,
+      "last": "2026-11-30T18:31:19.962Z"
+    },
+    "4RtXYBXtBnYcrEhcJbzU07": {
+      "name": "Masterplan",
+      "artist": "Prospa",
+      "art": "https://i.scdn.co/image/ab67616d00001e02769df37ccc6cc044169ea2f7",
+      "url": "https://open.spotify.com/track/4RtXYBXtBnYcrEhcJbzU07",
+      "plays": 1,
+      "last": "2026-11-30T18:35:07.363Z"
+    },
+    "2i99ftSdzwwVBJMHbtuhD2": {
+      "name": "Shibuya",
+      "artist": "Ski Mask The Slump God",
+      "art": "https://i.scdn.co/image/ab67616d00001e02acf0647367096c174dcb1177",
+      "url": "https://open.spotify.com/track/2i99ftSdzwwVBJMHbtuhD2",
+      "plays": 1,
+      "last": "2026-11-30T18:47:10.252Z"
+    },
+    "2N1D5t5zkvlNElbH9q0vBv": {
+      "name": "$ex Appeal (feat. Too $hort)",
+      "artist": "Baby Keem, Too $hort",
+      "art": "https://i.scdn.co/image/ab67616d00001e0208a27a15cf37664f0dab6ab7",
+      "url": "https://open.spotify.com/track/2N1D5t5zkvlNElbH9q0vBv",
+      "plays": 1,
+      "last": "2026-11-30T19:12:37.465Z"
+    },
+    "3jfZ9M23l0L7RxzYMTgBTv": {
+      "name": "Looking Out for You",
+      "artist": "Joy Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e025448a3dfe8528453a3686fd6",
+      "url": "https://open.spotify.com/track/3jfZ9M23l0L7RxzYMTgBTv",
+      "plays": 1,
+      "last": "2026-11-30T19:26:33.345Z"
+    },
+    "5JEx7HbmvHQQswJCsoo9rA": {
+      "name": "Close To Me (with Diplo) (feat. Swae Lee)",
+      "artist": "Ellie Goulding, Diplo, Swae Lee",
+      "art": "https://i.scdn.co/image/ab67616d00001e02dd640dbca55836e23894212a",
+      "url": "https://open.spotify.com/track/5JEx7HbmvHQQswJCsoo9rA",
+      "plays": 1,
+      "last": "2026-11-30T19:33:55.985Z"
+    },
+    "2lpygKqzPFtItQ4ss3cgfb": {
+      "name": "Cinderella (feat. Ty Dolla $ign)",
+      "artist": "Mac Miller, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e022e92f776279eaf45d14a33fd",
+      "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
+      "plays": 1,
+      "last": "2026-11-30T19:39:02.129Z"
+    },
+    "2u2BkNes4a7gEVc6DW8VVo": {
+      "name": "BA$$",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/2u2BkNes4a7gEVc6DW8VVo",
+      "plays": 1,
+      "last": "2026-11-30T21:29:03.979Z"
+    },
+    "0AOvNRgl0SMfOibWA5bP8o": {
+      "name": "Money Trees",
+      "artist": "Kendrick Lamar, Jay Rock",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d58e537cea05c2156792c53d",
+      "url": "https://open.spotify.com/track/0AOvNRgl0SMfOibWA5bP8o",
+      "plays": 1,
+      "last": "2026-11-30T21:36:48.122Z"
+    },
+    "3HmrwEz8bzNnlFFPoRbabB": {
+      "name": "Made it this far",
+      "artist": "MA Beats, BXCO!",
+      "art": "https://i.scdn.co/image/ab67616d00001e02db5c7eb8e11c4337a34268f5",
+      "url": "https://open.spotify.com/track/3HmrwEz8bzNnlFFPoRbabB",
+      "plays": 1,
+      "last": "2026-11-30T21:44:22.257Z"
+    },
+    "6vN77lE9LK6HP2DewaN6HZ": {
+      "name": "Yes Indeed",
+      "artist": "Lil Baby, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4",
+      "url": "https://open.spotify.com/track/6vN77lE9LK6HP2DewaN6HZ",
+      "plays": 1,
+      "last": "2026-11-30T21:46:44.960Z"
+    },
+    "7cHhlnawdN87aZbjO6LMRN": {
+      "name": "SOUTH ATLANTA BABY",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/7cHhlnawdN87aZbjO6LMRN",
+      "plays": 1,
+      "last": "2026-11-30T21:49:20.754Z"
+    },
+    "3dl8bSF08LQfCf4T6CCksf": {
+      "name": "On That Time",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/3dl8bSF08LQfCf4T6CCksf",
+      "plays": 1,
+      "last": "2026-11-30T21:51:03.657Z"
+    },
+    "0YrKSfpvflYnLSBd4Jtu6J": {
+      "name": "Time Today",
+      "artist": "Moneybagg Yo",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b9ba23c2a9edf6f4b7e48bed",
+      "url": "https://open.spotify.com/track/0YrKSfpvflYnLSBd4Jtu6J",
+      "plays": 1,
+      "last": "2026-11-30T21:53:21.150Z"
+    },
+    "0hL9gOw6XBWsygEUcVjxEc": {
+      "name": "HYAENA",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/0hL9gOw6XBWsygEUcVjxEc",
+      "plays": 1,
+      "last": "2026-11-30T21:57:03.753Z"
+    },
+    "6Hmc5Afutf4hcrjnBYNidS": {
+      "name": "Baby Keem",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fa400a2bb9a2cf515aeffaf1",
+      "url": "https://open.spotify.com/track/6Hmc5Afutf4hcrjnBYNidS",
+      "plays": 1,
+      "last": "2026-11-30T22:04:29.956Z"
+    },
+    "6scpNkWEmUxmKY7nYjVLsX": {
+      "name": "Apple Pie",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f8000675abb4d2d1f4543fc4",
+      "url": "https://open.spotify.com/track/6scpNkWEmUxmKY7nYjVLsX",
+      "plays": 1,
+      "last": "2026-11-30T22:08:09.852Z"
+    },
+    "4UaWrzY75h1tAvlxa4NKP9": {
+      "name": "Blessings - Extended Version",
+      "artist": "Big Sean, Drake, Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e0200cab206f9b283cc3e75b54f",
+      "url": "https://open.spotify.com/track/4UaWrzY75h1tAvlxa4NKP9",
+      "plays": 1,
+      "last": "2026-11-30T22:13:12.443Z"
+    },
+    "4R67rQNSbbsR4TdUVOIdez": {
+      "name": "ESCAPE PLAN",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02032c66bf1cb2bb1a9558c5db",
+      "url": "https://open.spotify.com/track/4R67rQNSbbsR4TdUVOIdez",
+      "plays": 1,
+      "last": "2026-11-30T22:15:42.489Z"
+    },
+    "0tdCy39PgWN8LFWu34ORn3": {
+      "name": "Rap Saved Me (feat. Quavo)",
+      "artist": "21 Savage, Offset, Metro Boomin, Quavo",
+      "art": "https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed",
+      "url": "https://open.spotify.com/track/0tdCy39PgWN8LFWu34ORn3",
+      "plays": 1,
+      "last": "2026-11-30T22:16:07.031Z"
+    },
+    "4vYazVB0YNgKBjG3EQmT02": {
+      "name": "SWAT TEAM",
+      "artist": "A$AP Rocky",
+      "art": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413",
+      "url": "https://open.spotify.com/track/4vYazVB0YNgKBjG3EQmT02",
+      "plays": 1,
+      "last": "2026-11-30T23:07:14.800Z"
     }
   }
 }
