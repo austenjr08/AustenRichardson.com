@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-11-30T23:07:14.800Z",
-  "updated": "2026-12-01T07:04:29.189Z",
+  "cursor": "2026-12-02T03:05:56.530Z",
+  "updated": "2026-12-02T04:44:29.383Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -368,8 +368,8 @@
       "artist": "bôa",
       "art": "https://i.scdn.co/image/ab67616d00001e026173e498401502583046f42c",
       "url": "https://open.spotify.com/track/0wlsgzAk1LaO8MMoXxpz7W",
-      "plays": 1,
-      "last": "2026-11-30T18:10:31.438Z"
+      "plays": 2,
+      "last": "2026-12-01T00:35:36.135Z"
     },
     "1h6kgem1ai8vUgO1rZOwfB": {
       "name": "I Don't Like",
@@ -538,6 +538,158 @@
       "url": "https://open.spotify.com/track/4vYazVB0YNgKBjG3EQmT02",
       "plays": 1,
       "last": "2026-11-30T23:07:14.800Z"
+    },
+    "28drn6tQo95MRvO0jQEo5C": {
+      "name": "Type Shit",
+      "artist": "Future, Metro Boomin, Travis Scott, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa",
+      "url": "https://open.spotify.com/track/28drn6tQo95MRvO0jQEo5C",
+      "plays": 1,
+      "last": "2026-12-01T12:51:34.454Z"
+    },
+    "0VgkVdmE4gld66l8iyGjgx": {
+      "name": "Mask Off",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e0b64c8be3c4e804abcb2696",
+      "url": "https://open.spotify.com/track/0VgkVdmE4gld66l8iyGjgx",
+      "plays": 3,
+      "last": "2026-12-01T20:11:24.006Z"
+    },
+    "6fujklziTHa8uoM5OQSfIo": {
+      "name": "Black Beatles",
+      "artist": "Rae Sremmurd, Gucci Mane",
+      "art": "https://i.scdn.co/image/ab67616d00001e02881fb62d913fe712fc2e1c95",
+      "url": "https://open.spotify.com/track/6fujklziTHa8uoM5OQSfIo",
+      "plays": 2,
+      "last": "2026-12-01T23:01:07.472Z"
+    },
+    "6s3fRCeYOdwKDCrC9jI9wT": {
+      "name": "Lady Killers II",
+      "artist": "G-Eazy",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fd6e05ae985e95d27e4802c8",
+      "url": "https://open.spotify.com/track/6s3fRCeYOdwKDCrC9jI9wT",
+      "plays": 1,
+      "last": "2026-12-01T16:22:13.164Z"
+    },
+    "15JRvf02KKGHKgC31jrpuh": {
+      "name": "Meh",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/15JRvf02KKGHKgC31jrpuh",
+      "plays": 1,
+      "last": "2026-12-01T20:13:26.474Z"
+    },
+    "3osgEsFUAwWZtD5EG8iuOk": {
+      "name": "24 Songs",
+      "artist": "void, ech0",
+      "art": "https://i.scdn.co/image/ab67616d00001e0257f08ceeb2523b8fa207000d",
+      "url": "https://open.spotify.com/track/3osgEsFUAwWZtD5EG8iuOk",
+      "plays": 1,
+      "last": "2026-12-01T20:23:13.760Z"
+    },
+    "08dz3ygXyFur6bL7Au8u8J": {
+      "name": "Over",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/08dz3ygXyFur6bL7Au8u8J",
+      "plays": 1,
+      "last": "2026-12-01T20:28:20.476Z"
+    },
+    "6AoCjfTG81tgoy08bOLX2H": {
+      "name": "gynecologist",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/6AoCjfTG81tgoy08bOLX2H",
+      "plays": 1,
+      "last": "2026-12-01T20:35:33.994Z"
+    },
+    "2yUzr8Sr6ldG8vmHhZwTnz": {
+      "name": "née-nah",
+      "artist": "21 Savage, Travis Scott, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e021e146244cf70b7aab703c057",
+      "url": "https://open.spotify.com/track/2yUzr8Sr6ldG8vmHhZwTnz",
+      "plays": 1,
+      "last": "2026-12-01T22:56:16.189Z"
+    },
+    "5R2rsbwCDXORX2tLfprRmM": {
+      "name": "Yacht Club (feat. Juice WRLD)",
+      "artist": "Lil Yachty, Juice WRLD",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fc62848680948acaa7d0305d",
+      "url": "https://open.spotify.com/track/5R2rsbwCDXORX2tLfprRmM",
+      "plays": 1,
+      "last": "2026-12-01T23:11:40.868Z"
+    },
+    "4lH6nENd1y81jp7Yt9lTBX": {
+      "name": "Solo",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e027567ec7d3c07783e4f2111e0",
+      "url": "https://open.spotify.com/track/4lH6nENd1y81jp7Yt9lTBX",
+      "plays": 1,
+      "last": "2026-12-01T23:17:16.664Z"
+    },
+    "2WbNjNXi2At1wf9nFK8YhB": {
+      "name": "UAV",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/2WbNjNXi2At1wf9nFK8YhB",
+      "plays": 1,
+      "last": "2026-12-01T23:22:42.242Z"
+    },
+    "7sdHMJvhKib3ReVPsZFbrf": {
+      "name": "Rock N Roll",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0277598350682bd2b39d58582e",
+      "url": "https://open.spotify.com/track/7sdHMJvhKib3ReVPsZFbrf",
+      "plays": 2,
+      "last": "2026-12-02T01:09:49.451Z"
+    },
+    "7ycWLEP1GsNjVvcjawXz3z": {
+      "name": "Praise The Lord (Da Shine) (feat. Skepta)",
+      "artist": "A$AP Rocky, Skepta",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1",
+      "url": "https://open.spotify.com/track/7ycWLEP1GsNjVvcjawXz3z",
+      "plays": 1,
+      "last": "2026-12-02T01:13:26.255Z"
+    },
+    "5Qya13gFXqupr4sSmZMKDg": {
+      "name": "WALK",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/5Qya13gFXqupr4sSmZMKDg",
+      "plays": 1,
+      "last": "2026-12-02T01:15:14.253Z"
+    },
+    "5P03xImM2uFukzoty7NDw7": {
+      "name": "KICK OUT",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
+      "url": "https://open.spotify.com/track/5P03xImM2uFukzoty7NDw7",
+      "plays": 1,
+      "last": "2026-12-02T01:27:59.339Z"
+    },
+    "1UAmQe8EwpxQ80OfYVD13z": {
+      "name": "Lookin",
+      "artist": "Playboi Carti, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1",
+      "url": "https://open.spotify.com/track/1UAmQe8EwpxQ80OfYVD13z",
+      "plays": 1,
+      "last": "2026-12-02T01:36:49.139Z"
+    },
+    "2VtgzixdB967bHDNu5A1nh": {
+      "name": "Metro Spider (with Young Thug)",
+      "artist": "Metro Boomin, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/2VtgzixdB967bHDNu5A1nh",
+      "plays": 1,
+      "last": "2026-12-02T01:42:21.411Z"
+    },
+    "4ygJHbpMGwZknVFaRikdFr": {
+      "name": "B's On The Table (feat. 21 Savage)",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fe9d3ab9adb1d3b59835b81c",
+      "url": "https://open.spotify.com/track/4ygJHbpMGwZknVFaRikdFr",
+      "plays": 1,
+      "last": "2026-12-02T03:05:56.530Z"
     }
   }
 }
