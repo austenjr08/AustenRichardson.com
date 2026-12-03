@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-02T03:05:56.530Z",
-  "updated": "2026-12-02T04:44:29.383Z",
+  "cursor": "2026-12-03T01:01:28.327Z",
+  "updated": "2026-12-03T05:18:59.531Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -272,8 +272,8 @@
       "artist": "Travis Scott, SZA, Future",
       "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
       "url": "https://open.spotify.com/track/1i9lZvlaDdWDPyXEE95aiq",
-      "plays": 1,
-      "last": "2026-11-30T06:09:08.355Z"
+      "plays": 2,
+      "last": "2026-12-02T19:58:29.418Z"
     },
     "7EiZI6JVHllARrX9PUvAdX": {
       "name": "Low Life (feat. The Weeknd)",
@@ -360,8 +360,8 @@
       "artist": "KETTAMA",
       "art": "https://i.scdn.co/image/ab67616d00001e02426e0858872e7e78fcc98dc8",
       "url": "https://open.spotify.com/track/5Yb7tXruqWeSS0A1WZXtSO",
-      "plays": 1,
-      "last": "2026-11-30T18:10:06.794Z"
+      "plays": 2,
+      "last": "2026-12-02T12:59:38.284Z"
     },
     "0wlsgzAk1LaO8MMoXxpz7W": {
       "name": "Duvet - Acoustic",
@@ -568,8 +568,8 @@
       "artist": "G-Eazy",
       "art": "https://i.scdn.co/image/ab67616d00001e02fd6e05ae985e95d27e4802c8",
       "url": "https://open.spotify.com/track/6s3fRCeYOdwKDCrC9jI9wT",
-      "plays": 1,
-      "last": "2026-12-01T16:22:13.164Z"
+      "plays": 2,
+      "last": "2026-12-02T19:44:51.190Z"
     },
     "15JRvf02KKGHKgC31jrpuh": {
       "name": "Meh",
@@ -690,6 +690,230 @@
       "url": "https://open.spotify.com/track/4ygJHbpMGwZknVFaRikdFr",
       "plays": 1,
       "last": "2026-12-02T03:05:56.530Z"
+    },
+    "66yPalPs9DrhbGb9gR3vD9": {
+      "name": "Yale",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e34f259b461e589917140e65",
+      "url": "https://open.spotify.com/track/66yPalPs9DrhbGb9gR3vD9",
+      "plays": 2,
+      "last": "2026-12-02T12:40:32.083Z"
+    },
+    "3xQPerJjDVZrSFVE340D8r": {
+      "name": "Comes and Goes",
+      "artist": "KETTAMA",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d8230552e1c797f1bc8fc11",
+      "url": "https://open.spotify.com/track/3xQPerJjDVZrSFVE340D8r",
+      "plays": 1,
+      "last": "2026-12-02T12:49:39.883Z"
+    },
+    "7sszLv98z5mpdxXHEQ6Q9o": {
+      "name": "Fly Away XTC",
+      "artist": "KETTAMA",
+      "art": "https://i.scdn.co/image/ab67616d00001e0252c25d1e6f1e3eef1de5c49b",
+      "url": "https://open.spotify.com/track/7sszLv98z5mpdxXHEQ6Q9o",
+      "plays": 1,
+      "last": "2026-12-02T12:54:17.680Z"
+    },
+    "5iyGNErkuTfNuN2kPHMU7A": {
+      "name": "Baby",
+      "artist": "Prospa, Murda Beatz",
+      "art": "https://i.scdn.co/image/ab67616d00001e02769df37ccc6cc044169ea2f7",
+      "url": "https://open.spotify.com/track/5iyGNErkuTfNuN2kPHMU7A",
+      "plays": 1,
+      "last": "2026-12-02T12:57:31.532Z"
+    },
+    "1yeB8MUNeLo9Ek1UEpsyz6": {
+      "name": "Rich Baby Daddy (feat. Sexyy Red & SZA)",
+      "artist": "Drake, Sexyy Red, SZA",
+      "art": "https://i.scdn.co/image/ab67616d00001e027d384516b23347e92a587ed1",
+      "url": "https://open.spotify.com/track/1yeB8MUNeLo9Ek1UEpsyz6",
+      "plays": 1,
+      "last": "2026-12-02T15:51:29.625Z"
+    },
+    "0cgD36xPIJBdKUNJRHYDgP": {
+      "name": "JumpOutTheHouse",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/0cgD36xPIJBdKUNJRHYDgP",
+      "plays": 1,
+      "last": "2026-12-02T18:37:55.179Z"
+    },
+    "2oHM9KAdFdFvDCaE4V6RST": {
+      "name": "Hate Bein' Sober",
+      "artist": "Chief Keef, 50 Cent, Wiz Khalifa",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/2oHM9KAdFdFvDCaE4V6RST",
+      "plays": 1,
+      "last": "2026-12-02T18:42:35.876Z"
+    },
+    "29TPjc8wxfz4XMn21O7VsZ": {
+      "name": "Sky",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/29TPjc8wxfz4XMn21O7VsZ",
+      "plays": 1,
+      "last": "2026-12-02T18:47:26.280Z"
+    },
+    "40riOy7x9W7GXjyGp4pjAv": {
+      "name": "Hotel California - 2013 Remaster",
+      "artist": "Eagles",
+      "art": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+      "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
+      "plays": 1,
+      "last": "2026-12-02T19:14:43.395Z"
+    },
+    "49jtQiip2REdywl9ZDjFms": {
+      "name": "make sum noise",
+      "artist": "Winnixq",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d40ec2807b12a7cd798f8cdb",
+      "url": "https://open.spotify.com/track/49jtQiip2REdywl9ZDjFms",
+      "plays": 1,
+      "last": "2026-12-02T19:33:25.484Z"
+    },
+    "4zK082ykqJzJGzC64NXjp1": {
+      "name": "LIKE WEEZY",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/4zK082ykqJzJGzC64NXjp1",
+      "plays": 1,
+      "last": "2026-12-02T21:49:32.140Z"
+    },
+    "2n9fC0A4ptmWqYeMXEVaok": {
+      "name": "GOOD CREDIT (with Kendrick Lamar)",
+      "artist": "Playboi Carti, Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/2n9fC0A4ptmWqYeMXEVaok",
+      "plays": 1,
+      "last": "2026-12-02T21:53:24.899Z"
+    },
+    "6EKM1aNQ3fMVg2lge6f5Xi": {
+      "name": "JACKET",
+      "artist": "The Kid Loco",
+      "art": "https://i.scdn.co/image/ab67616d00001e02602d7114dd42c9d6a11b1bbf",
+      "url": "https://open.spotify.com/track/6EKM1aNQ3fMVg2lge6f5Xi",
+      "plays": 1,
+      "last": "2026-12-02T21:57:14.307Z"
+    },
+    "2cjhSZd6uZIrp4ddxvvBdn": {
+      "name": "BACKR00MS (with Travis Scott)",
+      "artist": "Playboi Carti, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e026da4ec0bce9baf42436db10a",
+      "url": "https://open.spotify.com/track/2cjhSZd6uZIrp4ddxvvBdn",
+      "plays": 1,
+      "last": "2026-12-02T22:01:04.995Z"
+    },
+    "00iLTetTLAeImmBlh6jOJh": {
+      "name": "K POP",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/00iLTetTLAeImmBlh6jOJh",
+      "plays": 1,
+      "last": "2026-12-02T22:02:58.497Z"
+    },
+    "1lw4FrPr3Y8R7Q1Mro2TMe": {
+      "name": "Still Trappin'",
+      "artist": "Lil Durk, King Von",
+      "art": "https://i.scdn.co/image/ab67616d00001e02317f63dd5214d9a5d2cb7c71",
+      "url": "https://open.spotify.com/track/1lw4FrPr3Y8R7Q1Mro2TMe",
+      "plays": 1,
+      "last": "2026-12-02T22:05:53.591Z"
+    },
+    "1v6NeahKlnhPEMmpQhAwYy": {
+      "name": "Fighting My Demons",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/1v6NeahKlnhPEMmpQhAwYy",
+      "plays": 1,
+      "last": "2026-12-02T22:08:33.755Z"
+    },
+    "6q2PbvM9UEig4r8xku7VIb": {
+      "name": "HBA",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/6q2PbvM9UEig4r8xku7VIb",
+      "plays": 1,
+      "last": "2026-12-02T22:13:13.690Z"
+    },
+    "6Gg1gjgKi2AK4e0qzsR7sd": {
+      "name": "Bandit (with YoungBoy Never Broke Again)",
+      "artist": "Juice WRLD, YoungBoy Never Broke Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e025b4bee4c0dfe7f1ec4b2cc6d",
+      "url": "https://open.spotify.com/track/6Gg1gjgKi2AK4e0qzsR7sd",
+      "plays": 2,
+      "last": "2026-12-02T22:25:15.978Z"
+    },
+    "0zLClc0emc6qUeV1p5nc99": {
+      "name": "No More Parties In LA",
+      "artist": "Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e022a7db835b912dc5014bd37f4",
+      "url": "https://open.spotify.com/track/0zLClc0emc6qUeV1p5nc99",
+      "plays": 1,
+      "last": "2026-12-02T22:33:42.016Z"
+    },
+    "2aSC2xhRxOLiiZZVjhbylH": {
+      "name": "Hold On, We're Going Home",
+      "artist": "Drake, Majid Jordan",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a90d170c61fb7d063d47161d",
+      "url": "https://open.spotify.com/track/2aSC2xhRxOLiiZZVjhbylH",
+      "plays": 1,
+      "last": "2026-12-02T23:13:56.454Z"
+    },
+    "0wXjZ7aSrgM2BYZaTNpjdh": {
+      "name": "CN TOWER",
+      "artist": "PARTYNEXTDOOR, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e0282e549302f7a635fedc98331",
+      "url": "https://open.spotify.com/track/0wXjZ7aSrgM2BYZaTNpjdh",
+      "plays": 1,
+      "last": "2026-12-02T23:17:58.857Z"
+    },
+    "3dVsUkabHea7AVFjm92gZ4": {
+      "name": "OUTERSPACE (feat. Baby Keem)",
+      "artist": "Don Toliver, Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e0272951fef63d89bee5e8224c7",
+      "url": "https://open.spotify.com/track/3dVsUkabHea7AVFjm92gZ4",
+      "plays": 1,
+      "last": "2026-12-02T23:21:45.449Z"
+    },
+    "2mNGL7mZILSqZHxGboJaO9": {
+      "name": "COMË N GO",
+      "artist": "Yeat",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d581e4b339c05d37a96be5ea",
+      "url": "https://open.spotify.com/track/2mNGL7mZILSqZHxGboJaO9",
+      "plays": 1,
+      "last": "2026-12-02T23:25:04.550Z"
+    },
+    "3RmFPuTTAjSQ2pbEd2j9oA": {
+      "name": "Loser",
+      "artist": "Tame Impala",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e2aa48290b3cd1040be92345",
+      "url": "https://open.spotify.com/track/3RmFPuTTAjSQ2pbEd2j9oA",
+      "plays": 1,
+      "last": "2026-12-02T23:28:48.152Z"
+    },
+    "26ixdWoKrmkxSAADIQ2KJp": {
+      "name": "Inka Binka",
+      "artist": "Stevie Stone",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f9f105be3ceae0d97cc690c4",
+      "url": "https://open.spotify.com/track/26ixdWoKrmkxSAADIQ2KJp",
+      "plays": 1,
+      "last": "2026-12-02T23:30:08.790Z"
+    },
+    "3Ol2xnObFdKV9pmRD2t9x8": {
+      "name": "Look Back at It",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a5c7151899ae5da4f4382d54",
+      "url": "https://open.spotify.com/track/3Ol2xnObFdKV9pmRD2t9x8",
+      "plays": 1,
+      "last": "2026-12-03T00:30:55.812Z"
+    },
+    "0wwPcA6wtMf6HUMpIRdeP7": {
+      "name": "Hotline Bling",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e029416ed64daf84936d89e671c",
+      "url": "https://open.spotify.com/track/0wwPcA6wtMf6HUMpIRdeP7",
+      "plays": 1,
+      "last": "2026-12-03T01:01:28.327Z"
     }
   }
 }
