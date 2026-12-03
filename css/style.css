@@ -85,6 +85,16 @@ body {
   color: rgba(225, 230, 255, 0.62);
 }
 
+#masthead .affil {
+  margin: clamp(8px, 1.4vh, 14px) 0 0;
+  font-size: clamp(12px, 1.45vw, 17px);
+  font-weight: 500;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: rgba(255, 205, 130, 0.95);
+}
+#masthead .affil + .tagline { margin-top: clamp(4px, 0.8vh, 8px); }
+
 #masthead .tagline span {
   margin: 0 0.5em;
   color: rgba(255, 196, 110, 0.85);
@@ -302,7 +312,9 @@ body {
 @media (max-width: 600px) {
   /* Leave room above the name for the site links on narrow screens */
   #masthead { padding-top: 58px; }
-  #site-links { top: 14px; right: 14px; }
+  #site-links { top: 14px; right: 14px; gap: 7px; }
+  /* Compact pills so Tutoring, Beats, Apps and Reset all fit on one row */
+  .site-link, #reset { padding: 8px 11px; font-size: 12px; letter-spacing: 0.14em; }
   /* Reset sits top-left, level with the links, so it never covers the name */
   #reset { top: 14px; right: auto; left: 14px; }
   #listening { left: 14px; bottom: 14px; }
