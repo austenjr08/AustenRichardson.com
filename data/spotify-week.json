@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-03T22:43:22.166Z",
-  "updated": "2026-12-04T06:08:14.651Z",
+  "cursor": "2026-12-04T12:49:40.705Z",
+  "updated": "2026-12-04T15:06:03.941Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -1074,6 +1074,22 @@
       "url": "https://open.spotify.com/track/4V9ynsDPwHtdItksqjuRu0",
       "plays": 1,
       "last": "2026-12-03T22:43:22.166Z"
+    },
+    "0V4l4GQhgnWQGtCWpvA7va": {
+      "name": "Crew Love",
+      "artist": "Drake, The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
+      "url": "https://open.spotify.com/track/0V4l4GQhgnWQGtCWpvA7va",
+      "plays": 2,
+      "last": "2026-12-04T12:44:45.097Z"
+    },
+    "7BbbLiARcvEIhyMCcTRfJr": {
+      "name": "Same Damn Time (Remix) (feat. Diddy & Ludacris)",
+      "artist": "Future, Diddy, Ludacris",
+      "art": "https://i.scdn.co/image/ab67616d00001e02350a058cc9f52e641c1ef9cf",
+      "url": "https://open.spotify.com/track/7BbbLiARcvEIhyMCcTRfJr",
+      "plays": 1,
+      "last": "2026-12-04T12:49:40.705Z"
     }
   }
 }
