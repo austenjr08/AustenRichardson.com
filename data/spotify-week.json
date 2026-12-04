@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-04T12:49:40.705Z",
-  "updated": "2026-12-04T15:06:03.941Z",
+  "cursor": "2026-12-04T21:32:55.757Z",
+  "updated": "2026-12-04T22:38:24.386Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -168,8 +168,8 @@
       "artist": "Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
       "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
-      "plays": 1,
-      "last": "2026-11-30T05:14:32.118Z"
+      "plays": 2,
+      "last": "2026-12-04T18:36:16.019Z"
     },
     "3Y4rUyw7XBCK6hGHCOt6rp": {
       "name": "Call It Fate, Call It Karma",
@@ -712,8 +712,8 @@
       "artist": "KETTAMA",
       "art": "https://i.scdn.co/image/ab67616d00001e0252c25d1e6f1e3eef1de5c49b",
       "url": "https://open.spotify.com/track/7sszLv98z5mpdxXHEQ6Q9o",
-      "plays": 1,
-      "last": "2026-12-02T12:54:17.680Z"
+      "plays": 3,
+      "last": "2026-12-04T15:16:19.925Z"
     },
     "5iyGNErkuTfNuN2kPHMU7A": {
       "name": "Baby",
@@ -752,8 +752,8 @@
       "artist": "Playboi Carti",
       "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
       "url": "https://open.spotify.com/track/29TPjc8wxfz4XMn21O7VsZ",
-      "plays": 1,
-      "last": "2026-12-02T18:47:26.280Z"
+      "plays": 2,
+      "last": "2026-12-04T18:42:38.653Z"
     },
     "40riOy7x9W7GXjyGp4pjAv": {
       "name": "Hotel California - 2013 Remaster",
@@ -784,8 +784,8 @@
       "artist": "Playboi Carti, Kendrick Lamar",
       "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
       "url": "https://open.spotify.com/track/2n9fC0A4ptmWqYeMXEVaok",
-      "plays": 1,
-      "last": "2026-12-02T21:53:24.899Z"
+      "plays": 2,
+      "last": "2026-12-04T20:08:54.378Z"
     },
     "6EKM1aNQ3fMVg2lge6f5Xi": {
       "name": "JACKET",
@@ -800,8 +800,8 @@
       "artist": "Playboi Carti, Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d00001e026da4ec0bce9baf42436db10a",
       "url": "https://open.spotify.com/track/2cjhSZd6uZIrp4ddxvvBdn",
-      "plays": 1,
-      "last": "2026-12-02T22:01:04.995Z"
+      "plays": 2,
+      "last": "2026-12-04T19:53:47.782Z"
     },
     "00iLTetTLAeImmBlh6jOJh": {
       "name": "K POP",
@@ -1000,8 +1000,8 @@
       "artist": "Trippie Redd, Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d00001e02e71ccb392305961631deb63b",
       "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
-      "plays": 2,
-      "last": "2026-12-03T20:34:56.119Z"
+      "plays": 4,
+      "last": "2026-12-04T19:49:53.978Z"
     },
     "3DK90400cDlV5WUJPraMph": {
       "name": "Ran To Atlanta (feat. Future & Molly Santana)",
@@ -1064,8 +1064,8 @@
       "artist": "Ken Carson",
       "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
       "url": "https://open.spotify.com/track/3P5mHpWlBKCJUVYz9QvOAd",
-      "plays": 1,
-      "last": "2026-12-03T22:37:59.635Z"
+      "plays": 2,
+      "last": "2026-12-04T20:12:17.959Z"
     },
     "4V9ynsDPwHtdItksqjuRu0": {
       "name": "Brand New Draco",
@@ -1080,8 +1080,8 @@
       "artist": "Drake, The Weeknd",
       "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
       "url": "https://open.spotify.com/track/0V4l4GQhgnWQGtCWpvA7va",
-      "plays": 2,
-      "last": "2026-12-04T12:44:45.097Z"
+      "plays": 3,
+      "last": "2026-12-04T18:25:59.836Z"
     },
     "7BbbLiARcvEIhyMCcTRfJr": {
       "name": "Same Damn Time (Remix) (feat. Diddy & Ludacris)",
@@ -1090,6 +1090,126 @@
       "url": "https://open.spotify.com/track/7BbbLiARcvEIhyMCcTRfJr",
       "plays": 1,
       "last": "2026-12-04T12:49:40.705Z"
+    },
+    "1qMmJtSQ52bgG0Svzxuu3c": {
+      "name": "Run That Back",
+      "artist": "BRIXTINA",
+      "art": "https://i.scdn.co/image/ab67616d00001e025ceee52b39ec18386f7677c9",
+      "url": "https://open.spotify.com/track/1qMmJtSQ52bgG0Svzxuu3c",
+      "plays": 1,
+      "last": "2026-12-04T16:59:03.165Z"
+    },
+    "5ZAMlvo6ZUjVRZOGu2bJib": {
+      "name": "Dead Fresh",
+      "artist": "Lil Baby",
+      "art": "https://i.scdn.co/image/ab67616d00001e0299f0c412a5d80626ae972cf4",
+      "url": "https://open.spotify.com/track/5ZAMlvo6ZUjVRZOGu2bJib",
+      "plays": 1,
+      "last": "2026-12-04T17:12:18.028Z"
+    },
+    "2bSk87AVkCIIC3Bcligq1z": {
+      "name": "Life Goes On",
+      "artist": "Lil Baby, Gunna, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4",
+      "url": "https://open.spotify.com/track/2bSk87AVkCIIC3Bcligq1z",
+      "plays": 1,
+      "last": "2026-12-04T18:30:07.434Z"
+    },
+    "5tLZfwzwK8KxoBsNwbNFDI": {
+      "name": "AHH YEA",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a4bc09332c8bf159dc4937cb",
+      "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI",
+      "plays": 2,
+      "last": "2026-12-04T18:33:49.921Z"
+    },
+    "07Vwzgzl5dRyU7AMpJbIE3": {
+      "name": "Slam the Door",
+      "artist": "Young Stoner Life, Young Thug, Gunna",
+      "art": "https://i.scdn.co/image/ab67616d00001e02ad3b99cf6b90a4546d71aa66",
+      "url": "https://open.spotify.com/track/07Vwzgzl5dRyU7AMpJbIE3",
+      "plays": 1,
+      "last": "2026-12-04T18:39:24.961Z"
+    },
+    "65OVbaJR5O1RmwOQx0875b": {
+      "name": "Wants and Needs (feat. Lil Baby)",
+      "artist": "Drake, Lil Baby",
+      "art": "https://i.scdn.co/image/ab67616d00001e028b20e4631fa15d3953528bbc",
+      "url": "https://open.spotify.com/track/65OVbaJR5O1RmwOQx0875b",
+      "plays": 1,
+      "last": "2026-12-04T18:45:52.115Z"
+    },
+    "2UcJF4S4yazTz1uQ7Tb8SA": {
+      "name": "The London (feat. J. Cole & Travis Scott)",
+      "artist": "Young Thug, J. Cole, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02caca74e1aa8e32cd44bb5c8f",
+      "url": "https://open.spotify.com/track/2UcJF4S4yazTz1uQ7Tb8SA",
+      "plays": 1,
+      "last": "2026-12-04T18:51:44.372Z"
+    },
+    "40oKW22ZNNkEdZLJTScaQI": {
+      "name": "Roll in Peace (feat. XXXTENTACION)",
+      "artist": "Kodak Black, XXXTENTACION",
+      "art": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7",
+      "url": "https://open.spotify.com/track/40oKW22ZNNkEdZLJTScaQI",
+      "plays": 1,
+      "last": "2026-12-04T19:58:04.383Z"
+    },
+    "6DCZcSspjsKoFjzjrWoCdn": {
+      "name": "God's Plan",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5",
+      "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
+      "plays": 1,
+      "last": "2026-12-04T20:01:35.783Z"
+    },
+    "6ftzALMEl5EEohfUlkpwRd": {
+      "name": "the snow melted between us",
+      "artist": "bleood",
+      "art": "https://i.scdn.co/image/ab67616d00001e02db09dce84a2aec6ab295cd97",
+      "url": "https://open.spotify.com/track/6ftzALMEl5EEohfUlkpwRd",
+      "plays": 1,
+      "last": "2026-12-04T20:05:43.481Z"
+    },
+    "7AQim7LbvFVZJE3O8TYgf2": {
+      "name": "Fuck Love",
+      "artist": "XXXTENTACION, Trippie Redd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5",
+      "url": "https://open.spotify.com/track/7AQim7LbvFVZJE3O8TYgf2",
+      "plays": 1,
+      "last": "2026-12-04T20:22:06.273Z"
+    },
+    "5nayhWICkQGMTkisxVMbRw": {
+      "name": "FlatBed Freestyle",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194",
+      "url": "https://open.spotify.com/track/5nayhWICkQGMTkisxVMbRw",
+      "plays": 1,
+      "last": "2026-12-04T20:27:41.877Z"
+    },
+    "6LxSe8YmdPxy095Ux6znaQ": {
+      "name": "Headlines",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
+      "url": "https://open.spotify.com/track/6LxSe8YmdPxy095Ux6znaQ",
+      "plays": 1,
+      "last": "2026-12-04T20:31:38.370Z"
+    },
+    "1bDbXMyjaUIooNwFE9wn0N": {
+      "name": "Rich Flex",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/1bDbXMyjaUIooNwFE9wn0N",
+      "plays": 1,
+      "last": "2026-12-04T20:35:56.027Z"
+    },
+    "3hDp5jRxvtD31giFGUaE1x": {
+      "name": "Kelly K",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1",
+      "url": "https://open.spotify.com/track/3hDp5jRxvtD31giFGUaE1x",
+      "plays": 1,
+      "last": "2026-12-04T21:32:55.757Z"
     }
   }
 }
