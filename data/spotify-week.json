@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-03T01:01:28.327Z",
-  "updated": "2026-12-03T05:18:59.531Z",
+  "cursor": "2026-12-03T22:43:22.166Z",
+  "updated": "2026-12-04T06:08:14.651Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -40,8 +40,8 @@
       "artist": "Future",
       "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
       "url": "https://open.spotify.com/track/4NeioZ97QrelO02IXj4uYf",
-      "plays": 2,
-      "last": "2026-11-29T20:59:44.125Z"
+      "plays": 3,
+      "last": "2026-12-03T22:13:26.687Z"
     },
     "4zeHjqkfuIQISyCGHmsCPZ": {
       "name": "GO2WORK (FEAT. SUMMRS)",
@@ -296,8 +296,8 @@
       "artist": "Ken Carson",
       "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
       "url": "https://open.spotify.com/track/4BLWggOkXE4uUcEQzn2Wcp",
-      "plays": 1,
-      "last": "2026-11-30T14:29:28.684Z"
+      "plays": 2,
+      "last": "2026-12-03T20:13:55.235Z"
     },
     "3iEUDvanZwQhLCIqUmCR7N": {
       "name": "The Spins",
@@ -648,8 +648,8 @@
       "artist": "A$AP Rocky, Skepta",
       "art": "https://i.scdn.co/image/ab67616d00001e02bfcb8d00cee4f8257a6b7fe1",
       "url": "https://open.spotify.com/track/7ycWLEP1GsNjVvcjawXz3z",
-      "plays": 1,
-      "last": "2026-12-02T01:13:26.255Z"
+      "plays": 2,
+      "last": "2026-12-03T12:55:07.508Z"
     },
     "5Qya13gFXqupr4sSmZMKDg": {
       "name": "WALK",
@@ -914,6 +914,166 @@
       "url": "https://open.spotify.com/track/0wwPcA6wtMf6HUMpIRdeP7",
       "plays": 1,
       "last": "2026-12-03T01:01:28.327Z"
+    },
+    "1e1JKLEDKP7hEQzJfNAgPl": {
+      "name": "Magnolia",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1",
+      "url": "https://open.spotify.com/track/1e1JKLEDKP7hEQzJfNAgPl",
+      "plays": 1,
+      "last": "2026-12-03T11:22:06.014Z"
+    },
+    "6EDO9iiTtwNv6waLwa1UUq": {
+      "name": "POPSTAR (feat. Drake)",
+      "artist": "DJ Khaled, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02efaecb4b9cbae7c120d14617",
+      "url": "https://open.spotify.com/track/6EDO9iiTtwNv6waLwa1UUq",
+      "plays": 1,
+      "last": "2026-12-03T11:32:39.445Z"
+    },
+    "1jgTiNob5cVyXeJ3WgX5bL": {
+      "name": "Elizabeth Taylor",
+      "artist": "Taylor Swift",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d7812467811a7da6e6a44902",
+      "url": "https://open.spotify.com/track/1jgTiNob5cVyXeJ3WgX5bL",
+      "plays": 1,
+      "last": "2026-12-03T11:55:09.277Z"
+    },
+    "1GGeqXhhZSpH7BUzZbPnxU": {
+      "name": "MANNEQUIN",
+      "artist": "Che, xaviersobased",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/1GGeqXhhZSpH7BUzZbPnxU",
+      "plays": 1,
+      "last": "2026-12-03T12:46:05.624Z"
+    },
+    "01Lr5YepbgjXAWR9iOEyH1": {
+      "name": "Love Sosa",
+      "artist": "Chief Keef",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/01Lr5YepbgjXAWR9iOEyH1",
+      "plays": 1,
+      "last": "2026-12-03T12:50:15.726Z"
+    },
+    "6skC0VsaOZE1kG4CwXI2Zj": {
+      "name": "Sex Type Thing - 2017 Remaster",
+      "artist": "Stone Temple Pilots",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b8bc0f023ff7a1c6663f28ec",
+      "url": "https://open.spotify.com/track/6skC0VsaOZE1kG4CwXI2Zj",
+      "plays": 1,
+      "last": "2026-12-03T14:34:09.040Z"
+    },
+    "7sO5G9EABYOXQKNPNiE9NR": {
+      "name": "Ric Flair Drip (with Metro Boomin)",
+      "artist": "Offset, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed",
+      "url": "https://open.spotify.com/track/7sO5G9EABYOXQKNPNiE9NR",
+      "plays": 2,
+      "last": "2026-12-03T20:05:10.498Z"
+    },
+    "0eaVIYo2zeOaGJeqZ5TwYz": {
+      "name": "No Pole",
+      "artist": "Don Toliver",
+      "art": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
+      "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
+      "plays": 1,
+      "last": "2026-12-03T20:11:24.836Z"
+    },
+    "5oh8p4knULX5rZGxdQFKzY": {
+      "name": "i need u",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/5oh8p4knULX5rZGxdQFKzY",
+      "plays": 1,
+      "last": "2026-12-03T20:16:26.035Z"
+    },
+    "2ydagYqcyFfRtQPzKc5E8l": {
+      "name": "I SEEEEEE YOU BABY BOI",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/2ydagYqcyFfRtQPzKc5E8l",
+      "plays": 1,
+      "last": "2026-12-03T20:19:09.832Z"
+    },
+    "1pfwOQKJsRRBf6NdYO4Qog": {
+      "name": "Dark Knight Dummo (feat. Travis Scott)",
+      "artist": "Trippie Redd, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e71ccb392305961631deb63b",
+      "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
+      "plays": 2,
+      "last": "2026-12-03T20:34:56.119Z"
+    },
+    "3DK90400cDlV5WUJPraMph": {
+      "name": "Ran To Atlanta (feat. Future & Molly Santana)",
+      "artist": "Drake, Future, Molly Santana",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fe9d3ab9adb1d3b59835b81c",
+      "url": "https://open.spotify.com/track/3DK90400cDlV5WUJPraMph",
+      "plays": 2,
+      "last": "2026-12-03T21:47:38.701Z"
+    },
+    "4rXLjWdF2ZZpXCVTfWcshS": {
+      "name": "fukumean",
+      "artist": "Gunna",
+      "art": "https://i.scdn.co/image/ab67616d00001e021e0b04676fae1205f4853706",
+      "url": "https://open.spotify.com/track/4rXLjWdF2ZZpXCVTfWcshS",
+      "plays": 1,
+      "last": "2026-12-03T21:51:41.601Z"
+    },
+    "17BcTd9O7iLnHQfGo31ntV": {
+      "name": "deaf note (with Playboi Carti)",
+      "artist": "Ken Carson, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/17BcTd9O7iLnHQfGo31ntV",
+      "plays": 1,
+      "last": "2026-12-03T22:03:41.160Z"
+    },
+    "5YP6yKgGGsXKukqxXypVAf": {
+      "name": "F&N",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e029dfb465e2ff064855a0db924",
+      "url": "https://open.spotify.com/track/5YP6yKgGGsXKukqxXypVAf",
+      "plays": 1,
+      "last": "2026-12-03T22:07:04.459Z"
+    },
+    "5k38wzpLb15YgncyWdTZE4": {
+      "name": "Him & I (with Halsey)",
+      "artist": "G-Eazy, Halsey",
+      "art": "https://i.scdn.co/image/ab67616d00001e02046527a9c176f7c2916f3530",
+      "url": "https://open.spotify.com/track/5k38wzpLb15YgncyWdTZE4",
+      "plays": 1,
+      "last": "2026-12-03T22:18:13.360Z"
+    },
+    "0nq6sfr8z1R5KJ4XUk396e": {
+      "name": "Stay Schemin",
+      "artist": "Rick Ross, French Montana, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e025352ff7a09fd78a78ed4e9ba",
+      "url": "https://open.spotify.com/track/0nq6sfr8z1R5KJ4XUk396e",
+      "plays": 1,
+      "last": "2026-12-03T22:31:01.455Z"
+    },
+    "2Hr65BKo9hoQNsTeKEJSuu": {
+      "name": "Lose It",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/2Hr65BKo9hoQNsTeKEJSuu",
+      "plays": 1,
+      "last": "2026-12-03T22:35:13.496Z"
+    },
+    "3P5mHpWlBKCJUVYz9QvOAd": {
+      "name": "Naked",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/3P5mHpWlBKCJUVYz9QvOAd",
+      "plays": 1,
+      "last": "2026-12-03T22:37:59.635Z"
+    },
+    "4V9ynsDPwHtdItksqjuRu0": {
+      "name": "Brand New Draco",
+      "artist": "21 Savage, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e026a7e6ceda5e779fbb6ec1ba8",
+      "url": "https://open.spotify.com/track/4V9ynsDPwHtdItksqjuRu0",
+      "plays": 1,
+      "last": "2026-12-03T22:43:22.166Z"
     }
   }
 }
