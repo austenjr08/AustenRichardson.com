@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-04T21:32:55.757Z",
-  "updated": "2026-12-04T22:38:24.386Z",
+  "cursor": "2026-12-05T03:41:39.871Z",
+  "updated": "2026-12-05T04:31:02.470Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -1210,6 +1210,54 @@
       "url": "https://open.spotify.com/track/3hDp5jRxvtD31giFGUaE1x",
       "plays": 1,
       "last": "2026-12-04T21:32:55.757Z"
+    },
+    "34tz0eDhGuFErIuW3q4mPX": {
+      "name": "On BS",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/34tz0eDhGuFErIuW3q4mPX",
+      "plays": 1,
+      "last": "2026-12-04T21:42:03.146Z"
+    },
+    "0YYMXRKWFKESvU7XVK5JlE": {
+      "name": "Off The Grid",
+      "artist": "Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c5663e50de353981ed2b1a37",
+      "url": "https://open.spotify.com/track/0YYMXRKWFKESvU7XVK5JlE",
+      "plays": 1,
+      "last": "2026-12-05T02:39:07.319Z"
+    },
+    "7wkqBIb3TzcrRNJEetu8rM": {
+      "name": "Trevon O'Ryan Echols",
+      "artist": "Nine Vicious",
+      "art": "https://i.scdn.co/image/ab67616d00001e029382b279fa552e0fae460a85",
+      "url": "https://open.spotify.com/track/7wkqBIb3TzcrRNJEetu8rM",
+      "plays": 1,
+      "last": "2026-12-05T02:44:13.279Z"
+    },
+    "7FYH5AW3bVfZHJIQpq3UOA": {
+      "name": "I Don't Fuck With You",
+      "artist": "Big Sean, E-40",
+      "art": "https://i.scdn.co/image/ab67616d00001e0250192d5f728fea13fb3af203",
+      "url": "https://open.spotify.com/track/7FYH5AW3bVfZHJIQpq3UOA",
+      "plays": 2,
+      "last": "2026-12-05T03:29:24.062Z"
+    },
+    "7GeTsDIc5ykNB6lORO6Cee": {
+      "name": "Circo Loco",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/7GeTsDIc5ykNB6lORO6Cee",
+      "plays": 1,
+      "last": "2026-12-05T03:39:03.245Z"
+    },
+    "0MXDf9fE4wPgzpXu8kTBHv": {
+      "name": "Over The Top (feat. Drake)",
+      "artist": "Smiley, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d1d3a3873487005d8ee62f9d",
+      "url": "https://open.spotify.com/track/0MXDf9fE4wPgzpXu8kTBHv",
+      "plays": 1,
+      "last": "2026-12-05T03:41:39.871Z"
     }
   }
 }
