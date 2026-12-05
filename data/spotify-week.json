@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-05T03:41:39.871Z",
-  "updated": "2026-12-05T04:31:02.470Z",
+  "cursor": "2026-12-05T20:04:12.359Z",
+  "updated": "2026-12-05T22:23:45.565Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -840,8 +840,8 @@
       "artist": "Juice WRLD, YoungBoy Never Broke Again",
       "art": "https://i.scdn.co/image/ab67616d00001e025b4bee4c0dfe7f1ec4b2cc6d",
       "url": "https://open.spotify.com/track/6Gg1gjgKi2AK4e0qzsR7sd",
-      "plays": 2,
-      "last": "2026-12-02T22:25:15.978Z"
+      "plays": 3,
+      "last": "2026-12-05T19:58:39.202Z"
     },
     "0zLClc0emc6qUeV1p5nc99": {
       "name": "No More Parties In LA",
@@ -1258,6 +1258,30 @@
       "url": "https://open.spotify.com/track/0MXDf9fE4wPgzpXu8kTBHv",
       "plays": 1,
       "last": "2026-12-05T03:41:39.871Z"
+    },
+    "3BCQW29mk4HJTypRKVLEqQ": {
+      "name": "Yoko",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02584ecfa79a1a2748e4cf4c88",
+      "url": "https://open.spotify.com/track/3BCQW29mk4HJTypRKVLEqQ",
+      "plays": 1,
+      "last": "2026-12-05T03:41:47.913Z"
+    },
+    "5FArNjfGgECpqKyWeY7UNW": {
+      "name": "Tony Montana Flow",
+      "artist": "Chief Keef",
+      "art": "https://i.scdn.co/image/ab67616d00001e024eecd9c840fa38687e6fe009",
+      "url": "https://open.spotify.com/track/5FArNjfGgECpqKyWeY7UNW",
+      "plays": 1,
+      "last": "2026-12-05T20:01:02.157Z"
+    },
+    "1jYiIOC5d6soxkJP81fxq2": {
+      "name": "I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",
+      "artist": "DJ Khaled, Justin Bieber, Quavo, Chance the Rapper, Lil Wayne",
+      "art": "https://i.scdn.co/image/ab67616d00001e027a993075e27042a11896b8fb",
+      "url": "https://open.spotify.com/track/1jYiIOC5d6soxkJP81fxq2",
+      "plays": 1,
+      "last": "2026-12-05T20:04:12.359Z"
     }
   }
 }
