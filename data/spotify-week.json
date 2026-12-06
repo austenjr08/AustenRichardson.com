@@ -1,6 +1,31 @@
 {
   "weekStart": "2026-12-06T05:00:00.000Z",
-  "cursor": "2026-12-06T01:19:15.806Z",
-  "updated": "2026-12-06T13:44:25.762Z",
-  "tracks": {}
+  "cursor": "2026-12-06T18:22:34.890Z",
+  "updated": "2026-12-06T21:57:59.692Z",
+  "tracks": {
+    "31bsuKDOzFGzBAoXxtnAJm": {
+      "name": "I Guess It’s Fuck Me",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/31bsuKDOzFGzBAoXxtnAJm",
+      "plays": 1,
+      "last": "2026-12-06T08:34:11.408Z"
+    },
+    "6pcywuOeGGWeOQzdUyti6k": {
+      "name": "Glock In My Lap",
+      "artist": "21 Savage, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e026a7e6ceda5e779fbb6ec1ba8",
+      "url": "https://open.spotify.com/track/6pcywuOeGGWeOQzdUyti6k",
+      "plays": 1,
+      "last": "2026-12-06T18:19:57.569Z"
+    },
+    "1BNvadXnbiSf3ZofMMdDYK": {
+      "name": "Crazy Story",
+      "artist": "King Von",
+      "art": "https://i.scdn.co/image/ab67616d00001e027155e10eafd9c0aa6ff2a707",
+      "url": "https://open.spotify.com/track/1BNvadXnbiSf3ZofMMdDYK",
+      "plays": 1,
+      "last": "2026-12-06T18:22:34.890Z"
+    }
+  }
 }
