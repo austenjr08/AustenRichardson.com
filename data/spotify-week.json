@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-29T05:00:00.000Z",
-  "cursor": "2026-12-05T20:04:12.359Z",
-  "updated": "2026-12-05T22:23:45.565Z",
+  "cursor": "2026-12-06T01:19:15.806Z",
+  "updated": "2026-12-06T04:03:49.833Z",
   "tracks": {
     "1rfofaqEpACxVEHIZBJe6W": {
       "name": "Havana (feat. Young Thug)",
@@ -568,8 +568,8 @@
       "artist": "G-Eazy",
       "art": "https://i.scdn.co/image/ab67616d00001e02fd6e05ae985e95d27e4802c8",
       "url": "https://open.spotify.com/track/6s3fRCeYOdwKDCrC9jI9wT",
-      "plays": 2,
-      "last": "2026-12-02T19:44:51.190Z"
+      "plays": 3,
+      "last": "2026-12-06T01:19:15.806Z"
     },
     "15JRvf02KKGHKgC31jrpuh": {
       "name": "Meh",
@@ -1282,6 +1282,38 @@
       "url": "https://open.spotify.com/track/1jYiIOC5d6soxkJP81fxq2",
       "plays": 1,
       "last": "2026-12-05T20:04:12.359Z"
+    },
+    "1UGD3lW3tDmgZfAVDh6w7r": {
+      "name": "Devil In A New Dress",
+      "artist": "Kanye West, Rick Ross",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
+      "url": "https://open.spotify.com/track/1UGD3lW3tDmgZfAVDh6w7r",
+      "plays": 1,
+      "last": "2026-12-05T23:02:21.122Z"
+    },
+    "6Yqmv7XJLCrQEauMbPGZSw": {
+      "name": "Maria I'm Drunk (feat. Justin Bieber & Young Thug)",
+      "artist": "Travis Scott, Justin Bieber, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f8000675abb4d2d1f4543fc4",
+      "url": "https://open.spotify.com/track/6Yqmv7XJLCrQEauMbPGZSw",
+      "plays": 1,
+      "last": "2026-12-05T23:10:07.059Z"
+    },
+    "5wG3HvLhF6Y5KTGlK0IW3J": {
+      "name": "Trance (with Travis Scott & Young Thug)",
+      "artist": "Metro Boomin, Travis Scott, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/5wG3HvLhF6Y5KTGlK0IW3J",
+      "plays": 1,
+      "last": "2026-12-05T23:10:31.172Z"
+    },
+    "18gsghtuAqdYVqeNhhFxG6": {
+      "name": "Answer Me",
+      "artist": "Nine Vicious Vault",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202f4bc52e6392456b8131b6b",
+      "url": "https://open.spotify.com/track/18gsghtuAqdYVqeNhhFxG6",
+      "plays": 1,
+      "last": "2026-12-06T01:05:27.573Z"
     }
   }
 }
