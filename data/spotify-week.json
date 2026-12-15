@@ -1,31 +1,231 @@
 {
-  "weekStart": "2026-12-06T05:00:00.000Z",
-  "cursor": "2026-12-06T18:22:34.890Z",
-  "updated": "2026-12-06T21:57:59.692Z",
+  "weekStart": "2026-12-13T05:00:00.000Z",
+  "cursor": "2026-12-15T02:48:18.767Z",
+  "updated": "2026-12-15T02:53:28.032Z",
   "tracks": {
-    "31bsuKDOzFGzBAoXxtnAJm": {
-      "name": "I Guess It’s Fuck Me",
-      "artist": "Drake",
-      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
-      "url": "https://open.spotify.com/track/31bsuKDOzFGzBAoXxtnAJm",
+    "4URQKHMxklDp1WQY0c6lZu": {
+      "name": "Tunnel Vision",
+      "artist": "Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e021ffad08b4c05632290d56584",
+      "url": "https://open.spotify.com/track/4URQKHMxklDp1WQY0c6lZu",
       "plays": 1,
-      "last": "2026-12-06T08:34:11.408Z"
+      "last": "2026-12-13T21:05:54.915Z"
     },
-    "6pcywuOeGGWeOQzdUyti6k": {
-      "name": "Glock In My Lap",
-      "artist": "21 Savage, Metro Boomin",
-      "art": "https://i.scdn.co/image/ab67616d00001e026a7e6ceda5e779fbb6ec1ba8",
-      "url": "https://open.spotify.com/track/6pcywuOeGGWeOQzdUyti6k",
+    "40oKW22ZNNkEdZLJTScaQI": {
+      "name": "Roll in Peace (feat. XXXTENTACION)",
+      "artist": "Kodak Black, XXXTENTACION",
+      "art": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7",
+      "url": "https://open.spotify.com/track/40oKW22ZNNkEdZLJTScaQI",
       "plays": 1,
-      "last": "2026-12-06T18:19:57.569Z"
+      "last": "2026-12-13T23:46:43.977Z"
     },
-    "1BNvadXnbiSf3ZofMMdDYK": {
-      "name": "Crazy Story",
-      "artist": "King Von",
-      "art": "https://i.scdn.co/image/ab67616d00001e027155e10eafd9c0aa6ff2a707",
-      "url": "https://open.spotify.com/track/1BNvadXnbiSf3ZofMMdDYK",
+    "5Z9KJZvQzH6PFmb8SNkxuk": {
+      "name": "INDUSTRY BABY (feat. Jack Harlow)",
+      "artist": "Lil Nas X, Jack Harlow",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f27e4bdc58ebe249a6b90da0",
+      "url": "https://open.spotify.com/track/5Z9KJZvQzH6PFmb8SNkxuk",
       "plays": 1,
-      "last": "2026-12-06T18:22:34.890Z"
+      "last": "2026-12-13T23:53:47.972Z"
+    },
+    "0lodMO0qK83vfPiiD7FMEt": {
+      "name": "TOPIA TWINS (feat. Rob49 & 21 Savage)",
+      "artist": "Travis Scott, Rob49, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/0lodMO0qK83vfPiiD7FMEt",
+      "plays": 2,
+      "last": "2026-12-13T23:59:51.136Z"
+    },
+    "4qG7hWhljsqqENL5PaLA2z": {
+      "name": "Let The Light In (feat. Father John Misty)",
+      "artist": "Lana Del Rey, Father John Misty",
+      "art": "https://i.scdn.co/image/ab67616d00001e0259ae8cf65d498afdd5585634",
+      "url": "https://open.spotify.com/track/4qG7hWhljsqqENL5PaLA2z",
+      "plays": 1,
+      "last": "2026-12-14T01:11:16.733Z"
+    },
+    "1o82DwNisONAd2mu1RcGE6": {
+      "name": "Margaret (feat. Bleachers)",
+      "artist": "Lana Del Rey, Bleachers",
+      "art": "https://i.scdn.co/image/ab67616d00001e0259ae8cf65d498afdd5585634",
+      "url": "https://open.spotify.com/track/1o82DwNisONAd2mu1RcGE6",
+      "plays": 1,
+      "last": "2026-12-14T01:20:40.601Z"
+    },
+    "3Ol2xnObFdKV9pmRD2t9x8": {
+      "name": "Look Back at It",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a5c7151899ae5da4f4382d54",
+      "url": "https://open.spotify.com/track/3Ol2xnObFdKV9pmRD2t9x8",
+      "plays": 1,
+      "last": "2026-12-14T01:44:56.577Z"
+    },
+    "4VSg5K1hnbmIg4PwRdY6wV": {
+      "name": "Shades Of Cool",
+      "artist": "Lana Del Rey",
+      "art": "https://i.scdn.co/image/ab67616d00001e021624590458126fc8b8c64c2f",
+      "url": "https://open.spotify.com/track/4VSg5K1hnbmIg4PwRdY6wV",
+      "plays": 1,
+      "last": "2026-12-14T02:21:01.098Z"
+    },
+    "4y9vLiQ9mQb6XNEtc4K6ou": {
+      "name": "Thunder",
+      "artist": "Lana Del Rey",
+      "art": "https://i.scdn.co/image/ab67616d00001e026946deb6f548e464b385ee0e",
+      "url": "https://open.spotify.com/track/4y9vLiQ9mQb6XNEtc4K6ou",
+      "plays": 1,
+      "last": "2026-12-14T02:25:22.183Z"
+    },
+    "6VZwnDUMkAZs36g6v9MVQX": {
+      "name": "Tomorrow Never Came (feat. Sean Ono Lennon)",
+      "artist": "Lana Del Rey, Sean Ono Lennon",
+      "art": "https://i.scdn.co/image/ab67616d00001e0295e2fd1accb339fa14878190",
+      "url": "https://open.spotify.com/track/6VZwnDUMkAZs36g6v9MVQX",
+      "plays": 2,
+      "last": "2026-12-15T02:44:21.975Z"
+    },
+    "003vvx7Niy0yvhvHt4a68B": {
+      "name": "Mr. Brightside",
+      "artist": "The Killers",
+      "art": "https://i.scdn.co/image/ab67616d00001e02ccdddd46119a4ff53eaf1f5d",
+      "url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
+      "plays": 1,
+      "last": "2026-12-14T03:00:40.448Z"
+    },
+    "2ML7vSeIZEmOCOiLUmz7Sv": {
+      "name": "Throw Away",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
+      "url": "https://open.spotify.com/track/2ML7vSeIZEmOCOiLUmz7Sv",
+      "plays": 1,
+      "last": "2026-12-14T03:05:56.981Z"
+    },
+    "6Jv7kjGkhY2fT4yuBF3aTz": {
+      "name": "Lover, You Should've Come Over",
+      "artist": "Jeff Buckley",
+      "art": "https://i.scdn.co/image/ab67616d00001e02afc2d1d2c8703a10aeded0af",
+      "url": "https://open.spotify.com/track/6Jv7kjGkhY2fT4yuBF3aTz",
+      "plays": 1,
+      "last": "2026-12-14T03:11:52.221Z"
+    },
+    "0e7ipj03S05BNilyu5bRzt": {
+      "name": "rockstar (feat. 21 Savage)",
+      "artist": "Post Malone, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b1c4b76e23414c9f20242268",
+      "url": "https://open.spotify.com/track/0e7ipj03S05BNilyu5bRzt",
+      "plays": 1,
+      "last": "2026-12-14T12:44:33.216Z"
+    },
+    "51KPr8se6FIn1T4WECvoKS": {
+      "name": "BROTHER STONE (FEAT. KODAK BLACK)",
+      "artist": "Don Toliver, Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e029a1a952b7616b7681c3ec3b5",
+      "url": "https://open.spotify.com/track/51KPr8se6FIn1T4WECvoKS",
+      "plays": 1,
+      "last": "2026-12-14T12:53:05.013Z"
+    },
+    "6hJjp4IbXc5bddl6RKutJr": {
+      "name": "MDMA (feat. Destroy Lonely)",
+      "artist": "Ken Carson, Destroy Lonely",
+      "art": "https://i.scdn.co/image/ab67616d00001e02aa2acda98644476f5086cd02",
+      "url": "https://open.spotify.com/track/6hJjp4IbXc5bddl6RKutJr",
+      "plays": 2,
+      "last": "2026-12-14T18:17:02.013Z"
+    },
+    "6tarvNiKnEjYMj1VZhlDqR": {
+      "name": "66",
+      "artist": "Lil Yachty, Trippie Redd",
+      "art": "https://i.scdn.co/image/ab67616d00001e022dd3f11b04f31d9acd49015b",
+      "url": "https://open.spotify.com/track/6tarvNiKnEjYMj1VZhlDqR",
+      "plays": 2,
+      "last": "2026-12-14T19:12:02.111Z"
+    },
+    "3sKz6Sd72K0ofPWcJPPk6H": {
+      "name": "Said Sum",
+      "artist": "Moneybagg Yo",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b0c27c2c071c9dbef50ee8d9",
+      "url": "https://open.spotify.com/track/3sKz6Sd72K0ofPWcJPPk6H",
+      "plays": 1,
+      "last": "2026-12-14T19:15:12.036Z"
+    },
+    "3hxs9hcC94e3fTpevrbMTh": {
+      "name": "Cartel",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e026f3676f3d941404a69fe5caf",
+      "url": "https://open.spotify.com/track/3hxs9hcC94e3fTpevrbMTh",
+      "plays": 1,
+      "last": "2026-12-14T19:16:38.640Z"
+    },
+    "2lpygKqzPFtItQ4ss3cgfb": {
+      "name": "Cinderella (feat. Ty Dolla $ign)",
+      "artist": "Mac Miller, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e022e92f776279eaf45d14a33fd",
+      "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
+      "plays": 1,
+      "last": "2026-12-14T19:19:45.443Z"
+    },
+    "6HSqyfGnsHYw9MmIpa9zlZ": {
+      "name": "Forever",
+      "artist": "Drake, Kanye West, Lil Wayne, Eminem",
+      "art": "https://i.scdn.co/image/ab67616d00001e027c22c8b9a5cfe27cd9914c4c",
+      "url": "https://open.spotify.com/track/6HSqyfGnsHYw9MmIpa9zlZ",
+      "plays": 1,
+      "last": "2026-12-14T19:49:00.587Z"
+    },
+    "14BX1vNexs7Wol6s4j5htB": {
+      "name": "WHATS LOVE",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/14BX1vNexs7Wol6s4j5htB",
+      "plays": 2,
+      "last": "2026-12-14T22:43:34.395Z"
+    },
+    "4UyE3xTsvuyovBIODvhDV0": {
+      "name": "vamp city (with OsamaSon)",
+      "artist": "Ken Carson, OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b637cdd5d2df5a1f47883029",
+      "url": "https://open.spotify.com/track/4UyE3xTsvuyovBIODvhDV0",
+      "plays": 1,
+      "last": "2026-12-14T22:45:51.257Z"
+    },
+    "4VS68hFMSdb6adNtXIBGIz": {
+      "name": "Back To Back (feat. Future & Southside)",
+      "artist": "Nardo Wick, Future, Southside",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b262adfc9db2c73e3abf99c4",
+      "url": "https://open.spotify.com/track/4VS68hFMSdb6adNtXIBGIz",
+      "plays": 2,
+      "last": "2026-12-14T22:52:08.657Z"
+    },
+    "21aDVa64pWR8SYQ7wBRMkd": {
+      "name": "CHARGE DEM HOES A FEE (with Future & Travis Scott)",
+      "artist": "Playboi Carti, Future, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/21aDVa64pWR8SYQ7wBRMkd",
+      "plays": 1,
+      "last": "2026-12-14T22:55:54.194Z"
+    },
+    "2xB46Bj9HZ4cr058yN4Pla": {
+      "name": "Secrets",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d148290875628f92fd2f9fa9",
+      "url": "https://open.spotify.com/track/2xB46Bj9HZ4cr058yN4Pla",
+      "plays": 1,
+      "last": "2026-12-14T22:58:08.045Z"
+    },
+    "0tISnxqgVmxqhVghsTi2Rr": {
+      "name": "With Them",
+      "artist": "Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350",
+      "url": "https://open.spotify.com/track/0tISnxqgVmxqhVghsTi2Rr",
+      "plays": 1,
+      "last": "2026-12-14T23:00:46.982Z"
+    },
+    "4qUtC2BwFC154Ha8YQRrkk": {
+      "name": "How to disappear",
+      "artist": "Lana Del Rey",
+      "art": "https://i.scdn.co/image/ab67616d00001e02879e9318cb9f4e05ee552ac9",
+      "url": "https://open.spotify.com/track/4qUtC2BwFC154Ha8YQRrkk",
+      "plays": 1,
+      "last": "2026-12-15T02:48:18.767Z"
     }
   }
 }
