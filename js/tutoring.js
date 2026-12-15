@@ -3,7 +3,7 @@
 // The page reads these values and fills them in, so there is only one place to change them.
 const TUTORING = {
   PRICE_30: 15, // dollars per 30-minute session
-  PRICE_60: 28, // dollars per 60-minute session
+  PRICE_60: 30, // dollars per 60-minute session (also shown as the hourly rate at the top)
 
   // Formspree form that forwards contact-form messages to your email.
   // (If this is ever emptied, the form falls back to opening the visitor's email app.)
