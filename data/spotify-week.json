@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-15T02:48:18.767Z",
-  "updated": "2026-12-15T02:53:28.032Z",
+  "cursor": "2026-12-15T18:12:17.832Z",
+  "updated": "2026-12-15T21:52:55.379Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -208,8 +208,8 @@
       "artist": "A Boogie Wit da Hoodie",
       "art": "https://i.scdn.co/image/ab67616d00001e02d148290875628f92fd2f9fa9",
       "url": "https://open.spotify.com/track/2xB46Bj9HZ4cr058yN4Pla",
-      "plays": 1,
-      "last": "2026-12-14T22:58:08.045Z"
+      "plays": 2,
+      "last": "2026-12-15T13:13:11.803Z"
     },
     "0tISnxqgVmxqhVghsTi2Rr": {
       "name": "With Them",
@@ -226,6 +226,222 @@
       "url": "https://open.spotify.com/track/4qUtC2BwFC154Ha8YQRrkk",
       "plays": 1,
       "last": "2026-12-15T02:48:18.767Z"
+    },
+    "1Vk4yRsz0iBzDiZEoFMQyv": {
+      "name": "Mia & Sebastian’s Theme",
+      "artist": "Justin Hurwitz",
+      "art": "https://i.scdn.co/image/ab67616d00001e020bdf4dd39843ad48c5b66bc4",
+      "url": "https://open.spotify.com/track/1Vk4yRsz0iBzDiZEoFMQyv",
+      "plays": 1,
+      "last": "2026-12-15T02:59:07.645Z"
+    },
+    "4StTpr2rt9cNqeDsu1bqFk": {
+      "name": "you ready?",
+      "artist": "Nettspend",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c43db80bd5f5f090c02a2a41",
+      "url": "https://open.spotify.com/track/4StTpr2rt9cNqeDsu1bqFk",
+      "plays": 1,
+      "last": "2026-12-15T03:18:09.046Z"
+    },
+    "0V4l4GQhgnWQGtCWpvA7va": {
+      "name": "Crew Love",
+      "artist": "Drake, The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
+      "url": "https://open.spotify.com/track/0V4l4GQhgnWQGtCWpvA7va",
+      "plays": 1,
+      "last": "2026-12-15T03:43:14.416Z"
+    },
+    "0wlsgzAk1LaO8MMoXxpz7W": {
+      "name": "Duvet - Acoustic",
+      "artist": "bôa",
+      "art": "https://i.scdn.co/image/ab67616d00001e026173e498401502583046f42c",
+      "url": "https://open.spotify.com/track/0wlsgzAk1LaO8MMoXxpz7W",
+      "plays": 1,
+      "last": "2026-12-15T03:48:47.113Z"
+    },
+    "3xeUGZOR1jTK1xDBmwtprn": {
+      "name": "I'm God",
+      "artist": "Lil B",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d55627f3eab6e7599a490e5d",
+      "url": "https://open.spotify.com/track/3xeUGZOR1jTK1xDBmwtprn",
+      "plays": 1,
+      "last": "2026-12-15T03:54:02.908Z"
+    },
+    "0FZSug11WYcGKlgv1HPF69": {
+      "name": "B.O.R. (Birth of Rap)",
+      "artist": "Lil B",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d55627f3eab6e7599a490e5d",
+      "url": "https://open.spotify.com/track/0FZSug11WYcGKlgv1HPF69",
+      "plays": 1,
+      "last": "2026-12-15T03:59:42.275Z"
+    },
+    "70L6nHORQsblY813yNqUR3": {
+      "name": "Cherry Waves",
+      "artist": "Deftones",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c869fa3b4e0ce4dd9818a40e",
+      "url": "https://open.spotify.com/track/70L6nHORQsblY813yNqUR3",
+      "plays": 1,
+      "last": "2026-12-15T04:05:00.386Z"
+    },
+    "6GCW5Muk3u0cM5QTkS4C9a": {
+      "name": "The One That Got Away",
+      "artist": "Katy Perry",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243219fb4e2c45a0b7df6ef87",
+      "url": "https://open.spotify.com/track/6GCW5Muk3u0cM5QTkS4C9a",
+      "plays": 1,
+      "last": "2026-12-15T04:08:48.191Z"
+    },
+    "2Q3jFbyE61mCjS3SkW4toJ": {
+      "name": "Race My Mind",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/2Q3jFbyE61mCjS3SkW4toJ",
+      "plays": 1,
+      "last": "2026-12-15T04:14:55.549Z"
+    },
+    "3w3y8KPTfNeOKPiqUTakBh": {
+      "name": "Locked out of Heaven",
+      "artist": "Bruno Mars",
+      "art": "https://i.scdn.co/image/ab67616d00001e02926f43e7cce571e62720fd46",
+      "url": "https://open.spotify.com/track/3w3y8KPTfNeOKPiqUTakBh",
+      "plays": 1,
+      "last": "2026-12-15T04:18:49.503Z"
+    },
+    "68qeaZhtMZ6abrJCYt6nQn": {
+      "name": "RATHER LIE (with The Weeknd)",
+      "artist": "Playboi Carti, The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/68qeaZhtMZ6abrJCYt6nQn",
+      "plays": 1,
+      "last": "2026-12-15T04:56:47.952Z"
+    },
+    "7a86XRg84qjasly9f6bPSD": {
+      "name": "We Are Young (feat. Janelle Monáe)",
+      "artist": "fun., Janelle Monáe",
+      "art": "https://i.scdn.co/image/ab67616d00001e0205fb4e9947c6edaf3836766e",
+      "url": "https://open.spotify.com/track/7a86XRg84qjasly9f6bPSD",
+      "plays": 2,
+      "last": "2026-12-15T12:42:39.658Z"
+    },
+    "7LqHM8vXewc8jxsM7VBVUj": {
+      "name": "love hate",
+      "artist": "xaviersobased",
+      "art": "https://i.scdn.co/image/ab67616d00001e029d2ed644358b6ec160c4c507",
+      "url": "https://open.spotify.com/track/7LqHM8vXewc8jxsM7VBVUj",
+      "plays": 1,
+      "last": "2026-12-15T12:51:01.467Z"
+    },
+    "3j3SfV4hAcR4XjCvW393Gr": {
+      "name": "POP OUT",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/3j3SfV4hAcR4XjCvW393Gr",
+      "plays": 1,
+      "last": "2026-12-15T12:55:59.106Z"
+    },
+    "3MyUuCaMOoE4t7HEF49DDm": {
+      "name": "Congrats",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e026f3676f3d941404a69fe5caf",
+      "url": "https://open.spotify.com/track/3MyUuCaMOoE4t7HEF49DDm",
+      "plays": 1,
+      "last": "2026-12-15T13:01:04.746Z"
+    },
+    "5uQOauh47VFt3B2kV9kRXw": {
+      "name": "My Shit",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f2baf6d743ae26f97777f026",
+      "url": "https://open.spotify.com/track/5uQOauh47VFt3B2kV9kRXw",
+      "plays": 1,
+      "last": "2026-12-15T13:19:08.293Z"
+    },
+    "1sPt5aSjhjwpzP2jEPwDCK": {
+      "name": "fuk 12",
+      "artist": "bleood",
+      "art": "https://i.scdn.co/image/ab67616d00001e025e9ec5f3bd65f251d2a87eeb",
+      "url": "https://open.spotify.com/track/1sPt5aSjhjwpzP2jEPwDCK",
+      "plays": 1,
+      "last": "2026-12-15T14:08:30.050Z"
+    },
+    "5DRS7YEe1bwGJLDGviT3CD": {
+      "name": "Don't Tap That Glass / Tweakin'",
+      "artist": "Tyler, The Creator",
+      "art": "https://i.scdn.co/image/ab67616d00001e024b7fbb849ed845ddedcce346",
+      "url": "https://open.spotify.com/track/5DRS7YEe1bwGJLDGviT3CD",
+      "plays": 1,
+      "last": "2026-12-15T14:12:16.489Z"
+    },
+    "50wkDxcIfamIajKwmgp0iB": {
+      "name": "HANDGUN (feat. A$AP Rocky)",
+      "artist": "YG, A$AP Rocky",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f43405f32dfe1c07777c06af",
+      "url": "https://open.spotify.com/track/50wkDxcIfamIajKwmgp0iB",
+      "plays": 1,
+      "last": "2026-12-15T14:20:44.785Z"
+    },
+    "2ZL7WZcjuYKi1KUDtp4kCC": {
+      "name": "Spin Bout U",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/2ZL7WZcjuYKi1KUDtp4kCC",
+      "plays": 1,
+      "last": "2026-12-15T14:24:19.883Z"
+    },
+    "3hadAXHFtkJzzu5qs9ZYb2": {
+      "name": "Rehhab",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e026f3676f3d941404a69fe5caf",
+      "url": "https://open.spotify.com/track/3hadAXHFtkJzzu5qs9ZYb2",
+      "plays": 1,
+      "last": "2026-12-15T14:33:50.177Z"
+    },
+    "5yphqi9NLM4r8e4litl07S": {
+      "name": "Need It",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e026f3676f3d941404a69fe5caf",
+      "url": "https://open.spotify.com/track/5yphqi9NLM4r8e4litl07S",
+      "plays": 1,
+      "last": "2026-12-15T14:35:27.279Z"
+    },
+    "4EwwfFCckvI9uM0nEVVDa0": {
+      "name": "X & Sex",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e1f991574784daee71f12551",
+      "url": "https://open.spotify.com/track/4EwwfFCckvI9uM0nEVVDa0",
+      "plays": 2,
+      "last": "2026-12-15T15:06:25.347Z"
+    },
+    "3lAEHk0eZzMKtCUFLXz8Ln": {
+      "name": "RADAR",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/3lAEHk0eZzMKtCUFLXz8Ln",
+      "plays": 2,
+      "last": "2026-12-15T17:51:52.246Z"
+    },
+    "3dl8bSF08LQfCf4T6CCksf": {
+      "name": "On That Time",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/3dl8bSF08LQfCf4T6CCksf",
+      "plays": 1,
+      "last": "2026-12-15T17:58:53.169Z"
+    },
+    "4jbmgIyjGoXjY01XxatOx6": {
+      "name": "Dark Horse",
+      "artist": "Katy Perry, Juicy J",
+      "art": "https://i.scdn.co/image/ab67616d00001e021e9a057052d59004caf47e22",
+      "url": "https://open.spotify.com/track/4jbmgIyjGoXjY01XxatOx6",
+      "plays": 1,
+      "last": "2026-12-15T18:02:29.136Z"
+    },
+    "4gtoRhhIptcXoonb8OssM6": {
+      "name": "Jennifer’s Body",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/4gtoRhhIptcXoonb8OssM6",
+      "plays": 2,
+      "last": "2026-12-15T18:12:17.832Z"
     }
   }
 }
