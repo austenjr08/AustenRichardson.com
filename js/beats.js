@@ -1,8 +1,10 @@
 // Beats page. EDIT HERE to add a beat:
-//   1. Put the audio file (mp3) in the beats/audio/ folder.
-//   2. Add a line to the list below: { name: 'Beat name', file: 'audio/file-name.mp3' },
+//   1. Put the audio file (m4a or mp3) in the beats/audio/ folder.
+//   2. Add a line to the list below: { name: 'Beat name', info: '140 BPM', file: 'audio/file-name.m4a' },
+//      (info is optional small text next to the name)
 // Beats show on the page in this order.
 const BEATS = [
+  { name: 'Flamethrower', info: '153 BPM', file: 'audio/flamethrower.m4a' },
 ];
 
 (() => {
@@ -19,7 +21,7 @@ const BEATS = [
     const li = document.createElement('li');
     li.className = 'beat';
     li.innerHTML = `
-      <p class="beat-name" id="beat-${i}"></p>
+      <p class="beat-name" id="beat-${i}"><span class="beat-title"></span><span class="beat-info"></span></p>
       <div class="beat-row">
         <button class="beat-play" type="button" aria-describedby="beat-${i}" aria-label="Play">
           <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
@@ -30,7 +32,8 @@ const BEATS = [
         </div>
         <span class="beat-time">0:00</span>
       </div>`;
-    li.querySelector('.beat-name').textContent = beat.name;
+    li.querySelector('.beat-title').textContent = beat.name;
+    li.querySelector('.beat-info').textContent = beat.info || '';
     list.appendChild(li);
 
     // Plain audio element with no visible controls, so there's no download button or menu.

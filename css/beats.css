@@ -12,7 +12,9 @@
 }
 .beat.playing { border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 
-.beat-name { margin: 0 0 12px; font-size: 17px; color: var(--text); }
+.beat-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; font-size: 17px; color: var(--text); }
+.beat-info { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.beat-info:empty { display: none; }
 
 .beat-row { display: flex; align-items: center; gap: 14px; }
 
