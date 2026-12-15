@@ -28,6 +28,8 @@
 
 .t-hero { margin: 12px 0 8px; }
 .about-line { margin: 0 0 6px; font-size: 16px; color: rgba(233, 236, 255, 0.85); }
+.rate { margin: 4px 0 6px; font-size: 30px; font-weight: 300; color: var(--accent); }
+.rate .per { font-size: 16px; color: var(--muted); margin-left: 2px; }
 .location { margin: 0 0 20px; color: var(--muted); font-size: 15px; }
 .t-cta { display: flex; flex-wrap: wrap; gap: 10px; }
 

@@ -1,0 +1,72 @@
+/* Beats page. Builds on page.css. */
+.beats { display: grid; gap: 14px; margin: 8px 0 0; padding: 0; list-style: none; }
+
+.beat {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(6, 8, 22, 0.92);
+  transition: border-color 0.2s;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.beat.playing { border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+
+.beat-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; font-size: 17px; color: var(--text); }
+.beat-info { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.beat-info:empty { display: none; }
+
+.beat-row { display: flex; align-items: center; gap: 14px; }
+
+.beat-play {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  color: #02030a;
+  background: var(--accent);
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: filter 0.2s, transform 0.1s;
+}
+.beat-play:hover { filter: brightness(1.1); }
+.beat-play:active { transform: scale(0.95); }
+.beat-play svg { width: 22px; height: 22px; }
+.beat-play .i-pause, .beat.playing .beat-play .i-play { display: none; }
+.beat.playing .beat-play .i-pause { display: block; }
+
+.beat-bar {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  overflow: hidden;
+}
+.beat-fill { width: 0; height: 100%; background: var(--accent); border-radius: inherit; }
+
+.beat-time { flex: none; min-width: 3.2em; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+
+.beat-empty { color: var(--muted); }
+
+.beat-play:focus-visible, .beat-bar:focus-visible, .beats-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.beats-contact { margin-top: 40px; }
+.beats-contact p { color: rgba(233, 236, 255, 0.85); }
+.beats-btn {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 11px 22px;
+  font-size: 15px;
+  color: #02030a;
+  background: var(--accent);
+  border-radius: 999px;
+  overflow-wrap: anywhere;
+}
+.beats-btn:hover { text-decoration: none; filter: brightness(1.1); }
