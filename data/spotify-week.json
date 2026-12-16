@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-15T18:12:17.832Z",
-  "updated": "2026-12-15T21:52:55.379Z",
+  "cursor": "2026-12-16T02:35:34.842Z",
+  "updated": "2026-12-16T09:53:33.120Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -248,8 +248,8 @@
       "artist": "Drake, The Weeknd",
       "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
       "url": "https://open.spotify.com/track/0V4l4GQhgnWQGtCWpvA7va",
-      "plays": 1,
-      "last": "2026-12-15T03:43:14.416Z"
+      "plays": 2,
+      "last": "2026-12-16T02:35:34.842Z"
     },
     "0wlsgzAk1LaO8MMoXxpz7W": {
       "name": "Duvet - Acoustic",
@@ -442,6 +442,54 @@
       "url": "https://open.spotify.com/track/4gtoRhhIptcXoonb8OssM6",
       "plays": 2,
       "last": "2026-12-15T18:12:17.832Z"
+    },
+    "4wx9W1JGS7ezSJVivMs4VM": {
+      "name": "Kills",
+      "artist": "Chief Keef",
+      "art": "https://i.scdn.co/image/ab67616d00001e0200b293022c97e5457956b142",
+      "url": "https://open.spotify.com/track/4wx9W1JGS7ezSJVivMs4VM",
+      "plays": 1,
+      "last": "2026-12-15T18:21:10.273Z"
+    },
+    "6LxSe8YmdPxy095Ux6znaQ": {
+      "name": "Headlines",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
+      "url": "https://open.spotify.com/track/6LxSe8YmdPxy095Ux6znaQ",
+      "plays": 1,
+      "last": "2026-12-16T00:40:11.979Z"
+    },
+    "5z1Gj2B7Pv82OvJBs40Xrg": {
+      "name": "RIRI",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/5z1Gj2B7Pv82OvJBs40Xrg",
+      "plays": 1,
+      "last": "2026-12-16T00:43:03.623Z"
+    },
+    "0trHOzAhNpGCsGBEu7dOJo": {
+      "name": "N.Y. State of Mind",
+      "artist": "Nas",
+      "art": "https://i.scdn.co/image/ab67616d00001e0271d840defb002ed3b180f7cd",
+      "url": "https://open.spotify.com/track/0trHOzAhNpGCsGBEu7dOJo",
+      "plays": 1,
+      "last": "2026-12-16T00:50:58.399Z"
+    },
+    "0AORGtLLE3VM2M9J7BbP4d": {
+      "name": "POP OUT Extended Intro",
+      "artist": "YNG Melodies",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d0c25b7f3f2cfb19e17bdd16",
+      "url": "https://open.spotify.com/track/0AORGtLLE3VM2M9J7BbP4d",
+      "plays": 1,
+      "last": "2026-12-16T02:01:54.773Z"
+    },
+    "0JYqvO586bRPhUJCeF2qpZ": {
+      "name": "Tryna Get Down",
+      "artist": "surelynotsibi42, knivesysl, 324hyperr",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b7c1c22b4df9064d8ff1a17a",
+      "url": "https://open.spotify.com/track/0JYqvO586bRPhUJCeF2qpZ",
+      "plays": 1,
+      "last": "2026-12-16T02:06:46.049Z"
     }
   }
 }
