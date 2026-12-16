@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-16T02:35:34.842Z",
-  "updated": "2026-12-16T09:53:33.120Z",
+  "cursor": "2026-12-16T19:53:54.545Z",
+  "updated": "2026-12-16T19:58:13.962Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -136,8 +136,8 @@
       "artist": "Lil Yachty, Trippie Redd",
       "art": "https://i.scdn.co/image/ab67616d00001e022dd3f11b04f31d9acd49015b",
       "url": "https://open.spotify.com/track/6tarvNiKnEjYMj1VZhlDqR",
-      "plays": 2,
-      "last": "2026-12-14T19:12:02.111Z"
+      "plays": 3,
+      "last": "2026-12-16T18:28:43.371Z"
     },
     "3sKz6Sd72K0ofPWcJPPk6H": {
       "name": "Said Sum",
@@ -248,8 +248,8 @@
       "artist": "Drake, The Weeknd",
       "art": "https://i.scdn.co/image/ab67616d00001e02c7ea04a9b455e3f68ef82550",
       "url": "https://open.spotify.com/track/0V4l4GQhgnWQGtCWpvA7va",
-      "plays": 2,
-      "last": "2026-12-16T02:35:34.842Z"
+      "plays": 3,
+      "last": "2026-12-16T12:41:37.325Z"
     },
     "0wlsgzAk1LaO8MMoXxpz7W": {
       "name": "Duvet - Acoustic",
@@ -312,8 +312,8 @@
       "artist": "Playboi Carti, The Weeknd",
       "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
       "url": "https://open.spotify.com/track/68qeaZhtMZ6abrJCYt6nQn",
-      "plays": 1,
-      "last": "2026-12-15T04:56:47.952Z"
+      "plays": 2,
+      "last": "2026-12-16T19:07:18.058Z"
     },
     "7a86XRg84qjasly9f6bPSD": {
       "name": "We Are Young (feat. Janelle Monáe)",
@@ -490,6 +490,166 @@
       "url": "https://open.spotify.com/track/0JYqvO586bRPhUJCeF2qpZ",
       "plays": 1,
       "last": "2026-12-16T02:06:46.049Z"
+    },
+    "7HcGqTORHDBsoC3HX6u83t": {
+      "name": "Ghoul",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/7HcGqTORHDBsoC3HX6u83t",
+      "plays": 1,
+      "last": "2026-12-16T12:48:29.661Z"
+    },
+    "11pEKMLmavDu8fxOB5QjbQ": {
+      "name": "Pipe Down",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/11pEKMLmavDu8fxOB5QjbQ",
+      "plays": 2,
+      "last": "2026-12-16T15:38:45.322Z"
+    },
+    "0cbVD7WpHVdHUKwoolzhCZ": {
+      "name": "FUK SUMN",
+      "artist": "¥$, Kanye West, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e029c654f315df05ae7c6ec8980",
+      "url": "https://open.spotify.com/track/0cbVD7WpHVdHUKwoolzhCZ",
+      "plays": 1,
+      "last": "2026-12-16T15:42:15.418Z"
+    },
+    "26N5kAVhlqFOWAkuMQ5Kwe": {
+      "name": "WHERE WAS YOU",
+      "artist": "Travis Scott, Playboi Carti, Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
+      "url": "https://open.spotify.com/track/26N5kAVhlqFOWAkuMQ5Kwe",
+      "plays": 1,
+      "last": "2026-12-16T15:46:48.818Z"
+    },
+    "01Lr5YepbgjXAWR9iOEyH1": {
+      "name": "Love Sosa",
+      "artist": "Chief Keef",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/01Lr5YepbgjXAWR9iOEyH1",
+      "plays": 1,
+      "last": "2026-12-16T15:47:21.691Z"
+    },
+    "4heBcjj4Lw3X2sQVFNbLbz": {
+      "name": "Scared Money (feat. J. Cole and Moneybagg Yo)",
+      "artist": "YG, J. Cole, Moneybagg Yo",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a2f0cb8e3ae7245b746333b6",
+      "url": "https://open.spotify.com/track/4heBcjj4Lw3X2sQVFNbLbz",
+      "plays": 1,
+      "last": "2026-12-16T18:24:34.622Z"
+    },
+    "3surY3LebvLLdJezmiKUBO": {
+      "name": "TWIN TRIM (with Lil Uzi Vert)",
+      "artist": "Playboi Carti, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/3surY3LebvLLdJezmiKUBO",
+      "plays": 1,
+      "last": "2026-12-16T18:27:04.319Z"
+    },
+    "2G1tXoGBaEMJ7FKGnkf6ud": {
+      "name": "Wake Up in the Sky",
+      "artist": "Gucci Mane, Bruno Mars, Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e026e4366b5308fd1c5462eb3ab",
+      "url": "https://open.spotify.com/track/2G1tXoGBaEMJ7FKGnkf6ud",
+      "plays": 1,
+      "last": "2026-12-16T18:56:46.902Z"
+    },
+    "4jTiyLlOJVJj3mCr7yfPQD": {
+      "name": "This Could Be Us",
+      "artist": "Rae Sremmurd",
+      "art": "https://i.scdn.co/image/ab67616d00001e024ca3fb4517ff722918877460",
+      "url": "https://open.spotify.com/track/4jTiyLlOJVJj3mCr7yfPQD",
+      "plays": 1,
+      "last": "2026-12-16T19:00:39.354Z"
+    },
+    "4IO2X2YoXoUMv0M2rwomLC": {
+      "name": "Long Time - Intro",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194",
+      "url": "https://open.spotify.com/track/4IO2X2YoXoUMv0M2rwomLC",
+      "plays": 1,
+      "last": "2026-12-16T19:11:14.857Z"
+    },
+    "68MTDH8Kk4jBEV1ah0n89s": {
+      "name": "EA (feat. 21 Savage)",
+      "artist": "Young Nudy, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0256bf918dc517050ebf113d22",
+      "url": "https://open.spotify.com/track/68MTDH8Kk4jBEV1ah0n89s",
+      "plays": 1,
+      "last": "2026-12-16T19:16:10.709Z"
+    },
+    "1BpKJw4RZxaFB88NE5uxXf": {
+      "name": "ILoveUIHateU",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/1BpKJw4RZxaFB88NE5uxXf",
+      "plays": 1,
+      "last": "2026-12-16T19:18:26.326Z"
+    },
+    "1s9DTymg5UQrdorZf43JQm": {
+      "name": "Fell In Luv (feat. Bryson Tiller)",
+      "artist": "Playboi Carti, Bryson Tiller",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194",
+      "url": "https://open.spotify.com/track/1s9DTymg5UQrdorZf43JQm",
+      "plays": 1,
+      "last": "2026-12-16T19:21:53.107Z"
+    },
+    "2xyBvir9n474qfsOkxXMgx": {
+      "name": "Flex",
+      "artist": "Playboi Carti, Leven Kali",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e31a279d267f3b3d8912e6f1",
+      "url": "https://open.spotify.com/track/2xyBvir9n474qfsOkxXMgx",
+      "plays": 1,
+      "last": "2026-12-16T19:25:54.088Z"
+    },
+    "5mZJwWdxAOR4xUvSGZvvMU": {
+      "name": "6PM In New York",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e022090f4f6cc406e6d3c306733",
+      "url": "https://open.spotify.com/track/5mZJwWdxAOR4xUvSGZvvMU",
+      "plays": 1,
+      "last": "2026-12-16T19:35:15.059Z"
+    },
+    "5qbhVL3vB7HwWvb0042B7y": {
+      "name": "The Heart Part 5",
+      "artist": "Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e022e02117d76426a08ac7c174f",
+      "url": "https://open.spotify.com/track/5qbhVL3vB7HwWvb0042B7y",
+      "plays": 1,
+      "last": "2026-12-16T19:40:47.754Z"
+    },
+    "31bsuKDOzFGzBAoXxtnAJm": {
+      "name": "I Guess It’s Fuck Me",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/31bsuKDOzFGzBAoXxtnAJm",
+      "plays": 1,
+      "last": "2026-12-16T19:45:12.249Z"
+    },
+    "5o7QnDznQZOHvtPZ2he6wE": {
+      "name": "Turbo",
+      "artist": "Glokk40Spaz",
+      "art": "https://i.scdn.co/image/ab67616d00001e023f91aa78a577d1346753fde7",
+      "url": "https://open.spotify.com/track/5o7QnDznQZOHvtPZ2he6wE",
+      "plays": 1,
+      "last": "2026-12-16T19:47:13.147Z"
+    },
+    "0xaFw2zDYf1rIJWl2dXiSF": {
+      "name": "Open Arms (feat. Travis Scott)",
+      "artist": "SZA, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bc18bdade69ec5ef0bb25b17",
+      "url": "https://open.spotify.com/track/0xaFw2zDYf1rIJWl2dXiSF",
+      "plays": 1,
+      "last": "2026-12-16T19:51:13.247Z"
+    },
+    "7l2nxyx7IkBX5orhkALg0V": {
+      "name": "Privileged Rappers",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V",
+      "plays": 1,
+      "last": "2026-12-16T19:53:54.545Z"
     }
   }
 }
