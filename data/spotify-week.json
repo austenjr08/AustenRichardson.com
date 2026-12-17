@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-17T12:53:47.955Z",
-  "updated": "2026-12-17T15:54:04.327Z",
+  "cursor": "2026-12-17T18:22:56.017Z",
+  "updated": "2026-12-17T20:39:13.528Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -200,8 +200,8 @@
       "artist": "Playboi Carti, Future, Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
       "url": "https://open.spotify.com/track/21aDVa64pWR8SYQ7wBRMkd",
-      "plays": 1,
-      "last": "2026-12-14T22:55:54.194Z"
+      "plays": 2,
+      "last": "2026-12-17T17:51:13.323Z"
     },
     "2xB46Bj9HZ4cr058yN4Pla": {
       "name": "Secrets",
@@ -770,6 +770,70 @@
       "url": "https://open.spotify.com/track/6SQJvTrJW4w0R0IhS98tjj",
       "plays": 1,
       "last": "2026-12-17T12:53:47.955Z"
+    },
+    "0EfkB8iQhNxfXCjrKVdms5": {
+      "name": "ON NOTHING",
+      "artist": "Yeat",
+      "art": "https://i.scdn.co/image/ab67616d00001e021122ea7021ef23a2a47e6fec",
+      "url": "https://open.spotify.com/track/0EfkB8iQhNxfXCjrKVdms5",
+      "plays": 1,
+      "last": "2026-12-17T17:43:01.922Z"
+    },
+    "1pzN8bCzy017iK3vWzkk6Z": {
+      "name": "WAKE UP F1LTHY (with Travis Scott)",
+      "artist": "Playboi Carti, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/1pzN8bCzy017iK3vWzkk6Z",
+      "plays": 1,
+      "last": "2026-12-17T17:45:51.723Z"
+    },
+    "6fL8iaSdwmSTQiUv9K6L4h": {
+      "name": "Faneto",
+      "artist": "Chief Keef",
+      "art": "https://i.scdn.co/image/ab67616d00001e02589138eb4f42c9abcf848ba0",
+      "url": "https://open.spotify.com/track/6fL8iaSdwmSTQiUv9K6L4h",
+      "plays": 1,
+      "last": "2026-12-17T17:54:40.579Z"
+    },
+    "4n4tC4qO2LeWQRM9Gbbtop": {
+      "name": "Shot Callin",
+      "artist": "YoungBoy Never Broke Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e02808795efa3a6f246a83cd96f",
+      "url": "https://open.spotify.com/track/4n4tC4qO2LeWQRM9Gbbtop",
+      "plays": 1,
+      "last": "2026-12-17T17:58:26.261Z"
+    },
+    "6tndztSp95N6ufMfqFRBHi": {
+      "name": "Faucet Failure",
+      "artist": "Ski Mask The Slump God",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cc1480c1586c182f40873e09",
+      "url": "https://open.spotify.com/track/6tndztSp95N6ufMfqFRBHi",
+      "plays": 1,
+      "last": "2026-12-17T18:00:52.420Z"
+    },
+    "7qLr3HMApUbyDkUvgIvHnB": {
+      "name": "Oh U Went (feat. Drake)",
+      "artist": "Young Thug, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e027a7131fe88aa65881209d9ea",
+      "url": "https://open.spotify.com/track/7qLr3HMApUbyDkUvgIvHnB",
+      "plays": 1,
+      "last": "2026-12-17T18:03:58.215Z"
+    },
+    "0nbXyq5TXYPCO7pr3N8S4I": {
+      "name": "The Box",
+      "artist": "Roddy Ricch",
+      "art": "https://i.scdn.co/image/ab67616d00001e02820b43679aab8d3b47001f9c",
+      "url": "https://open.spotify.com/track/0nbXyq5TXYPCO7pr3N8S4I",
+      "plays": 1,
+      "last": "2026-12-17T18:05:43.253Z"
+    },
+    "7KA4W4McWYRpgf0fWsJZWB": {
+      "name": "See You Again (feat. Kali Uchis)",
+      "artist": "Tyler, The Creator, Kali Uchis",
+      "art": "https://i.scdn.co/image/ab67616d00001e028940ac99f49e44f59e6f7fb3",
+      "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
+      "plays": 1,
+      "last": "2026-12-17T18:22:56.017Z"
     }
   }
 }
