@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-17T00:43:19.693Z",
-  "updated": "2026-12-17T01:28:10.814Z",
+  "cursor": "2026-12-17T12:53:47.955Z",
+  "updated": "2026-12-17T15:54:04.327Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -16,8 +16,8 @@
       "artist": "Kodak Black, XXXTENTACION",
       "art": "https://i.scdn.co/image/ab67616d00001e02583ce93dc89d84218f233ea7",
       "url": "https://open.spotify.com/track/40oKW22ZNNkEdZLJTScaQI",
-      "plays": 1,
-      "last": "2026-12-13T23:46:43.977Z"
+      "plays": 2,
+      "last": "2026-12-17T12:46:09.529Z"
     },
     "5Z9KJZvQzH6PFmb8SNkxuk": {
       "name": "INDUSTRY BABY (feat. Jack Harlow)",
@@ -738,6 +738,38 @@
       "url": "https://open.spotify.com/track/2dHHgzDwk4BJdRwy9uXhTO",
       "plays": 1,
       "last": "2026-12-17T00:43:19.693Z"
+    },
+    "722NAIXkI6WRNvu9O7JkdH": {
+      "name": "overseas",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/722NAIXkI6WRNvu9O7JkdH",
+      "plays": 2,
+      "last": "2026-12-17T12:39:45.192Z"
+    },
+    "4uoADk7q83CHvXHW3k1etM": {
+      "name": "OLYMPIAN",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM",
+      "plays": 1,
+      "last": "2026-12-17T12:49:04.720Z"
+    },
+    "4gEtNhWQB2XpivFLdpHwxc": {
+      "name": "Hallelujah",
+      "artist": "Chief Keef",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/4gEtNhWQB2XpivFLdpHwxc",
+      "plays": 1,
+      "last": "2026-12-17T12:52:34.847Z"
+    },
+    "6SQJvTrJW4w0R0IhS98tjj": {
+      "name": "Fuck Shit",
+      "artist": "870glizzy",
+      "art": "https://i.scdn.co/image/ab67616d00001e024f52d1d2de45fdc558351cba",
+      "url": "https://open.spotify.com/track/6SQJvTrJW4w0R0IhS98tjj",
+      "plays": 1,
+      "last": "2026-12-17T12:53:47.955Z"
     }
   }
 }
