@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-18T04:20:12.899Z",
-  "updated": "2026-12-18T06:48:06.993Z",
+  "cursor": "2026-12-18T04:21:43.115Z",
+  "updated": "2026-12-18T14:05:46.576Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -882,6 +882,14 @@
       "url": "https://open.spotify.com/track/2FTeQQ5Rg9tBpgpTF5mnhE",
       "plays": 1,
       "last": "2026-12-18T04:20:12.899Z"
+    },
+    "2owx0WV512gbyCcB4mqkrY": {
+      "name": "Money Feen (feat. Icewear Vezzo)",
+      "artist": "Smiley, Icewear Vezzo",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a897281ec4bc419fca9b41d7",
+      "url": "https://open.spotify.com/track/2owx0WV512gbyCcB4mqkrY",
+      "plays": 1,
+      "last": "2026-12-18T04:21:43.115Z"
     }
   }
 }
