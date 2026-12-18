@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-18T07:43:06.743Z",
-  "updated": "2026-12-18T19:04:09.122Z",
+  "cursor": "2026-12-18T21:43:20.054Z",
+  "updated": "2026-12-18T22:54:29.220Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -520,8 +520,8 @@
       "artist": "Travis Scott, Playboi Carti, Future",
       "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
       "url": "https://open.spotify.com/track/26N5kAVhlqFOWAkuMQ5Kwe",
-      "plays": 1,
-      "last": "2026-12-16T15:46:48.818Z"
+      "plays": 2,
+      "last": "2026-12-18T21:43:20.054Z"
     },
     "01Lr5YepbgjXAWR9iOEyH1": {
       "name": "Love Sosa",
@@ -890,6 +890,62 @@
       "url": "https://open.spotify.com/track/2owx0WV512gbyCcB4mqkrY",
       "plays": 1,
       "last": "2026-12-18T04:21:43.115Z"
+    },
+    "1xzBco0xcoJEDXktl7Jxrr": {
+      "name": "Mo Bamba",
+      "artist": "Sheck Wes",
+      "art": "https://i.scdn.co/image/ab67616d00001e0259cd47039c5b10ed919fbaa8",
+      "url": "https://open.spotify.com/track/1xzBco0xcoJEDXktl7Jxrr",
+      "plays": 1,
+      "last": "2026-12-18T20:36:55.461Z"
+    },
+    "2XMwyntBTC3OgWE2N2wXoX": {
+      "name": "Habits",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e0241d8c624c257ffccbca8c3ad",
+      "url": "https://open.spotify.com/track/2XMwyntBTC3OgWE2N2wXoX",
+      "plays": 1,
+      "last": "2026-12-18T20:40:50.035Z"
+    },
+    "5NAOhPAZ57eFAXr3qatS6i": {
+      "name": "Breathe",
+      "artist": "Yeat",
+      "art": "https://i.scdn.co/image/ab67616d00001e0203e3ce4b238512cfb42dbc95",
+      "url": "https://open.spotify.com/track/5NAOhPAZ57eFAXr3qatS6i",
+      "plays": 1,
+      "last": "2026-12-18T20:45:49.091Z"
+    },
+    "4rXLjWdF2ZZpXCVTfWcshS": {
+      "name": "fukumean",
+      "artist": "Gunna",
+      "art": "https://i.scdn.co/image/ab67616d00001e021e0b04676fae1205f4853706",
+      "url": "https://open.spotify.com/track/4rXLjWdF2ZZpXCVTfWcshS",
+      "plays": 1,
+      "last": "2026-12-18T20:47:54.632Z"
+    },
+    "5vcnHqMvqzOdOv9gyZGEmP": {
+      "name": "STAGEDIVIN",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/5vcnHqMvqzOdOv9gyZGEmP",
+      "plays": 1,
+      "last": "2026-12-18T20:49:59.135Z"
+    },
+    "293mQGfVwgXIOdA1GpiwAt": {
+      "name": "Love & War",
+      "artist": "Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d8e5131717edb51c20d6f77b",
+      "url": "https://open.spotify.com/track/293mQGfVwgXIOdA1GpiwAt",
+      "plays": 1,
+      "last": "2026-12-18T20:51:10.513Z"
+    },
+    "6NMtzpDQBTOfJwMzgMX0zl": {
+      "name": "SKELETONS",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
+      "plays": 1,
+      "last": "2026-12-18T21:34:51.342Z"
     }
   }
 }
