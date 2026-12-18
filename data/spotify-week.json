@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-17T18:22:56.017Z",
-  "updated": "2026-12-17T20:39:13.528Z",
+  "cursor": "2026-12-18T04:20:12.899Z",
+  "updated": "2026-12-18T06:48:06.993Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -56,8 +56,8 @@
       "artist": "A Boogie Wit da Hoodie",
       "art": "https://i.scdn.co/image/ab67616d00001e02a5c7151899ae5da4f4382d54",
       "url": "https://open.spotify.com/track/3Ol2xnObFdKV9pmRD2t9x8",
-      "plays": 1,
-      "last": "2026-12-14T01:44:56.577Z"
+      "plays": 3,
+      "last": "2026-12-18T04:11:03.765Z"
     },
     "4VSg5K1hnbmIg4PwRdY6wV": {
       "name": "Shades Of Cool",
@@ -834,6 +834,54 @@
       "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
       "plays": 1,
       "last": "2026-12-17T18:22:56.017Z"
+    },
+    "3CWXBLm0HSyJQIoTCFM12e": {
+      "name": "Crossed Out",
+      "artist": "Future, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e02348af689eee674dec55c4086",
+      "url": "https://open.spotify.com/track/3CWXBLm0HSyJQIoTCFM12e",
+      "plays": 1,
+      "last": "2026-12-17T18:24:49.587Z"
+    },
+    "2iqHcRoOfLl1fXCf1bGO0J": {
+      "name": "King Vamp",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/2iqHcRoOfLl1fXCf1bGO0J",
+      "plays": 1,
+      "last": "2026-12-18T02:11:42.727Z"
+    },
+    "2xLMifQCjDGFmkHkpNLD9h": {
+      "name": "SICKO MODE",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/2xLMifQCjDGFmkHkpNLD9h",
+      "plays": 1,
+      "last": "2026-12-18T02:21:38.535Z"
+    },
+    "14QD03EDD6abanZ655Jx0H": {
+      "name": "NOKIA",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e0282e549302f7a635fedc98331",
+      "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H",
+      "plays": 1,
+      "last": "2026-12-18T02:34:03.526Z"
+    },
+    "3wGXyJGsCf1myH5MooQIqE": {
+      "name": "The Race",
+      "artist": "Tay-K",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fbfeb7ded12a79fbd98f99e8",
+      "url": "https://open.spotify.com/track/3wGXyJGsCf1myH5MooQIqE",
+      "plays": 1,
+      "last": "2026-12-18T04:13:46.846Z"
+    },
+    "2FTeQQ5Rg9tBpgpTF5mnhE": {
+      "name": "Still Think About You",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f2baf6d743ae26f97777f026",
+      "url": "https://open.spotify.com/track/2FTeQQ5Rg9tBpgpTF5mnhE",
+      "plays": 1,
+      "last": "2026-12-18T04:20:12.899Z"
     }
   }
 }
