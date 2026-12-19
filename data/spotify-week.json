@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-19T15:39:55.490Z",
-  "updated": "2026-12-19T19:10:49.779Z",
+  "cursor": "2026-12-19T15:40:34.322Z",
+  "updated": "2026-12-19T22:21:43.898Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -1098,6 +1098,14 @@
       "url": "https://open.spotify.com/track/4zK082ykqJzJGzC64NXjp1",
       "plays": 1,
       "last": "2026-12-19T15:39:55.490Z"
+    },
+    "4SiWJ0xSFdmTb0i379Uwny": {
+      "name": "Love The Way You Lie",
+      "artist": "Eminem, Rihanna",
+      "art": "https://i.scdn.co/image/ab67616d00001e021afee6fb3a4ca2f049dd69b5",
+      "url": "https://open.spotify.com/track/4SiWJ0xSFdmTb0i379Uwny",
+      "plays": 1,
+      "last": "2026-12-19T15:40:34.322Z"
     }
   }
 }
