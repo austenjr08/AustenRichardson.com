@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-18T21:43:20.054Z",
-  "updated": "2026-12-18T22:54:29.220Z",
+  "cursor": "2026-12-19T01:16:28.226Z",
+  "updated": "2026-12-19T02:22:29.145Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -96,8 +96,8 @@
       "artist": "Future",
       "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
       "url": "https://open.spotify.com/track/2ML7vSeIZEmOCOiLUmz7Sv",
-      "plays": 1,
-      "last": "2026-12-14T03:05:56.981Z"
+      "plays": 2,
+      "last": "2026-12-19T01:16:26.917Z"
     },
     "6Jv7kjGkhY2fT4yuBF3aTz": {
       "name": "Lover, You Should've Come Over",
@@ -946,6 +946,94 @@
       "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
       "plays": 1,
       "last": "2026-12-18T21:34:51.342Z"
+    },
+    "487JCvAXVblflZyDJn3fSp": {
+      "name": "Help Me",
+      "artist": "Real Boston Richey",
+      "art": "https://i.scdn.co/image/ab67616d00001e029304d2a293f9eaf216b610cc",
+      "url": "https://open.spotify.com/track/487JCvAXVblflZyDJn3fSp",
+      "plays": 2,
+      "last": "2026-12-18T23:58:24.635Z"
+    },
+    "3nr3oHUp1yTHnjgarY8KX0": {
+      "name": "ILMB",
+      "artist": "Sheck Wes, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
+      "url": "https://open.spotify.com/track/3nr3oHUp1yTHnjgarY8KX0",
+      "plays": 1,
+      "last": "2026-12-19T00:03:53.494Z"
+    },
+    "6XrRiRgDivf3Kv4CKuQh9o": {
+      "name": "MOSHPIT",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02683757f1fd40a7f7ef64bec1",
+      "url": "https://open.spotify.com/track/6XrRiRgDivf3Kv4CKuQh9o",
+      "plays": 2,
+      "last": "2026-12-19T00:08:02.953Z"
+    },
+    "5vDNippoMr52KpXBO9b9KQ": {
+      "name": "Coffin",
+      "artist": "Lil Yachty",
+      "art": "https://i.scdn.co/image/ab67616d00001e02789e7bbd2cc0ae4085b4d59f",
+      "url": "https://open.spotify.com/track/5vDNippoMr52KpXBO9b9KQ",
+      "plays": 1,
+      "last": "2026-12-19T00:34:17.596Z"
+    },
+    "1LsisG6aoqfsF1r6M4LpMO": {
+      "name": "Blakk Rokkstar",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/1LsisG6aoqfsF1r6M4LpMO",
+      "plays": 1,
+      "last": "2026-12-19T00:38:09.078Z"
+    },
+    "2zeooypNRRxcFEz5IwXPkG": {
+      "name": "pain talk (with OsamaSon)",
+      "artist": "Nettspend, OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c43db80bd5f5f090c02a2a41",
+      "url": "https://open.spotify.com/track/2zeooypNRRxcFEz5IwXPkG",
+      "plays": 1,
+      "last": "2026-12-19T00:42:03.264Z"
+    },
+    "4tqcoej1zPvwePZCzuAjJd": {
+      "name": "Wet Dreamz",
+      "artist": "J. Cole",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c6e0948bbb0681ff29cdbae8",
+      "url": "https://open.spotify.com/track/4tqcoej1zPvwePZCzuAjJd",
+      "plays": 1,
+      "last": "2026-12-19T00:51:56.921Z"
+    },
+    "0C5RP61AWPA097x3vZzGKu": {
+      "name": "Uh Uh - feat. Playboi Carti",
+      "artist": "Chief Keef, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e028a846d07805f6b0b303e5353",
+      "url": "https://open.spotify.com/track/0C5RP61AWPA097x3vZzGKu",
+      "plays": 1,
+      "last": "2026-12-19T00:55:03.783Z"
+    },
+    "4BLWggOkXE4uUcEQzn2Wcp": {
+      "name": "Succubus",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/4BLWggOkXE4uUcEQzn2Wcp",
+      "plays": 1,
+      "last": "2026-12-19T01:00:39.936Z"
+    },
+    "0526DaOuV7mRlPKxhMSJKw": {
+      "name": "My Collection",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e027567ec7d3c07783e4f2111e0",
+      "url": "https://open.spotify.com/track/0526DaOuV7mRlPKxhMSJKw",
+      "plays": 1,
+      "last": "2026-12-19T01:04:36.846Z"
+    },
+    "0liylYGxm92m9Bz4PnW9xU": {
+      "name": "One of Them Ones (feat. Quavo & Rob49)",
+      "artist": "Mustard, Quavo, Rob49",
+      "art": "https://i.scdn.co/image/ab67616d00001e02859800419c1d986dfc6caff7",
+      "url": "https://open.spotify.com/track/0liylYGxm92m9Bz4PnW9xU",
+      "plays": 1,
+      "last": "2026-12-19T01:16:28.226Z"
     }
   }
 }
