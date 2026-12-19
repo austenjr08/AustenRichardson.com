@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-19T01:16:28.226Z",
-  "updated": "2026-12-19T02:22:29.145Z",
+  "cursor": "2026-12-19T01:21:41.528Z",
+  "updated": "2026-12-19T08:16:42.558Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -1034,6 +1034,14 @@
       "url": "https://open.spotify.com/track/0liylYGxm92m9Bz4PnW9xU",
       "plays": 1,
       "last": "2026-12-19T01:16:28.226Z"
+    },
+    "0GR7iJLhj80KD5LkA14ZRn": {
+      "name": "Digital Dash",
+      "artist": "Drake, Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d6adfbd3f091d6f2b9af6507",
+      "url": "https://open.spotify.com/track/0GR7iJLhj80KD5LkA14ZRn",
+      "plays": 1,
+      "last": "2026-12-19T01:21:41.528Z"
     }
   }
 }
