@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-13T05:00:00.000Z",
-  "cursor": "2026-12-19T01:21:41.528Z",
-  "updated": "2026-12-19T08:16:42.558Z",
+  "cursor": "2026-12-19T15:39:55.490Z",
+  "updated": "2026-12-19T19:10:49.779Z",
   "tracks": {
     "4URQKHMxklDp1WQY0c6lZu": {
       "name": "Tunnel Vision",
@@ -1040,8 +1040,64 @@
       "artist": "Drake, Future",
       "art": "https://i.scdn.co/image/ab67616d00001e02d6adfbd3f091d6f2b9af6507",
       "url": "https://open.spotify.com/track/0GR7iJLhj80KD5LkA14ZRn",
+      "plays": 2,
+      "last": "2026-12-19T14:37:46.232Z"
+    },
+    "6gBFPUFcJLzWGx4lenP6h2": {
+      "name": "goosebumps",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53",
+      "url": "https://open.spotify.com/track/6gBFPUFcJLzWGx4lenP6h2",
       "plays": 1,
-      "last": "2026-12-19T01:21:41.528Z"
+      "last": "2026-12-19T14:47:45.628Z"
+    },
+    "0joQFwiBKmi6X1Iq5R1ubH": {
+      "name": "Codeine Crazy",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
+      "url": "https://open.spotify.com/track/0joQFwiBKmi6X1Iq5R1ubH",
+      "plays": 1,
+      "last": "2026-12-19T14:57:40.464Z"
+    },
+    "2bPI4TKM4oTxl2SijUXM2J": {
+      "name": "AHHH HA",
+      "artist": "Lil Durk",
+      "art": "https://i.scdn.co/image/ab67616d00001e0289951963f239c6b636efb73e",
+      "url": "https://open.spotify.com/track/2bPI4TKM4oTxl2SijUXM2J",
+      "plays": 1,
+      "last": "2026-12-19T14:59:21.469Z"
+    },
+    "019BNL7sruegNcJiErXwFT": {
+      "name": "knocking",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/019BNL7sruegNcJiErXwFT",
+      "plays": 1,
+      "last": "2026-12-19T15:08:45.059Z"
+    },
+    "4UaWrzY75h1tAvlxa4NKP9": {
+      "name": "Blessings - Extended Version",
+      "artist": "Big Sean, Drake, Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e0200cab206f9b283cc3e75b54f",
+      "url": "https://open.spotify.com/track/4UaWrzY75h1tAvlxa4NKP9",
+      "plays": 2,
+      "last": "2026-12-19T15:34:38.149Z"
+    },
+    "7cFLFmj3fLV5wxhcFfol7u": {
+      "name": "if looks could kill",
+      "artist": "Destroy Lonely",
+      "art": "https://i.scdn.co/image/ab67616d00001e025887b3f4481d39becbebffbc",
+      "url": "https://open.spotify.com/track/7cFLFmj3fLV5wxhcFfol7u",
+      "plays": 1,
+      "last": "2026-12-19T15:37:59.365Z"
+    },
+    "4zK082ykqJzJGzC64NXjp1": {
+      "name": "LIKE WEEZY",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/4zK082ykqJzJGzC64NXjp1",
+      "plays": 1,
+      "last": "2026-12-19T15:39:55.490Z"
     }
   }
 }
