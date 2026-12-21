@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-21T02:18:01.904Z",
-  "updated": "2026-12-21T02:22:21.078Z",
+  "cursor": "2026-12-21T03:34:45.075Z",
+  "updated": "2026-12-21T09:21:12.029Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -18,6 +18,78 @@
       "url": "https://open.spotify.com/track/0eC75aBFF20CCmFeqd21QP",
       "plays": 1,
       "last": "2026-12-21T02:18:01.904Z"
+    },
+    "1AH60dMaEfNjzDoUIFwIQi": {
+      "name": "Beast Mode (feat. PnB Rock & YoungBoy Never Broke Again)",
+      "artist": "A Boogie Wit da Hoodie, PnB Rock, YoungBoy Never Broke Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cdba7ee22968991250725ce1",
+      "url": "https://open.spotify.com/track/1AH60dMaEfNjzDoUIFwIQi",
+      "plays": 1,
+      "last": "2026-12-21T02:20:28.612Z"
+    },
+    "1h6w4POXM2LfG4ZD4xUfZQ": {
+      "name": "The Hillbillies",
+      "artist": "Baby Keem, Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e02dc35f5b5b51d56f5d88ed6b9",
+      "url": "https://open.spotify.com/track/1h6w4POXM2LfG4ZD4xUfZQ",
+      "plays": 1,
+      "last": "2026-12-21T02:33:02.081Z"
+    },
+    "1bDbXMyjaUIooNwFE9wn0N": {
+      "name": "Rich Flex",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/1bDbXMyjaUIooNwFE9wn0N",
+      "plays": 1,
+      "last": "2026-12-21T02:46:31.545Z"
+    },
+    "2VtgzixdB967bHDNu5A1nh": {
+      "name": "Metro Spider (with Young Thug)",
+      "artist": "Metro Boomin, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/2VtgzixdB967bHDNu5A1nh",
+      "plays": 1,
+      "last": "2026-12-21T02:49:29.145Z"
+    },
+    "6AoCjfTG81tgoy08bOLX2H": {
+      "name": "gynecologist",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/6AoCjfTG81tgoy08bOLX2H",
+      "plays": 1,
+      "last": "2026-12-21T02:52:29.039Z"
+    },
+    "0KLvDgrhFKo6k1ZSHiv5v3": {
+      "name": "FRANCE FREESTYLE",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02683757f1fd40a7f7ef64bec1",
+      "url": "https://open.spotify.com/track/0KLvDgrhFKo6k1ZSHiv5v3",
+      "plays": 1,
+      "last": "2026-12-21T02:57:12.630Z"
+    },
+    "4hOH1iTPXDQZ2gTGei8UAk": {
+      "name": "Who Want Smoke?? (feat. G Herbo, Lil Durk & 21 Savage)",
+      "artist": "Nardo Wick, G Herbo, Lil Durk, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cbd0743c5fdea60e80d975cf",
+      "url": "https://open.spotify.com/track/4hOH1iTPXDQZ2gTGei8UAk",
+      "plays": 1,
+      "last": "2026-12-21T03:11:02.056Z"
+    },
+    "1Rq4GtIucW9CAcF8B6PAbW": {
+      "name": "I Serve the Base",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b2592bea12d840fd096ef965",
+      "url": "https://open.spotify.com/track/1Rq4GtIucW9CAcF8B6PAbW",
+      "plays": 1,
+      "last": "2026-12-21T03:17:37.265Z"
+    },
+    "6Jv7kjGkhY2fT4yuBF3aTz": {
+      "name": "Lover, You Should've Come Over",
+      "artist": "Jeff Buckley",
+      "art": "https://i.scdn.co/image/ab67616d00001e02afc2d1d2c8703a10aeded0af",
+      "url": "https://open.spotify.com/track/6Jv7kjGkhY2fT4yuBF3aTz",
+      "plays": 2,
+      "last": "2026-12-21T03:34:45.075Z"
     }
   }
 }
