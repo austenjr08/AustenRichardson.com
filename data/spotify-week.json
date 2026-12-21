@@ -1,6 +1,23 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-19T15:40:34.322Z",
-  "updated": "2026-12-20T06:39:34.705Z",
-  "tracks": {}
+  "cursor": "2026-12-21T02:18:01.904Z",
+  "updated": "2026-12-21T02:22:21.078Z",
+  "tracks": {
+    "2ZL7WZcjuYKi1KUDtp4kCC": {
+      "name": "Spin Bout U",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/2ZL7WZcjuYKi1KUDtp4kCC",
+      "plays": 1,
+      "last": "2026-12-21T02:14:45.659Z"
+    },
+    "0eC75aBFF20CCmFeqd21QP": {
+      "name": "Silly Watch",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02128d95d09561d556c65bc08b",
+      "url": "https://open.spotify.com/track/0eC75aBFF20CCmFeqd21QP",
+      "plays": 1,
+      "last": "2026-12-21T02:18:01.904Z"
+    }
+  }
 }
