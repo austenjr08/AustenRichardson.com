@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-22T16:55:38.032Z",
-  "updated": "2026-12-22T16:59:15.366Z",
+  "cursor": "2026-12-22T21:42:25.356Z",
+  "updated": "2026-12-22T22:12:56.024Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -128,8 +128,8 @@
       "artist": "Playboi Carti",
       "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
       "url": "https://open.spotify.com/track/5tRylsadMpm8TydUgq7NWj",
-      "plays": 1,
-      "last": "2026-12-21T22:25:39.447Z"
+      "plays": 2,
+      "last": "2026-12-22T19:51:25.883Z"
     },
     "0RoyNnNrnVAON6ze5lWXoL": {
       "name": "BEAST",
@@ -234,6 +234,366 @@
       "url": "https://open.spotify.com/track/487JCvAXVblflZyDJn3fSp",
       "plays": 1,
       "last": "2026-12-22T16:55:38.032Z"
+    },
+    "1Y5Jvi3eLi4Chwqch9GMem": {
+      "name": "Super Gremlin",
+      "artist": "Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d8e5131717edb51c20d6f77b",
+      "url": "https://open.spotify.com/track/1Y5Jvi3eLi4Chwqch9GMem",
+      "plays": 1,
+      "last": "2026-12-22T16:59:11.008Z"
+    },
+    "7GEidxhfGNteiW9n0kLyxH": {
+      "name": "Move That Dope (feat. Pharrell, Pusha T & Casino)",
+      "artist": "Future, Pharrell Williams, Pusha T, Casino",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b33c0ea34b4ae964118b0623",
+      "url": "https://open.spotify.com/track/7GEidxhfGNteiW9n0kLyxH",
+      "plays": 1,
+      "last": "2026-12-22T17:06:15.014Z"
+    },
+    "2beD5W9IkefQ04IO39XF7w": {
+      "name": "My wrist (with Young Thug)",
+      "artist": "Yeat, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e021bb60fb52332db117f194f6e",
+      "url": "https://open.spotify.com/track/2beD5W9IkefQ04IO39XF7w",
+      "plays": 1,
+      "last": "2026-12-22T17:09:32.217Z"
+    },
+    "1D3z6HTiQsNmZxjl7F7eoG": {
+      "name": "m y . l i f e (with 21 Savage & Morray)",
+      "artist": "J. Cole, 21 Savage, Morray",
+      "art": "https://i.scdn.co/image/ab67616d00001e0210e6745bb2f179dd3616b85f",
+      "url": "https://open.spotify.com/track/1D3z6HTiQsNmZxjl7F7eoG",
+      "plays": 1,
+      "last": "2026-12-22T17:13:11.562Z"
+    },
+    "11pEKMLmavDu8fxOB5QjbQ": {
+      "name": "Pipe Down",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/11pEKMLmavDu8fxOB5QjbQ",
+      "plays": 1,
+      "last": "2026-12-22T17:17:02.415Z"
+    },
+    "7wyz8PA0B7oBWvR2P5qTWt": {
+      "name": "naked freestyle",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a97160f8731efb13153b358e",
+      "url": "https://open.spotify.com/track/7wyz8PA0B7oBWvR2P5qTWt",
+      "plays": 1,
+      "last": "2026-12-22T17:29:56.897Z"
+    },
+    "2u2BkNes4a7gEVc6DW8VVo": {
+      "name": "BA$$",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/2u2BkNes4a7gEVc6DW8VVo",
+      "plays": 1,
+      "last": "2026-12-22T17:32:44.249Z"
+    },
+    "2h5CNUmogA8fk3ztZHfX1h": {
+      "name": "Str8 Flexin",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e026f3676f3d941404a69fe5caf",
+      "url": "https://open.spotify.com/track/2h5CNUmogA8fk3ztZHfX1h",
+      "plays": 1,
+      "last": "2026-12-22T17:34:22.494Z"
+    },
+    "6tarvNiKnEjYMj1VZhlDqR": {
+      "name": "66",
+      "artist": "Lil Yachty, Trippie Redd",
+      "art": "https://i.scdn.co/image/ab67616d00001e022dd3f11b04f31d9acd49015b",
+      "url": "https://open.spotify.com/track/6tarvNiKnEjYMj1VZhlDqR",
+      "plays": 1,
+      "last": "2026-12-22T17:44:30.888Z"
+    },
+    "6x3BWyMi95035qz5pB8snv": {
+      "name": "off the leash! (feat. yvngxchris and Luisss)",
+      "artist": "tana, Luisss, yvngxchris",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c44c0b18f15140d3d9e4ef51",
+      "url": "https://open.spotify.com/track/6x3BWyMi95035qz5pB8snv",
+      "plays": 1,
+      "last": "2026-12-22T17:47:43.489Z"
+    },
+    "2bSk87AVkCIIC3Bcligq1z": {
+      "name": "Life Goes On",
+      "artist": "Lil Baby, Gunna, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4",
+      "url": "https://open.spotify.com/track/2bSk87AVkCIIC3Bcligq1z",
+      "plays": 1,
+      "last": "2026-12-22T17:51:53.395Z"
+    },
+    "6DCZcSspjsKoFjzjrWoCdn": {
+      "name": "God's Plan",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5",
+      "url": "https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn",
+      "plays": 1,
+      "last": "2026-12-22T17:55:12.830Z"
+    },
+    "514joG57v4yKTsfQmz7stz": {
+      "name": "Janice STFU",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fe9d3ab9adb1d3b59835b81c",
+      "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz",
+      "plays": 1,
+      "last": "2026-12-22T17:59:10.745Z"
+    },
+    "28JBD8p18xNuOfyV7Cotdn": {
+      "name": "Massive",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e028dc0d801766a5aa6a33cbe37",
+      "url": "https://open.spotify.com/track/28JBD8p18xNuOfyV7Cotdn",
+      "plays": 1,
+      "last": "2026-12-22T18:09:12.490Z"
+    },
+    "40iJIUlhi6renaREYGeIDS": {
+      "name": "Fair Trade (with Travis Scott)",
+      "artist": "Drake, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/40iJIUlhi6renaREYGeIDS",
+      "plays": 1,
+      "last": "2026-12-22T18:14:04.090Z"
+    },
+    "4lH6nENd1y81jp7Yt9lTBX": {
+      "name": "Solo",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e027567ec7d3c07783e4f2111e0",
+      "url": "https://open.spotify.com/track/4lH6nENd1y81jp7Yt9lTBX",
+      "plays": 1,
+      "last": "2026-12-22T18:18:30.590Z"
+    },
+    "3QFInJAm9eyaho5vBzxInN": {
+      "name": "family ties (with Kendrick Lamar)",
+      "artist": "Baby Keem, Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e0235a8a0c8b82b525679eceda6",
+      "url": "https://open.spotify.com/track/3QFInJAm9eyaho5vBzxInN",
+      "plays": 1,
+      "last": "2026-12-22T18:22:43.437Z"
+    },
+    "1UGD3lW3tDmgZfAVDh6w7r": {
+      "name": "Devil In A New Dress",
+      "artist": "Kanye West, Rick Ross",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
+      "url": "https://open.spotify.com/track/1UGD3lW3tDmgZfAVDh6w7r",
+      "plays": 1,
+      "last": "2026-12-22T18:28:35.838Z"
+    },
+    "0FZ4Dmg8jJJAPJnvBIzD9z": {
+      "name": "ZEZE (feat. Travis Scott & Offset)",
+      "artist": "Kodak Black, Offset, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f9508eb3070b95ceeb82788b",
+      "url": "https://open.spotify.com/track/0FZ4Dmg8jJJAPJnvBIzD9z",
+      "plays": 1,
+      "last": "2026-12-22T18:32:35.983Z"
+    },
+    "4gh0ZnHzaTMT1sDga7Ek0N": {
+      "name": "sdp interlude",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53",
+      "url": "https://open.spotify.com/track/4gh0ZnHzaTMT1sDga7Ek0N",
+      "plays": 1,
+      "last": "2026-12-22T18:35:48.085Z"
+    },
+    "3BCQW29mk4HJTypRKVLEqQ": {
+      "name": "Yoko",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02584ecfa79a1a2748e4cf4c88",
+      "url": "https://open.spotify.com/track/3BCQW29mk4HJTypRKVLEqQ",
+      "plays": 1,
+      "last": "2026-12-22T18:38:54.886Z"
+    },
+    "4UyE3xTsvuyovBIODvhDV0": {
+      "name": "vamp city (with OsamaSon)",
+      "artist": "Ken Carson, OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b637cdd5d2df5a1f47883029",
+      "url": "https://open.spotify.com/track/4UyE3xTsvuyovBIODvhDV0",
+      "plays": 1,
+      "last": "2026-12-22T18:42:25.191Z"
+    },
+    "45pUWUeEWGoSdH6UF162G8": {
+      "name": "Broke Boys",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/45pUWUeEWGoSdH6UF162G8",
+      "plays": 1,
+      "last": "2026-12-22T18:46:23.308Z"
+    },
+    "09vUEGDPqHaMWxRSS6XPY1": {
+      "name": "ON THE LOW feat tyler, the creator",
+      "artist": "YG, Tyler, The Creator",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c5b401fac443c20be56703b5",
+      "url": "https://open.spotify.com/track/09vUEGDPqHaMWxRSS6XPY1",
+      "plays": 1,
+      "last": "2026-12-22T18:49:27.383Z"
+    },
+    "1cMMVJ4FDqhCci9efd1BU6": {
+      "name": "Need It (feat. YoungBoy Never Broke Again)",
+      "artist": "Migos, YoungBoy Never Broke Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f89d00155b6a066650e5460d",
+      "url": "https://open.spotify.com/track/1cMMVJ4FDqhCci9efd1BU6",
+      "plays": 1,
+      "last": "2026-12-22T18:52:43.580Z"
+    },
+    "3F5CgOj3wFlRv51JsHbxhe": {
+      "name": "Jimmy Cooks (feat. 21 Savage)",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e028dc0d801766a5aa6a33cbe37",
+      "url": "https://open.spotify.com/track/3F5CgOj3wFlRv51JsHbxhe",
+      "plays": 1,
+      "last": "2026-12-22T18:56:22.485Z"
+    },
+    "1a7WZZZH7LzyvorhpOJFTe": {
+      "name": "Wasted (feat. Lil Uzi Vert)",
+      "artist": "Juice WRLD, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4",
+      "url": "https://open.spotify.com/track/1a7WZZZH7LzyvorhpOJFTe",
+      "plays": 1,
+      "last": "2026-12-22T19:00:41.482Z"
+    },
+    "1Rza5aDdB05TcKpfz8oKtQ": {
+      "name": "Ref",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e020af7d595ff17270e4895f5d3",
+      "url": "https://open.spotify.com/track/1Rza5aDdB05TcKpfz8oKtQ",
+      "plays": 1,
+      "last": "2026-12-22T19:06:28.431Z"
+    },
+    "6vN77lE9LK6HP2DewaN6HZ": {
+      "name": "Yes Indeed",
+      "artist": "Lil Baby, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e026cab41f8c84d6164976400d4",
+      "url": "https://open.spotify.com/track/6vN77lE9LK6HP2DewaN6HZ",
+      "plays": 1,
+      "last": "2026-12-22T19:08:51.149Z"
+    },
+    "6tg7Li3zu7NIJg4Y5bYJJV": {
+      "name": "Puppies",
+      "artist": "RainingLol",
+      "art": "https://i.scdn.co/image/ab67616d00001e029d6f522153e60d24037287ac",
+      "url": "https://open.spotify.com/track/6tg7Li3zu7NIJg4Y5bYJJV",
+      "plays": 1,
+      "last": "2026-12-22T19:11:05.934Z"
+    },
+    "2FTeQQ5Rg9tBpgpTF5mnhE": {
+      "name": "Still Think About You",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f2baf6d743ae26f97777f026",
+      "url": "https://open.spotify.com/track/2FTeQQ5Rg9tBpgpTF5mnhE",
+      "plays": 1,
+      "last": "2026-12-22T19:15:36.133Z"
+    },
+    "7sO5G9EABYOXQKNPNiE9NR": {
+      "name": "Ric Flair Drip (with Metro Boomin)",
+      "artist": "Offset, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed",
+      "url": "https://open.spotify.com/track/7sO5G9EABYOXQKNPNiE9NR",
+      "plays": 1,
+      "last": "2026-12-22T19:19:39.832Z"
+    },
+    "6LyAwkJsHlW7RQ8S1cYAtM": {
+      "name": "Overdue (with Travis Scott)",
+      "artist": "Metro Boomin, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e022887f8c05b5a9f1cb105be29",
+      "url": "https://open.spotify.com/track/6LyAwkJsHlW7RQ8S1cYAtM",
+      "plays": 1,
+      "last": "2026-12-22T19:22:26.436Z"
+    },
+    "0Bh5fftQH3Nnr5sH3I9G5o": {
+      "name": "Ni**as In Paris",
+      "artist": "JAŸ-Z, Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e0234ded124e44ed4fe8359891f",
+      "url": "https://open.spotify.com/track/0Bh5fftQH3Nnr5sH3I9G5o",
+      "plays": 1,
+      "last": "2026-12-22T19:26:06.235Z"
+    },
+    "03gyVoP8A8A3mdcGMxcHqD": {
+      "name": "WTHELLY",
+      "artist": "Rob49",
+      "art": "https://i.scdn.co/image/ab67616d00001e0234b14f99c881d680412e6d71",
+      "url": "https://open.spotify.com/track/03gyVoP8A8A3mdcGMxcHqD",
+      "plays": 1,
+      "last": "2026-12-22T19:28:24.390Z"
+    },
+    "69lbW7xlJZjIvWuzdlPrLM": {
+      "name": "The Prophecy",
+      "artist": "Immortal Technique",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c0eaea2fcf6cea1801c770cd",
+      "url": "https://open.spotify.com/track/69lbW7xlJZjIvWuzdlPrLM",
+      "plays": 1,
+      "last": "2026-12-22T19:31:40.131Z"
+    },
+    "6AI3ezQ4o3HUoP6Dhudph3": {
+      "name": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e021ea0c62b2339cbf493a999ad",
+      "url": "https://open.spotify.com/track/6AI3ezQ4o3HUoP6Dhudph3",
+      "plays": 1,
+      "last": "2026-12-22T19:36:14.776Z"
+    },
+    "4hLoReufV6TYnpZWf5e41f": {
+      "name": "Oh Shhh...(with Travis Scott)",
+      "artist": "Ice Spice, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02ede1ad5db467a94654bc6ab9",
+      "url": "https://open.spotify.com/track/4hLoReufV6TYnpZWf5e41f",
+      "plays": 1,
+      "last": "2026-12-22T19:38:56.436Z"
+    },
+    "1yeB8MUNeLo9Ek1UEpsyz6": {
+      "name": "Rich Baby Daddy (feat. Sexyy Red & SZA)",
+      "artist": "Drake, Sexyy Red, SZA",
+      "art": "https://i.scdn.co/image/ab67616d00001e027d384516b23347e92a587ed1",
+      "url": "https://open.spotify.com/track/1yeB8MUNeLo9Ek1UEpsyz6",
+      "plays": 1,
+      "last": "2026-12-22T19:44:16.090Z"
+    },
+    "3j84U36KvLeXNDPv4t5pI8": {
+      "name": "Pure Water (with Migos)",
+      "artist": "Mustard, Migos",
+      "art": "https://i.scdn.co/image/ab67616d00001e0293b1e96fad758869d0974162",
+      "url": "https://open.spotify.com/track/3j84U36KvLeXNDPv4t5pI8",
+      "plays": 1,
+      "last": "2026-12-22T19:47:29.084Z"
+    },
+    "5FkoSXiJPKTNyYgALRJFhD": {
+      "name": "ORANGE SODA",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02683757f1fd40a7f7ef64bec1",
+      "url": "https://open.spotify.com/track/5FkoSXiJPKTNyYgALRJFhD",
+      "plays": 1,
+      "last": "2026-12-22T19:49:39.438Z"
+    },
+    "5SIvP6TdWc9DNvKbENjnYc": {
+      "name": "PHILLY (with Travis Scott)",
+      "artist": "Playboi Carti, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/5SIvP6TdWc9DNvKbENjnYc",
+      "plays": 1,
+      "last": "2026-12-22T19:54:32.036Z"
+    },
+    "5kEcA3809KnRGpI7ml48cV": {
+      "name": "Xposed",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/5kEcA3809KnRGpI7ml48cV",
+      "plays": 1,
+      "last": "2026-12-22T19:55:41.842Z"
+    },
+    "5Qicor4jFNgZQxSf6UxEzw": {
+      "name": "Last Christmas - Single Version",
+      "artist": "Wham!",
+      "art": "https://i.scdn.co/image/ab67616d00001e0254988a68e74654d97c2098bb",
+      "url": "https://open.spotify.com/track/5Qicor4jFNgZQxSf6UxEzw",
+      "plays": 2,
+      "last": "2026-12-22T21:39:12.654Z"
+    },
+    "4tHqQMWSqmL6YjXwsqthDI": {
+      "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "artist": "John Williams",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f497846e25233023ca7cb8b1",
+      "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+      "plays": 1,
+      "last": "2026-12-22T21:42:25.356Z"
     }
   }
 }
