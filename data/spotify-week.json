@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-22T01:38:24.048Z",
-  "updated": "2026-12-22T01:39:26.781Z",
+  "cursor": "2026-12-22T02:48:46.310Z",
+  "updated": "2026-12-22T09:13:14.629Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -194,6 +194,38 @@
       "url": "https://open.spotify.com/track/0hKtu53OlIFXVuYkZwcn3o",
       "plays": 2,
       "last": "2026-12-22T01:38:24.048Z"
+    },
+    "6tr4U5NjHIJMlEeWp5opsC": {
+      "name": "Fuck Ogs",
+      "artist": "Nine Vicious",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b4a10dd705b4f85453de048b",
+      "url": "https://open.spotify.com/track/6tr4U5NjHIJMlEeWp5opsC",
+      "plays": 1,
+      "last": "2026-12-22T01:40:31.637Z"
+    },
+    "0tdCy39PgWN8LFWu34ORn3": {
+      "name": "Rap Saved Me (feat. Quavo)",
+      "artist": "21 Savage, Offset, Metro Boomin, Quavo",
+      "art": "https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed",
+      "url": "https://open.spotify.com/track/0tdCy39PgWN8LFWu34ORn3",
+      "plays": 2,
+      "last": "2026-12-22T02:42:54.105Z"
+    },
+    "68qeaZhtMZ6abrJCYt6nQn": {
+      "name": "RATHER LIE (with The Weeknd)",
+      "artist": "Playboi Carti, The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/68qeaZhtMZ6abrJCYt6nQn",
+      "plays": 1,
+      "last": "2026-12-22T02:47:34.884Z"
+    },
+    "6svevQditWxJzW2WUfqe2p": {
+      "name": "Money Over Everything",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02df594136a4d46f1347159c21",
+      "url": "https://open.spotify.com/track/6svevQditWxJzW2WUfqe2p",
+      "plays": 1,
+      "last": "2026-12-22T02:48:46.310Z"
     }
   }
 }
