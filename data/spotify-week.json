@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-21T03:34:45.075Z",
-  "updated": "2026-12-21T09:21:12.029Z",
+  "cursor": "2026-12-22T01:38:24.048Z",
+  "updated": "2026-12-22T01:39:26.781Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -90,6 +90,110 @@
       "url": "https://open.spotify.com/track/6Jv7kjGkhY2fT4yuBF3aTz",
       "plays": 2,
       "last": "2026-12-21T03:34:45.075Z"
+    },
+    "6NMtzpDQBTOfJwMzgMX0zl": {
+      "name": "SKELETONS",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
+      "plays": 1,
+      "last": "2026-12-21T22:07:27.745Z"
+    },
+    "1pfwOQKJsRRBf6NdYO4Qog": {
+      "name": "Dark Knight Dummo (feat. Travis Scott)",
+      "artist": "Trippie Redd, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e71ccb392305961631deb63b",
+      "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
+      "plays": 1,
+      "last": "2026-12-21T22:14:34.751Z"
+    },
+    "3wn8nOygkHLUQ9dlXM1rKW": {
+      "name": "Poppin",
+      "artist": "Yeat",
+      "art": "https://i.scdn.co/image/ab67616d00001e024183f54486fdfa75df561225",
+      "url": "https://open.spotify.com/track/3wn8nOygkHLUQ9dlXM1rKW",
+      "plays": 1,
+      "last": "2026-12-21T22:17:22.452Z"
+    },
+    "03tqyYWC9Um2ZqU0ZN849H": {
+      "name": "No Hands (feat. Roscoe Dash & Wale)",
+      "artist": "Waka Flocka Flame, Roscoe Dash, Wale",
+      "art": "https://i.scdn.co/image/f9cc2e5d29b97a944a08331834c620a44da47e08",
+      "url": "https://open.spotify.com/track/03tqyYWC9Um2ZqU0ZN849H",
+      "plays": 1,
+      "last": "2026-12-21T22:23:53.049Z"
+    },
+    "5tRylsadMpm8TydUgq7NWj": {
+      "name": "OVERLY",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/5tRylsadMpm8TydUgq7NWj",
+      "plays": 1,
+      "last": "2026-12-21T22:25:39.447Z"
+    },
+    "0RoyNnNrnVAON6ze5lWXoL": {
+      "name": "BEAST",
+      "artist": "Sheck Wes",
+      "art": "https://i.scdn.co/image/ab67616d00001e025a93480ec31448768b7a9a61",
+      "url": "https://open.spotify.com/track/0RoyNnNrnVAON6ze5lWXoL",
+      "plays": 1,
+      "last": "2026-12-21T22:27:49.675Z"
+    },
+    "0Q6t8cHeeDvDEU7bCWUY99": {
+      "name": "Vogue",
+      "artist": "Fimiguerrero",
+      "art": "https://i.scdn.co/image/ab67616d00001e0229d2d459780f0e2771fadba0",
+      "url": "https://open.spotify.com/track/0Q6t8cHeeDvDEU7bCWUY99",
+      "plays": 1,
+      "last": "2026-12-21T22:30:53.477Z"
+    },
+    "0EoJCSeuAq9Ilw2AesTBUu": {
+      "name": "Mad Man (feat. Playboi Carti)",
+      "artist": "A$AP Ferg, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e027ff3f96423c97dba141c096e",
+      "url": "https://open.spotify.com/track/0EoJCSeuAq9Ilw2AesTBUu",
+      "plays": 1,
+      "last": "2026-12-21T22:33:05.943Z"
+    },
+    "3EWaR09H3TkRgaLTIheYFr": {
+      "name": "XO Tour Llif3",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d7e1c68ed8e464b03095afda",
+      "url": "https://open.spotify.com/track/3EWaR09H3TkRgaLTIheYFr",
+      "plays": 1,
+      "last": "2026-12-22T00:57:10.365Z"
+    },
+    "0gF3J1BaegNk9PN4Zi8r0a": {
+      "name": "K-Hole",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/0gF3J1BaegNk9PN4Zi8r0a",
+      "plays": 1,
+      "last": "2026-12-22T01:00:57.427Z"
+    },
+    "17299SljLkad5pg9mhnK2Q": {
+      "name": "Confetti",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
+      "url": "https://open.spotify.com/track/17299SljLkad5pg9mhnK2Q",
+      "plays": 1,
+      "last": "2026-12-22T01:02:48.442Z"
+    },
+    "2ML7vSeIZEmOCOiLUmz7Sv": {
+      "name": "Throw Away",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
+      "url": "https://open.spotify.com/track/2ML7vSeIZEmOCOiLUmz7Sv",
+      "plays": 1,
+      "last": "2026-12-22T01:14:31.867Z"
+    },
+    "0hKtu53OlIFXVuYkZwcn3o": {
+      "name": "Cinderella",
+      "artist": "Future, Metro Boomin, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa",
+      "url": "https://open.spotify.com/track/0hKtu53OlIFXVuYkZwcn3o",
+      "plays": 2,
+      "last": "2026-12-22T01:38:24.048Z"
     }
   }
 }
