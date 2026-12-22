@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-22T02:48:46.310Z",
-  "updated": "2026-12-22T09:13:14.629Z",
+  "cursor": "2026-12-22T16:55:38.032Z",
+  "updated": "2026-12-22T16:59:15.366Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -56,8 +56,8 @@
       "artist": "Ken Carson",
       "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
       "url": "https://open.spotify.com/track/6AoCjfTG81tgoy08bOLX2H",
-      "plays": 1,
-      "last": "2026-12-21T02:52:29.039Z"
+      "plays": 2,
+      "last": "2026-12-22T16:52:31.503Z"
     },
     "0KLvDgrhFKo6k1ZSHiv5v3": {
       "name": "FRANCE FREESTYLE",
@@ -226,6 +226,14 @@
       "url": "https://open.spotify.com/track/6svevQditWxJzW2WUfqe2p",
       "plays": 1,
       "last": "2026-12-22T02:48:46.310Z"
+    },
+    "487JCvAXVblflZyDJn3fSp": {
+      "name": "Help Me",
+      "artist": "Real Boston Richey",
+      "art": "https://i.scdn.co/image/ab67616d00001e029304d2a293f9eaf216b610cc",
+      "url": "https://open.spotify.com/track/487JCvAXVblflZyDJn3fSp",
+      "plays": 1,
+      "last": "2026-12-22T16:55:38.032Z"
     }
   }
 }
