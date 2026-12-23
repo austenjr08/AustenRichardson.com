@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-23T03:00:19.185Z",
-  "updated": "2026-12-23T10:30:07.276Z",
+  "cursor": "2026-12-23T20:43:23.415Z",
+  "updated": "2026-12-23T23:17:37.445Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -376,8 +376,8 @@
       "artist": "Kanye West, Rick Ross",
       "art": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
       "url": "https://open.spotify.com/track/1UGD3lW3tDmgZfAVDh6w7r",
-      "plays": 1,
-      "last": "2026-12-22T18:28:35.838Z"
+      "plays": 2,
+      "last": "2026-12-23T20:33:05.366Z"
     },
     "0FZ4Dmg8jJJAPJnvBIzD9z": {
       "name": "ZEZE (feat. Travis Scott & Offset)",
@@ -730,6 +730,14 @@
       "url": "https://open.spotify.com/track/6s3fRCeYOdwKDCrC9jI9wT",
       "plays": 1,
       "last": "2026-12-23T03:00:19.185Z"
+    },
+    "2u3EyuCqqV31woqGvO9LBz": {
+      "name": "Sum 2 Prove",
+      "artist": "Lil Baby",
+      "art": "https://i.scdn.co/image/ab67616d00001e028233d2124fcede8f9a834468",
+      "url": "https://open.spotify.com/track/2u3EyuCqqV31woqGvO9LBz",
+      "plays": 1,
+      "last": "2026-12-23T20:43:23.415Z"
     }
   }
 }
