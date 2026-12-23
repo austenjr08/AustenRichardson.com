@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-22T21:42:25.356Z",
-  "updated": "2026-12-22T22:12:56.024Z",
+  "cursor": "2026-12-23T02:24:38.125Z",
+  "updated": "2026-12-23T02:38:15.654Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -594,6 +594,102 @@
       "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
       "plays": 1,
       "last": "2026-12-22T21:42:25.356Z"
+    },
+    "7kWD5fzU9Pkux4TQ5V5F3S": {
+      "name": "Dominick the Donkey (The Italian Christmas Donkey)",
+      "artist": "Lou Monte",
+      "art": "https://i.scdn.co/image/ab67616d00001e0205be7d29c5441585390b580f",
+      "url": "https://open.spotify.com/track/7kWD5fzU9Pkux4TQ5V5F3S",
+      "plays": 1,
+      "last": "2026-12-22T22:01:47.649Z"
+    },
+    "13uXF1mRQuwpsGlBfqDfag": {
+      "name": "DWNPLY Pax",
+      "artist": "thankingwall",
+      "art": "https://i.scdn.co/image/ab67616d00001e0255a988f9410848fc5510485e",
+      "url": "https://open.spotify.com/track/13uXF1mRQuwpsGlBfqDfag",
+      "plays": 2,
+      "last": "2026-12-23T02:06:47.530Z"
+    },
+    "6dmueYtoihUhlQZlImBCmm": {
+      "name": "Creep - 2017 Remaster",
+      "artist": "Stone Temple Pilots",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b8bc0f023ff7a1c6663f28ec",
+      "url": "https://open.spotify.com/track/6dmueYtoihUhlQZlImBCmm",
+      "plays": 1,
+      "last": "2026-12-22T23:57:06.783Z"
+    },
+    "3zNkNyXEeDs2HeAZ0fYqxI": {
+      "name": "Porch",
+      "artist": "Pearl Jam",
+      "art": "https://i.scdn.co/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0",
+      "url": "https://open.spotify.com/track/3zNkNyXEeDs2HeAZ0fYqxI",
+      "plays": 1,
+      "last": "2026-12-23T00:00:37.851Z"
+    },
+    "3HHehSGzW9dhs2V7Sod4jX": {
+      "name": "Linger",
+      "artist": "The Cranberries",
+      "art": "https://i.scdn.co/image/ab67616d00001e026c4efca9f5e949a2f9cc3ac4",
+      "url": "https://open.spotify.com/track/3HHehSGzW9dhs2V7Sod4jX",
+      "plays": 1,
+      "last": "2026-12-23T00:05:48.483Z"
+    },
+    "40riOy7x9W7GXjyGp4pjAv": {
+      "name": "Hotel California - 2013 Remaster",
+      "artist": "Eagles",
+      "art": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+      "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
+      "plays": 1,
+      "last": "2026-12-23T00:06:21.625Z"
+    },
+    "1h6kgem1ai8vUgO1rZOwfB": {
+      "name": "I Don't Like",
+      "artist": "Chief Keef, Lil Reese",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a76616abf60ce17491e95891",
+      "url": "https://open.spotify.com/track/1h6kgem1ai8vUgO1rZOwfB",
+      "plays": 2,
+      "last": "2026-12-23T01:31:17.174Z"
+    },
+    "3B54sVLJ402zGa6Xm4YGNe": {
+      "name": "Unforgettable",
+      "artist": "French Montana, Swae Lee",
+      "art": "https://i.scdn.co/image/ab67616d00001e028a31195a371b2233456f6c07",
+      "url": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+      "plays": 1,
+      "last": "2026-12-23T01:35:41.377Z"
+    },
+    "2hDSguONKeFVWo9bIqjC1a": {
+      "name": "Thug's In My House",
+      "artist": "Glokk40Spaz",
+      "art": "https://i.scdn.co/image/ab67616d00001e02988961e222af25fda39149ae",
+      "url": "https://open.spotify.com/track/2hDSguONKeFVWo9bIqjC1a",
+      "plays": 1,
+      "last": "2026-12-23T01:38:13.434Z"
+    },
+    "2zeooypNRRxcFEz5IwXPkG": {
+      "name": "pain talk (with OsamaSon)",
+      "artist": "Nettspend, OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c43db80bd5f5f090c02a2a41",
+      "url": "https://open.spotify.com/track/2zeooypNRRxcFEz5IwXPkG",
+      "plays": 1,
+      "last": "2026-12-23T01:47:19.999Z"
+    },
+    "5w10naLxZ0NwN4NnzzfFQt": {
+      "name": "Kills",
+      "artist": "OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e026f3676f3d941404a69fe5caf",
+      "url": "https://open.spotify.com/track/5w10naLxZ0NwN4NnzzfFQt",
+      "plays": 1,
+      "last": "2026-12-23T02:21:08.268Z"
+    },
+    "2N9LEu6Pf8nDcp3GjWJT1Z": {
+      "name": "I Can't Save You (Interlude) [with Future & feat. Don Toliver]",
+      "artist": "Metro Boomin, Future, Don Toliver",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/2N9LEu6Pf8nDcp3GjWJT1Z",
+      "plays": 1,
+      "last": "2026-12-23T02:24:38.125Z"
     }
   }
 }
