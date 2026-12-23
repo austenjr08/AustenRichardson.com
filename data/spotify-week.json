@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-23T02:24:38.125Z",
-  "updated": "2026-12-23T02:38:15.654Z",
+  "cursor": "2026-12-23T03:00:19.185Z",
+  "updated": "2026-12-23T10:30:07.276Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -690,6 +690,46 @@
       "url": "https://open.spotify.com/track/2N9LEu6Pf8nDcp3GjWJT1Z",
       "plays": 1,
       "last": "2026-12-23T02:24:38.125Z"
+    },
+    "5DBmXF7QO43Cuy9yqva116": {
+      "name": "Family Business",
+      "artist": "Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78",
+      "url": "https://open.spotify.com/track/5DBmXF7QO43Cuy9yqva116",
+      "plays": 1,
+      "last": "2026-12-23T02:25:05.437Z"
+    },
+    "5tcpY8RPLxJ9X7O5AFFZLQ": {
+      "name": "Warmth",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/5tcpY8RPLxJ9X7O5AFFZLQ",
+      "plays": 1,
+      "last": "2026-12-23T02:48:40.382Z"
+    },
+    "6Dc23uTvKTKbyDfZ3WAzEO": {
+      "name": "Blind Spots",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/6Dc23uTvKTKbyDfZ3WAzEO",
+      "plays": 1,
+      "last": "2026-12-23T02:50:47.316Z"
+    },
+    "3jfZ9M23l0L7RxzYMTgBTv": {
+      "name": "Looking Out for You",
+      "artist": "Joy Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e025448a3dfe8528453a3686fd6",
+      "url": "https://open.spotify.com/track/3jfZ9M23l0L7RxzYMTgBTv",
+      "plays": 1,
+      "last": "2026-12-23T02:58:21.031Z"
+    },
+    "6s3fRCeYOdwKDCrC9jI9wT": {
+      "name": "Lady Killers II",
+      "artist": "G-Eazy",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fd6e05ae985e95d27e4802c8",
+      "url": "https://open.spotify.com/track/6s3fRCeYOdwKDCrC9jI9wT",
+      "plays": 1,
+      "last": "2026-12-23T03:00:19.185Z"
     }
   }
 }
