@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-24T02:07:39.460Z",
-  "updated": "2026-12-24T03:30:20.554Z",
+  "cursor": "2026-12-24T02:08:19.231Z",
+  "updated": "2026-12-24T18:59:00.328Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -810,6 +810,14 @@
       "url": "https://open.spotify.com/track/5Z3GHaZ6ec9bsiI5BenrbY",
       "plays": 1,
       "last": "2026-12-24T02:07:39.460Z"
+    },
+    "3s7MCdXyWmwjdcWh7GWXas": {
+      "name": "Violent Crimes",
+      "artist": "Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2",
+      "url": "https://open.spotify.com/track/3s7MCdXyWmwjdcWh7GWXas",
+      "plays": 1,
+      "last": "2026-12-24T02:08:19.231Z"
     }
   }
 }
