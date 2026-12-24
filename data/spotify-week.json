@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-24T02:08:19.231Z",
-  "updated": "2026-12-24T18:59:00.328Z",
+  "cursor": "2026-12-24T23:27:20.967Z",
+  "updated": "2026-12-24T23:37:27.515Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -584,8 +584,8 @@
       "artist": "Wham!",
       "art": "https://i.scdn.co/image/ab67616d00001e0254988a68e74654d97c2098bb",
       "url": "https://open.spotify.com/track/5Qicor4jFNgZQxSf6UxEzw",
-      "plays": 2,
-      "last": "2026-12-22T21:39:12.654Z"
+      "plays": 3,
+      "last": "2026-12-24T21:26:39.239Z"
     },
     "4tHqQMWSqmL6YjXwsqthDI": {
       "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
@@ -818,6 +818,54 @@
       "url": "https://open.spotify.com/track/3s7MCdXyWmwjdcWh7GWXas",
       "plays": 1,
       "last": "2026-12-24T02:08:19.231Z"
+    },
+    "0ByMNEPAPpOR5H69DVrTNy": {
+      "name": "Don't Stop The Music",
+      "artist": "Rihanna",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f9f27162ab1ed45b8d7a7e98",
+      "url": "https://open.spotify.com/track/0ByMNEPAPpOR5H69DVrTNy",
+      "plays": 1,
+      "last": "2026-12-24T19:03:44.760Z"
+    },
+    "0ZfByLXCeKchuj7zi1CJ0S": {
+      "name": "Stolen Dance",
+      "artist": "Milky Chance",
+      "art": "https://i.scdn.co/image/ab67616d00001e02266539b00fd32cbcb7579f6c",
+      "url": "https://open.spotify.com/track/0ZfByLXCeKchuj7zi1CJ0S",
+      "plays": 1,
+      "last": "2026-12-24T19:09:23.378Z"
+    },
+    "19bX4zmC2zDben2ldhoRB3": {
+      "name": "rockstar",
+      "artist": "Post Malone, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e973c79b907b28afec1b12c9",
+      "url": "https://open.spotify.com/track/19bX4zmC2zDben2ldhoRB3",
+      "plays": 1,
+      "last": "2026-12-24T19:15:50.191Z"
+    },
+    "15dWsK6pH4OAEKD2aUt1aY": {
+      "name": "Type Shit",
+      "artist": "Future, Metro Boomin, Travis Scott, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0221181f87b55f644ba23064fb",
+      "url": "https://open.spotify.com/track/15dWsK6pH4OAEKD2aUt1aY",
+      "plays": 1,
+      "last": "2026-12-24T21:06:19.737Z"
+    },
+    "08dz3ygXyFur6bL7Au8u8J": {
+      "name": "Over",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/08dz3ygXyFur6bL7Au8u8J",
+      "plays": 1,
+      "last": "2026-12-24T23:00:26.742Z"
+    },
+    "4Vir8uv89eNY6hovcNq4w6": {
+      "name": "Gang Activities",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fa400a2bb9a2cf515aeffaf1",
+      "url": "https://open.spotify.com/track/4Vir8uv89eNY6hovcNq4w6",
+      "plays": 2,
+      "last": "2026-12-24T23:27:20.967Z"
     }
   }
 }
