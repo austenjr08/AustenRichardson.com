@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-23T20:43:23.415Z",
-  "updated": "2026-12-23T23:17:37.445Z",
+  "cursor": "2026-12-24T02:07:39.460Z",
+  "updated": "2026-12-24T03:30:20.554Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -440,8 +440,8 @@
       "artist": "Drake, 21 Savage",
       "art": "https://i.scdn.co/image/ab67616d00001e028dc0d801766a5aa6a33cbe37",
       "url": "https://open.spotify.com/track/3F5CgOj3wFlRv51JsHbxhe",
-      "plays": 1,
-      "last": "2026-12-22T18:56:22.485Z"
+      "plays": 2,
+      "last": "2026-12-24T00:03:43.890Z"
     },
     "1a7WZZZH7LzyvorhpOJFTe": {
       "name": "Wasted (feat. Lil Uzi Vert)",
@@ -738,6 +738,78 @@
       "url": "https://open.spotify.com/track/2u3EyuCqqV31woqGvO9LBz",
       "plays": 1,
       "last": "2026-12-23T20:43:23.415Z"
+    },
+    "23TwR29GSeJBfXnXhmDlwR": {
+      "name": "Crazy Story, Pt. 3",
+      "artist": "King Von",
+      "art": "https://i.scdn.co/image/ab67616d00001e027155e10eafd9c0aa6ff2a707",
+      "url": "https://open.spotify.com/track/23TwR29GSeJBfXnXhmDlwR",
+      "plays": 1,
+      "last": "2026-12-23T20:44:47.701Z"
+    },
+    "0qgYOeX6rvwHqqzo7kC99c": {
+      "name": "Tell",
+      "artist": "JaySteel, The Kid Loco",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c34b750a48b9cd2bbc40b1d6",
+      "url": "https://open.spotify.com/track/0qgYOeX6rvwHqqzo7kC99c",
+      "plays": 1,
+      "last": "2026-12-23T23:34:33.747Z"
+    },
+    "42VsgItocQwOQC3XWZ8JNA": {
+      "name": "FE!N (feat. Playboi Carti)",
+      "artist": "Travis Scott, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/42VsgItocQwOQC3XWZ8JNA",
+      "plays": 1,
+      "last": "2026-12-23T23:38:43.339Z"
+    },
+    "26N5kAVhlqFOWAkuMQ5Kwe": {
+      "name": "WHERE WAS YOU",
+      "artist": "Travis Scott, Playboi Carti, Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
+      "url": "https://open.spotify.com/track/26N5kAVhlqFOWAkuMQ5Kwe",
+      "plays": 2,
+      "last": "2026-12-23T23:48:32.436Z"
+    },
+    "2McT2fkH0VDqPsbiB9HWPq": {
+      "name": "CARNIVAL",
+      "artist": "¥$, Kanye West, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e029c654f315df05ae7c6ec8980",
+      "url": "https://open.spotify.com/track/2McT2fkH0VDqPsbiB9HWPq",
+      "plays": 1,
+      "last": "2026-12-23T23:55:43.844Z"
+    },
+    "5ClRKRmW1p6RQcdwzY1kNJ": {
+      "name": "Son Of A Gun",
+      "artist": "Key Glock",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e20b7842be1a2bdd79563ef6",
+      "url": "https://open.spotify.com/track/5ClRKRmW1p6RQcdwzY1kNJ",
+      "plays": 1,
+      "last": "2026-12-23T23:57:31.127Z"
+    },
+    "6fujklziTHa8uoM5OQSfIo": {
+      "name": "Black Beatles",
+      "artist": "Rae Sremmurd, Gucci Mane",
+      "art": "https://i.scdn.co/image/ab67616d00001e02881fb62d913fe712fc2e1c95",
+      "url": "https://open.spotify.com/track/6fujklziTHa8uoM5OQSfIo",
+      "plays": 2,
+      "last": "2026-12-24T01:48:38.769Z"
+    },
+    "2xB46Bj9HZ4cr058yN4Pla": {
+      "name": "Secrets",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d148290875628f92fd2f9fa9",
+      "url": "https://open.spotify.com/track/2xB46Bj9HZ4cr058yN4Pla",
+      "plays": 1,
+      "last": "2026-12-24T01:54:54.508Z"
+    },
+    "5Z3GHaZ6ec9bsiI5BenrbY": {
+      "name": "Young Dumb & Broke",
+      "artist": "Khalid",
+      "art": "https://i.scdn.co/image/ab67616d00001e024ac041e0d889d3a2608210d5",
+      "url": "https://open.spotify.com/track/5Z3GHaZ6ec9bsiI5BenrbY",
+      "plays": 1,
+      "last": "2026-12-24T02:07:39.460Z"
     }
   }
 }
