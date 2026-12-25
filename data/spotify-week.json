@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-25T03:45:27.076Z",
-  "updated": "2026-12-25T06:32:42.423Z",
+  "cursor": "2026-12-25T16:27:41.122Z",
+  "updated": "2026-12-25T20:41:57.564Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -568,8 +568,8 @@
       "artist": "Playboi Carti, Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
       "url": "https://open.spotify.com/track/5SIvP6TdWc9DNvKbENjnYc",
-      "plays": 1,
-      "last": "2026-12-22T19:54:32.036Z"
+      "plays": 2,
+      "last": "2026-12-25T16:27:41.122Z"
     },
     "5kEcA3809KnRGpI7ml48cV": {
       "name": "Xposed",
@@ -898,6 +898,22 @@
       "url": "https://open.spotify.com/track/5F9stSYkALBXK1LYZJUgTS",
       "plays": 1,
       "last": "2026-12-25T03:45:27.076Z"
+    },
+    "5R2rsbwCDXORX2tLfprRmM": {
+      "name": "Yacht Club (feat. Juice WRLD)",
+      "artist": "Lil Yachty, Juice WRLD",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fc62848680948acaa7d0305d",
+      "url": "https://open.spotify.com/track/5R2rsbwCDXORX2tLfprRmM",
+      "plays": 1,
+      "last": "2026-12-25T15:35:51.770Z"
+    },
+    "3JdyhQORbJkCWT8xfLd8gD": {
+      "name": "Boyz-N-The-Hood - Remix",
+      "artist": "Eazy-E, Ice Cube, DJ Yella",
+      "art": "https://i.scdn.co/image/ab67616d00001e0274bdcb13ad3968879ad6b8d7",
+      "url": "https://open.spotify.com/track/3JdyhQORbJkCWT8xfLd8gD",
+      "plays": 1,
+      "last": "2026-12-25T15:38:23.166Z"
     }
   }
 }
