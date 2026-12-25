@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-24T23:27:20.967Z",
-  "updated": "2026-12-24T23:37:27.515Z",
+  "cursor": "2026-12-25T03:45:27.076Z",
+  "updated": "2026-12-25T06:32:42.423Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -866,6 +866,38 @@
       "url": "https://open.spotify.com/track/4Vir8uv89eNY6hovcNq4w6",
       "plays": 2,
       "last": "2026-12-24T23:27:20.967Z"
+    },
+    "6OfOzTitafSnsaunQLuNFw": {
+      "name": "DOGTOOTH",
+      "artist": "Tyler, The Creator",
+      "art": "https://i.scdn.co/image/ab67616d00001e02aa95a399fd30fbb4f6f59fca",
+      "url": "https://open.spotify.com/track/6OfOzTitafSnsaunQLuNFw",
+      "plays": 1,
+      "last": "2026-12-24T23:29:31.310Z"
+    },
+    "37BZB0z9T8Xu7U3e65qxFy": {
+      "name": "Save Your Tears (with Ariana Grande) (Remix)",
+      "artist": "The Weeknd, Ariana Grande",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c6af5ffa661a365b77df6ef6",
+      "url": "https://open.spotify.com/track/37BZB0z9T8Xu7U3e65qxFy",
+      "plays": 1,
+      "last": "2026-12-25T00:03:57.967Z"
+    },
+    "1nNtEPmCnsNwfn6jybnJ6t": {
+      "name": "cross em out",
+      "artist": "Nettspend",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c43db80bd5f5f090c02a2a41",
+      "url": "https://open.spotify.com/track/1nNtEPmCnsNwfn6jybnJ6t",
+      "plays": 1,
+      "last": "2026-12-25T03:27:16.411Z"
+    },
+    "5F9stSYkALBXK1LYZJUgTS": {
+      "name": "Listen Up Jews",
+      "artist": "Nine Vicious",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b4a10dd705b4f85453de048b",
+      "url": "https://open.spotify.com/track/5F9stSYkALBXK1LYZJUgTS",
+      "plays": 1,
+      "last": "2026-12-25T03:45:27.076Z"
     }
   }
 }
