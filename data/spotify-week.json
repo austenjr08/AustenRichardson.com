@@ -1,15 +1,15 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-25T21:26:10.389Z",
-  "updated": "2026-12-26T01:23:56.713Z",
+  "cursor": "2026-12-26T18:55:31.246Z",
+  "updated": "2026-12-26T20:13:25.613Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
       "artist": "Drake, 21 Savage",
       "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
       "url": "https://open.spotify.com/track/2ZL7WZcjuYKi1KUDtp4kCC",
-      "plays": 1,
-      "last": "2026-12-21T02:14:45.659Z"
+      "plays": 2,
+      "last": "2026-12-26T18:39:27.045Z"
     },
     "0eC75aBFF20CCmFeqd21QP": {
       "name": "Silly Watch",
@@ -152,8 +152,8 @@
       "artist": "A$AP Ferg, Playboi Carti",
       "art": "https://i.scdn.co/image/ab67616d00001e027ff3f96423c97dba141c096e",
       "url": "https://open.spotify.com/track/0EoJCSeuAq9Ilw2AesTBUu",
-      "plays": 1,
-      "last": "2026-12-21T22:33:05.943Z"
+      "plays": 3,
+      "last": "2026-12-26T18:35:51.949Z"
     },
     "3EWaR09H3TkRgaLTIheYFr": {
       "name": "XO Tour Llif3",
@@ -922,6 +922,38 @@
       "url": "https://open.spotify.com/track/3wwo0bJvDSorOpNfzEkfXx",
       "plays": 1,
       "last": "2026-12-25T21:26:10.389Z"
+    },
+    "2MNpYT4GT1gwI5kgQDK9k1": {
+      "name": "DIRTY SPRITE",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/2MNpYT4GT1gwI5kgQDK9k1",
+      "plays": 1,
+      "last": "2026-12-25T21:59:15.243Z"
+    },
+    "6xVEUbm0tJtYSEMvUL60J4": {
+      "name": "Kids",
+      "artist": "Middens",
+      "art": "https://i.scdn.co/image/ab67616d00001e026567115a10c12cb776f6762a",
+      "url": "https://open.spotify.com/track/6xVEUbm0tJtYSEMvUL60J4",
+      "plays": 1,
+      "last": "2026-12-26T18:46:05.651Z"
+    },
+    "3WRUvGqySBZC6RkB5c2w1S": {
+      "name": "MOJO JOJO",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/3WRUvGqySBZC6RkB5c2w1S",
+      "plays": 1,
+      "last": "2026-12-26T18:49:07.449Z"
+    },
+    "1TgStpMGTflN84asKJ8VU3": {
+      "name": "U My Everything (feat. Drake)",
+      "artist": "Sexyy Red, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e027c7eda8880dbfd0930bf9491",
+      "url": "https://open.spotify.com/track/1TgStpMGTflN84asKJ8VU3",
+      "plays": 1,
+      "last": "2026-12-26T18:55:31.246Z"
     }
   }
 }
