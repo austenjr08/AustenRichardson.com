@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-20T05:00:00.000Z",
-  "cursor": "2026-12-25T16:27:41.122Z",
-  "updated": "2026-12-25T20:41:57.564Z",
+  "cursor": "2026-12-25T21:26:10.389Z",
+  "updated": "2026-12-26T01:23:56.713Z",
   "tracks": {
     "2ZL7WZcjuYKi1KUDtp4kCC": {
       "name": "Spin Bout U",
@@ -914,6 +914,14 @@
       "url": "https://open.spotify.com/track/3JdyhQORbJkCWT8xfLd8gD",
       "plays": 1,
       "last": "2026-12-25T15:38:23.166Z"
+    },
+    "3wwo0bJvDSorOpNfzEkfXx": {
+      "name": "Let Me Know (I Wonder Why Freestyle)",
+      "artist": "Juice WRLD",
+      "art": "https://i.scdn.co/image/ab67616d00001e02401ea2c7ac7ef87bd32c990f",
+      "url": "https://open.spotify.com/track/3wwo0bJvDSorOpNfzEkfXx",
+      "plays": 1,
+      "last": "2026-12-25T21:26:10.389Z"
     }
   }
 }
