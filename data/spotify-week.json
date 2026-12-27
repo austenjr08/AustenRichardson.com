@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-27T05:39:10.370Z",
-  "updated": "2026-12-27T06:04:49.472Z",
+  "cursor": "2026-12-27T13:31:35.509Z",
+  "updated": "2026-12-27T13:41:10.446Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -16,8 +16,8 @@
       "artist": "A$AP Ferg, Brent Faiyaz, Salaam Remi",
       "art": "https://i.scdn.co/image/ab67616d00001e021be99f274f2046dcb080a20f",
       "url": "https://open.spotify.com/track/5oady7OSE7dH7LHiqmb3Cr",
-      "plays": 1,
-      "last": "2026-12-27T05:34:05.531Z"
+      "plays": 2,
+      "last": "2026-12-27T10:40:14.008Z"
     },
     "0ByMNEPAPpOR5H69DVrTNy": {
       "name": "Don't Stop The Music",
@@ -34,6 +34,398 @@
       "url": "https://open.spotify.com/track/7fBv7CLKzipRk6EC6TWHOB",
       "plays": 1,
       "last": "2026-12-27T05:39:10.370Z"
+    },
+    "2TjdnqlpwOjhijHCwHCP2d": {
+      "name": "The Great Gig in the Sky",
+      "artist": "Pink Floyd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02db216ca805faf5fe35df4ee6",
+      "url": "https://open.spotify.com/track/2TjdnqlpwOjhijHCwHCP2d",
+      "plays": 1,
+      "last": "2026-12-27T10:12:55.972Z"
+    },
+    "4waPZF96vX1Oz5pzH6dB0h": {
+      "name": "I'll Take Care of You (feat. Yebba)",
+      "artist": "Tyler, The Creator, Yebba",
+      "art": "https://i.scdn.co/image/ab67616d00001e024b7fbb849ed845ddedcce346",
+      "url": "https://open.spotify.com/track/4waPZF96vX1Oz5pzH6dB0h",
+      "plays": 1,
+      "last": "2026-12-27T10:16:17.321Z"
+    },
+    "7D0RhFcb3CrfPuTJ0obrod": {
+      "name": "Sparks",
+      "artist": "Coldplay",
+      "art": "https://i.scdn.co/image/ab67616d00001e029164bafe9aaa168d93f4816a",
+      "url": "https://open.spotify.com/track/7D0RhFcb3CrfPuTJ0obrod",
+      "plays": 1,
+      "last": "2026-12-27T10:20:04.919Z"
+    },
+    "68qeaZhtMZ6abrJCYt6nQn": {
+      "name": "RATHER LIE (with The Weeknd)",
+      "artist": "Playboi Carti, The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/68qeaZhtMZ6abrJCYt6nQn",
+      "plays": 1,
+      "last": "2026-12-27T10:23:35.020Z"
+    },
+    "58k32my5lKofeZRtIvBDg9": {
+      "name": "HONEST",
+      "artist": "Baby Keem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02683757f1fd40a7f7ef64bec1",
+      "url": "https://open.spotify.com/track/58k32my5lKofeZRtIvBDg9",
+      "plays": 1,
+      "last": "2026-12-27T10:26:28.262Z"
+    },
+    "2X485T9Z5Ly0xyaghN73ed": {
+      "name": "Let It Happen",
+      "artist": "Tame Impala",
+      "art": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+      "url": "https://open.spotify.com/track/2X485T9Z5Ly0xyaghN73ed",
+      "plays": 1,
+      "last": "2026-12-27T10:34:16.313Z"
+    },
+    "1PDP7mLiAMwhfmgIwzhOm2": {
+      "name": "Yebba’s Heartbreak",
+      "artist": "Drake, Yebba",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/1PDP7mLiAMwhfmgIwzhOm2",
+      "plays": 1,
+      "last": "2026-12-27T10:36:30.611Z"
+    },
+    "2QjOHCTQ1Jl3zawyYOpxh6": {
+      "name": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "art": "https://i.scdn.co/image/ab67616d00001e028265a736a1eb838ad5a0b921",
+      "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+      "plays": 1,
+      "last": "2026-12-27T10:44:15.004Z"
+    },
+    "3s7MCdXyWmwjdcWh7GWXas": {
+      "name": "Violent Crimes",
+      "artist": "Kanye West",
+      "art": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2",
+      "url": "https://open.spotify.com/track/3s7MCdXyWmwjdcWh7GWXas",
+      "plays": 1,
+      "last": "2026-12-27T10:47:50.739Z"
+    },
+    "0JTkyKEyEVs6rc1NwwwOy4": {
+      "name": "SLOW DANCING IN THE DARK",
+      "artist": "Joji",
+      "art": "https://i.scdn.co/image/ab67616d00001e0211d3a007766c1a2e2878f0ce",
+      "url": "https://open.spotify.com/track/0JTkyKEyEVs6rc1NwwwOy4",
+      "plays": 1,
+      "last": "2026-12-27T10:51:20.601Z"
+    },
+    "73CKjW3vsUXRpy3NnX4H7F": {
+      "name": "Fake Plastic Trees",
+      "artist": "Radiohead",
+      "art": "https://i.scdn.co/image/ab67616d00001e029293c743fa542094336c5e12",
+      "url": "https://open.spotify.com/track/73CKjW3vsUXRpy3NnX4H7F",
+      "plays": 1,
+      "last": "2026-12-27T10:56:11.900Z"
+    },
+    "6NGi23FFKq9tH5NR1NcTw2": {
+      "name": "Let Her Cry",
+      "artist": "Hootie & The Blowfish",
+      "art": "https://i.scdn.co/image/ab67616d00001e02839355386e78aa87ec07a37d",
+      "url": "https://open.spotify.com/track/6NGi23FFKq9tH5NR1NcTw2",
+      "plays": 1,
+      "last": "2026-12-27T11:01:30.898Z"
+    },
+    "4MXhiYIRDMGAuvZc5IFTwC": {
+      "name": "ASTROTHUNDER",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/4MXhiYIRDMGAuvZc5IFTwC",
+      "plays": 1,
+      "last": "2026-12-27T11:03:54.367Z"
+    },
+    "7yq4Qj7cqayVTp3FF9CWbm": {
+      "name": "Riptide",
+      "artist": "Vance Joy",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d3ce97395ff522b0d70c1094",
+      "url": "https://open.spotify.com/track/7yq4Qj7cqayVTp3FF9CWbm",
+      "plays": 1,
+      "last": "2026-12-27T11:07:19.190Z"
+    },
+    "7vgTNTaEz3CsBZ1N4YQalM": {
+      "name": "Ghost Town",
+      "artist": "Kanye West, PARTYNEXTDOOR",
+      "art": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2",
+      "url": "https://open.spotify.com/track/7vgTNTaEz3CsBZ1N4YQalM",
+      "plays": 1,
+      "last": "2026-12-27T11:11:50.993Z"
+    },
+    "1KMkcUvF7m3SDChDOa7i5L": {
+      "name": "WITHOUT YOU",
+      "artist": "The Kid LAROI",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b4d59e6fa7e5e7cbc57ac33a",
+      "url": "https://open.spotify.com/track/1KMkcUvF7m3SDChDOa7i5L",
+      "plays": 1,
+      "last": "2026-12-27T11:14:32.936Z"
+    },
+    "4jyyma8YdFC4S4llusSFRu": {
+      "name": "butterflies.",
+      "artist": "Brent Faiyaz",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d8acadd7be5455ea09c06cf9",
+      "url": "https://open.spotify.com/track/4jyyma8YdFC4S4llusSFRu",
+      "plays": 1,
+      "last": "2026-12-27T11:18:41.713Z"
+    },
+    "0nJW01T7XtvILxQgC5J7Wh": {
+      "name": "When I Was Your Man",
+      "artist": "Bruno Mars",
+      "art": "https://i.scdn.co/image/ab67616d00001e02926f43e7cce571e62720fd46",
+      "url": "https://open.spotify.com/track/0nJW01T7XtvILxQgC5J7Wh",
+      "plays": 1,
+      "last": "2026-12-27T11:22:15.984Z"
+    },
+    "2fuYa3Lx06QQJAm0MjztKr": {
+      "name": "Let Down",
+      "artist": "Radiohead",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c8b444df094279e70d0ed856",
+      "url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr",
+      "plays": 1,
+      "last": "2026-12-27T11:27:16.080Z"
+    },
+    "5TxRUOsGeWeRl3xOML59Ai": {
+      "name": "ARE WE STILL FRIENDS?",
+      "artist": "Tyler, The Creator",
+      "art": "https://i.scdn.co/image/ab67616d00001e0230a635de2bb0caa4e26f6abb",
+      "url": "https://open.spotify.com/track/5TxRUOsGeWeRl3xOML59Ai",
+      "plays": 1,
+      "last": "2026-12-27T11:31:42.078Z"
+    },
+    "1bjeWoagtHmUKputLVyDxQ": {
+      "name": "Saturn",
+      "artist": "SZA",
+      "art": "https://i.scdn.co/image/ab67616d00001e02358f9708c2cc44b153577238",
+      "url": "https://open.spotify.com/track/1bjeWoagtHmUKputLVyDxQ",
+      "plays": 1,
+      "last": "2026-12-27T11:34:48.772Z"
+    },
+    "3UDpwoxz9SUvVE0e1mnsxx": {
+      "name": "NIGHTS LIKE THIS",
+      "artist": "The Kid LAROI",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f1c781567b8ba35f5312e2cd",
+      "url": "https://open.spotify.com/track/3UDpwoxz9SUvVE0e1mnsxx",
+      "plays": 1,
+      "last": "2026-12-27T11:36:16.271Z"
+    },
+    "5hnyJvgoWiQUYZttV4wXy6": {
+      "name": "Chasing Cars",
+      "artist": "Snow Patrol",
+      "art": "https://i.scdn.co/image/ab67616d00001e025da2756220da9b6f17924f8f",
+      "url": "https://open.spotify.com/track/5hnyJvgoWiQUYZttV4wXy6",
+      "plays": 1,
+      "last": "2026-12-27T11:40:44.649Z"
+    },
+    "1i9lZvlaDdWDPyXEE95aiq": {
+      "name": "TELEKINESIS (feat. SZA & Future)",
+      "artist": "Travis Scott, SZA, Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/1i9lZvlaDdWDPyXEE95aiq",
+      "plays": 1,
+      "last": "2026-12-27T11:46:38.970Z"
+    },
+    "70C4NyhjD5OZUMzvWZ3njJ": {
+      "name": "Piano Man",
+      "artist": "Billy Joel",
+      "art": "https://i.scdn.co/image/ab67616d00001e02aff4aef671b2510be7c115b3",
+      "url": "https://open.spotify.com/track/70C4NyhjD5OZUMzvWZ3njJ",
+      "plays": 1,
+      "last": "2026-12-27T11:52:18.463Z"
+    },
+    "2a1iMaoWQ5MnvLFBDv4qkf": {
+      "name": "High and Dry",
+      "artist": "Radiohead",
+      "art": "https://i.scdn.co/image/ab67616d00001e029293c743fa542094336c5e12",
+      "url": "https://open.spotify.com/track/2a1iMaoWQ5MnvLFBDv4qkf",
+      "plays": 1,
+      "last": "2026-12-27T11:56:36.463Z"
+    },
+    "3OHfY25tqY28d16oZczHc8": {
+      "name": "Kill Bill",
+      "artist": "SZA",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bc18bdade69ec5ef0bb25b17",
+      "url": "https://open.spotify.com/track/3OHfY25tqY28d16oZczHc8",
+      "plays": 1,
+      "last": "2026-12-27T11:59:10.862Z"
+    },
+    "37BZB0z9T8Xu7U3e65qxFy": {
+      "name": "Save Your Tears (with Ariana Grande) (Remix)",
+      "artist": "The Weeknd, Ariana Grande",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c6af5ffa661a365b77df6ef6",
+      "url": "https://open.spotify.com/track/37BZB0z9T8Xu7U3e65qxFy",
+      "plays": 1,
+      "last": "2026-12-27T12:02:22.401Z"
+    },
+    "12ouAPqXFbm6UOxArLXQtC": {
+      "name": "american wedding (Hotel California)",
+      "artist": "dopuu",
+      "art": "https://i.scdn.co/image/ab67616d00001e02eab34010525ec1aad9b0a6d8",
+      "url": "https://open.spotify.com/track/12ouAPqXFbm6UOxArLXQtC",
+      "plays": 1,
+      "last": "2026-12-27T12:06:55.899Z"
+    },
+    "4gh0ZnHzaTMT1sDga7Ek0N": {
+      "name": "sdp interlude",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53",
+      "url": "https://open.spotify.com/track/4gh0ZnHzaTMT1sDga7Ek0N",
+      "plays": 1,
+      "last": "2026-12-27T12:10:07.948Z"
+    },
+    "10nyNJ6zNy2YVYLrcwLccB": {
+      "name": "No Surprises",
+      "artist": "Radiohead",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c8b444df094279e70d0ed856",
+      "url": "https://open.spotify.com/track/10nyNJ6zNy2YVYLrcwLccB",
+      "plays": 1,
+      "last": "2026-12-27T12:13:57.554Z"
+    },
+    "1JgknGBbrfmEHeOZH051SS": {
+      "name": "ecstacy - slowed",
+      "artist": "SUICIDAL-IDOL",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cddfe70492c57a78e4d86b1c",
+      "url": "https://open.spotify.com/track/1JgknGBbrfmEHeOZH051SS",
+      "plays": 1,
+      "last": "2026-12-27T12:15:57.250Z"
+    },
+    "5WwqdeavrQrbeAMDxGawse": {
+      "name": "Can't Fight This Feeling",
+      "artist": "REO Speedwagon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b815265c56ecfa5136a4015d",
+      "url": "https://open.spotify.com/track/5WwqdeavrQrbeAMDxGawse",
+      "plays": 1,
+      "last": "2026-12-27T12:20:52.456Z"
+    },
+    "0FolPJnYMo71Z7qasTuoJT": {
+      "name": "Given Up On Me",
+      "artist": "The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02de79f330bc297af3fae736da",
+      "url": "https://open.spotify.com/track/0FolPJnYMo71Z7qasTuoJT",
+      "plays": 1,
+      "last": "2026-12-27T12:26:47.792Z"
+    },
+    "0NLm9bQG7ikL5k9x9TtYT7": {
+      "name": "Here With Me",
+      "artist": "d4vd",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e5ff1941799cd30cb2aa072b",
+      "url": "https://open.spotify.com/track/0NLm9bQG7ikL5k9x9TtYT7",
+      "plays": 1,
+      "last": "2026-12-27T12:30:50.781Z"
+    },
+    "6Yqmv7XJLCrQEauMbPGZSw": {
+      "name": "Maria I'm Drunk (feat. Justin Bieber & Young Thug)",
+      "artist": "Travis Scott, Justin Bieber, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f8000675abb4d2d1f4543fc4",
+      "url": "https://open.spotify.com/track/6Yqmv7XJLCrQEauMbPGZSw",
+      "plays": 1,
+      "last": "2026-12-27T12:36:41.142Z"
+    },
+    "7ghKr0pCYyPPyp7t1FH8k4": {
+      "name": "Les",
+      "artist": "Childish Gambino",
+      "art": "https://i.scdn.co/image/ab67616d00001e026182cfe2e2a090d125c81dc0",
+      "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4",
+      "plays": 1,
+      "last": "2026-12-27T12:41:58.940Z"
+    },
+    "7otCGmgp9h4CsR2LhwB6gt": {
+      "name": "Another Love",
+      "artist": "Tom Odell",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c894dbea54813d89d2e92f12",
+      "url": "https://open.spotify.com/track/7otCGmgp9h4CsR2LhwB6gt",
+      "plays": 1,
+      "last": "2026-12-27T12:46:03.807Z"
+    },
+    "1zwMYTA5nlNjZxYrvBB2pV": {
+      "name": "Someone Like You",
+      "artist": "Adele",
+      "art": "https://i.scdn.co/image/ab67616d00001e027e7e5dd9d1ab19fcded8a17f",
+      "url": "https://open.spotify.com/track/1zwMYTA5nlNjZxYrvBB2pV",
+      "plays": 1,
+      "last": "2026-12-27T12:50:49.533Z"
+    },
+    "6NMtzpDQBTOfJwMzgMX0zl": {
+      "name": "SKELETONS",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
+      "plays": 1,
+      "last": "2026-12-27T12:53:15.679Z"
+    },
+    "29EdNlJQqStWhNkSGpkuFQ": {
+      "name": "Something Stupid (From \"Better Call Saul\")",
+      "artist": "Lola Marsh",
+      "art": "https://i.scdn.co/image/ab67616d00001e02263e48c2162aaa9ae5104daf",
+      "url": "https://open.spotify.com/track/29EdNlJQqStWhNkSGpkuFQ",
+      "plays": 1,
+      "last": "2026-12-27T12:57:45.031Z"
+    },
+    "0awWj9Wzj375IL5etqa1Dk": {
+      "name": "Die For You",
+      "artist": "The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e028ad8f5243d6534e03b656c8b",
+      "url": "https://open.spotify.com/track/0awWj9Wzj375IL5etqa1Dk",
+      "plays": 1,
+      "last": "2026-12-27T13:02:05.779Z"
+    },
+    "7KA4W4McWYRpgf0fWsJZWB": {
+      "name": "See You Again (feat. Kali Uchis)",
+      "artist": "Tyler, The Creator, Kali Uchis",
+      "art": "https://i.scdn.co/image/ab67616d00001e028940ac99f49e44f59e6f7fb3",
+      "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
+      "plays": 1,
+      "last": "2026-12-27T13:05:06.594Z"
+    },
+    "76gcXhY3Zv6wW0BTe9nHJo": {
+      "name": "TIL FURTHER NOTICE (feat. James Blake & 21 Savage)",
+      "artist": "Travis Scott, James Blake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/76gcXhY3Zv6wW0BTe9nHJo",
+      "plays": 1,
+      "last": "2026-12-27T13:10:21.924Z"
+    },
+    "3FAclTFfvUuQYnEsptbK8w": {
+      "name": "Back To Black",
+      "artist": "Amy Winehouse",
+      "art": "https://i.scdn.co/image/ab67616d00001e0276ffb5b5ab045d22c81235c1",
+      "url": "https://open.spotify.com/track/3FAclTFfvUuQYnEsptbK8w",
+      "plays": 1,
+      "last": "2026-12-27T13:14:23.721Z"
+    },
+    "1y3r6RXiJZNBV1EI0NggpS": {
+      "name": "Ultraviolence",
+      "artist": "Lana Del Rey",
+      "art": "https://i.scdn.co/image/ab67616d00001e021624590458126fc8b8c64c2f",
+      "url": "https://open.spotify.com/track/1y3r6RXiJZNBV1EI0NggpS",
+      "plays": 1,
+      "last": "2026-12-27T13:18:35.720Z"
+    },
+    "40iJIUlhi6renaREYGeIDS": {
+      "name": "Fair Trade (with Travis Scott)",
+      "artist": "Drake, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/40iJIUlhi6renaREYGeIDS",
+      "plays": 1,
+      "last": "2026-12-27T13:23:27.418Z"
+    },
+    "1BpKJw4RZxaFB88NE5uxXf": {
+      "name": "ILoveUIHateU",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/1BpKJw4RZxaFB88NE5uxXf",
+      "plays": 1,
+      "last": "2026-12-27T13:25:42.995Z"
+    },
+    "1UGD3lW3tDmgZfAVDh6w7r": {
+      "name": "Devil In A New Dress",
+      "artist": "Kanye West, Rick Ross",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
+      "url": "https://open.spotify.com/track/1UGD3lW3tDmgZfAVDh6w7r",
+      "plays": 1,
+      "last": "2026-12-27T13:31:35.509Z"
     }
   }
 }
