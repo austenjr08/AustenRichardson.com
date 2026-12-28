@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-28T06:27:57.852Z",
-  "updated": "2026-12-28T11:56:25.288Z",
+  "cursor": "2026-12-28T22:44:45.486Z",
+  "updated": "2026-12-28T22:45:59.620Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -496,8 +496,72 @@
       "artist": "Che",
       "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
       "url": "https://open.spotify.com/track/2WbNjNXi2At1wf9nFK8YhB",
+      "plays": 2,
+      "last": "2026-12-28T18:57:57.302Z"
+    },
+    "0PGj9A3Yg5mXfp4VYlL2HY": {
+      "name": "AT THE PARTY (feat. Pharrell Williams & Travis Scott)",
+      "artist": "Kid Cudi, Pharrell Williams, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bbf99eb282ff165289120b1e",
+      "url": "https://open.spotify.com/track/0PGj9A3Yg5mXfp4VYlL2HY",
       "plays": 1,
-      "last": "2026-12-28T06:27:57.852Z"
+      "last": "2026-12-28T19:01:59.365Z"
+    },
+    "26N5kAVhlqFOWAkuMQ5Kwe": {
+      "name": "WHERE WAS YOU",
+      "artist": "Travis Scott, Playboi Carti, Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
+      "url": "https://open.spotify.com/track/26N5kAVhlqFOWAkuMQ5Kwe",
+      "plays": 1,
+      "last": "2026-12-28T19:08:48.361Z"
+    },
+    "1dhO5lyN2Otv4qR0xWQXH7": {
+      "name": "Live Sheck Wes",
+      "artist": "Sheck Wes",
+      "art": "https://i.scdn.co/image/ab67616d00001e0259cd47039c5b10ed919fbaa8",
+      "url": "https://open.spotify.com/track/1dhO5lyN2Otv4qR0xWQXH7",
+      "plays": 1,
+      "last": "2026-12-28T19:11:33.807Z"
+    },
+    "0eC75aBFF20CCmFeqd21QP": {
+      "name": "Silly Watch",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02128d95d09561d556c65bc08b",
+      "url": "https://open.spotify.com/track/0eC75aBFF20CCmFeqd21QP",
+      "plays": 1,
+      "last": "2026-12-28T19:17:13.863Z"
+    },
+    "6eU2JONYwUMUxSiob4pQTM": {
+      "name": "munni & drugs",
+      "artist": "bleood",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d01f2aa597a1115ab30cc712",
+      "url": "https://open.spotify.com/track/6eU2JONYwUMUxSiob4pQTM",
+      "plays": 1,
+      "last": "2026-12-28T19:23:21.898Z"
+    },
+    "7qLr3HMApUbyDkUvgIvHnB": {
+      "name": "Oh U Went (feat. Drake)",
+      "artist": "Young Thug, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e027a7131fe88aa65881209d9ea",
+      "url": "https://open.spotify.com/track/7qLr3HMApUbyDkUvgIvHnB",
+      "plays": 1,
+      "last": "2026-12-28T19:31:40.558Z"
+    },
+    "3EWaR09H3TkRgaLTIheYFr": {
+      "name": "XO Tour Llif3",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d7e1c68ed8e464b03095afda",
+      "url": "https://open.spotify.com/track/3EWaR09H3TkRgaLTIheYFr",
+      "plays": 1,
+      "last": "2026-12-28T19:35:35.257Z"
+    },
+    "26QJuQfM8PVAWkIm1JRyqq": {
+      "name": "ss",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
+      "plays": 3,
+      "last": "2026-12-28T22:44:45.486Z"
     }
   }
 }
