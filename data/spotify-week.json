@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-27T13:31:35.509Z",
-  "updated": "2026-12-27T13:41:10.446Z",
+  "cursor": "2026-12-28T01:55:40.154Z",
+  "updated": "2026-12-28T02:58:41.764Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -352,8 +352,8 @@
       "artist": "Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
       "url": "https://open.spotify.com/track/6NMtzpDQBTOfJwMzgMX0zl",
-      "plays": 1,
-      "last": "2026-12-27T12:53:15.679Z"
+      "plays": 2,
+      "last": "2026-12-28T01:49:21.902Z"
     },
     "29EdNlJQqStWhNkSGpkuFQ": {
       "name": "Something Stupid (From \"Better Call Saul\")",
@@ -426,6 +426,54 @@
       "url": "https://open.spotify.com/track/1UGD3lW3tDmgZfAVDh6w7r",
       "plays": 1,
       "last": "2026-12-27T13:31:35.509Z"
+    },
+    "21jGcNKet2qwijlDFuPiPb": {
+      "name": "Circles",
+      "artist": "Post Malone",
+      "art": "https://i.scdn.co/image/ab67616d00001e029478c87599550dd73bfa7e02",
+      "url": "https://open.spotify.com/track/21jGcNKet2qwijlDFuPiPb",
+      "plays": 2,
+      "last": "2026-12-28T00:57:13.523Z"
+    },
+    "2xLMifQCjDGFmkHkpNLD9h": {
+      "name": "SICKO MODE",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32",
+      "url": "https://open.spotify.com/track/2xLMifQCjDGFmkHkpNLD9h",
+      "plays": 1,
+      "last": "2026-12-28T01:02:26.822Z"
+    },
+    "4jTiyLlOJVJj3mCr7yfPQD": {
+      "name": "This Could Be Us",
+      "artist": "Rae Sremmurd",
+      "art": "https://i.scdn.co/image/ab67616d00001e024ca3fb4517ff722918877460",
+      "url": "https://open.spotify.com/track/4jTiyLlOJVJj3mCr7yfPQD",
+      "plays": 3,
+      "last": "2026-12-28T01:55:40.154Z"
+    },
+    "13uXF1mRQuwpsGlBfqDfag": {
+      "name": "DWNPLY Pax",
+      "artist": "thankingwall",
+      "art": "https://i.scdn.co/image/ab67616d00001e0255a988f9410848fc5510485e",
+      "url": "https://open.spotify.com/track/13uXF1mRQuwpsGlBfqDfag",
+      "plays": 1,
+      "last": "2026-12-28T01:22:24.989Z"
+    },
+    "7l2nxyx7IkBX5orhkALg0V": {
+      "name": "Privileged Rappers",
+      "artist": "Drake, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e0202854a7060fccc1a66a4b5ad",
+      "url": "https://open.spotify.com/track/7l2nxyx7IkBX5orhkALg0V",
+      "plays": 1,
+      "last": "2026-12-28T01:25:06.390Z"
+    },
+    "6dRAAG4sB71NAtVCHJep7s": {
+      "name": "Send the Pain Below",
+      "artist": "Chevelle",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bd444869348f556430c21890",
+      "url": "https://open.spotify.com/track/6dRAAG4sB71NAtVCHJep7s",
+      "plays": 1,
+      "last": "2026-12-28T01:39:57.937Z"
     }
   }
 }
