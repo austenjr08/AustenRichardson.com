@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-28T01:55:40.154Z",
-  "updated": "2026-12-28T02:58:41.764Z",
+  "cursor": "2026-12-28T06:27:57.852Z",
+  "updated": "2026-12-28T11:56:25.288Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -474,6 +474,30 @@
       "url": "https://open.spotify.com/track/6dRAAG4sB71NAtVCHJep7s",
       "plays": 1,
       "last": "2026-12-28T01:39:57.937Z"
+    },
+    "5JEx7HbmvHQQswJCsoo9rA": {
+      "name": "Close To Me (with Diplo) (feat. Swae Lee)",
+      "artist": "Ellie Goulding, Diplo, Swae Lee",
+      "art": "https://i.scdn.co/image/ab67616d00001e02dd640dbca55836e23894212a",
+      "url": "https://open.spotify.com/track/5JEx7HbmvHQQswJCsoo9rA",
+      "plays": 1,
+      "last": "2026-12-28T01:58:28.090Z"
+    },
+    "6fujklziTHa8uoM5OQSfIo": {
+      "name": "Black Beatles",
+      "artist": "Rae Sremmurd, Gucci Mane",
+      "art": "https://i.scdn.co/image/ab67616d00001e02881fb62d913fe712fc2e1c95",
+      "url": "https://open.spotify.com/track/6fujklziTHa8uoM5OQSfIo",
+      "plays": 1,
+      "last": "2026-12-28T06:09:37.346Z"
+    },
+    "2WbNjNXi2At1wf9nFK8YhB": {
+      "name": "UAV",
+      "artist": "Che",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "url": "https://open.spotify.com/track/2WbNjNXi2At1wf9nFK8YhB",
+      "plays": 1,
+      "last": "2026-12-28T06:27:57.852Z"
     }
   }
 }
