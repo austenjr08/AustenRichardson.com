@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-28T22:44:45.486Z",
-  "updated": "2026-12-28T22:45:59.620Z",
+  "cursor": "2026-12-29T00:40:20.923Z",
+  "updated": "2026-12-29T04:44:48.366Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -562,6 +562,110 @@
       "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
       "plays": 3,
       "last": "2026-12-28T22:44:45.486Z"
+    },
+    "0k1WUmIRnG3xU6fvvDVfRG": {
+      "name": "Way 2 Sexy (with Future & Young Thug)",
+      "artist": "Drake, Future, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/0k1WUmIRnG3xU6fvvDVfRG",
+      "plays": 1,
+      "last": "2026-12-28T23:16:57.822Z"
+    },
+    "2VtgzixdB967bHDNu5A1nh": {
+      "name": "Metro Spider (with Young Thug)",
+      "artist": "Metro Boomin, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/2VtgzixdB967bHDNu5A1nh",
+      "plays": 2,
+      "last": "2026-12-28T23:53:04.752Z"
+    },
+    "2N9LEu6Pf8nDcp3GjWJT1Z": {
+      "name": "I Can't Save You (Interlude) [with Future & feat. Don Toliver]",
+      "artist": "Metro Boomin, Future, Don Toliver",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/2N9LEu6Pf8nDcp3GjWJT1Z",
+      "plays": 1,
+      "last": "2026-12-28T23:54:35.453Z"
+    },
+    "1cfhlm0L8NXdQW6h8iMjxN": {
+      "name": "Doublë",
+      "artist": "Yeat",
+      "art": "https://i.scdn.co/image/ab67616d00001e024183f54486fdfa75df561225",
+      "url": "https://open.spotify.com/track/1cfhlm0L8NXdQW6h8iMjxN",
+      "plays": 1,
+      "last": "2026-12-28T23:58:43.852Z"
+    },
+    "0Q6t8cHeeDvDEU7bCWUY99": {
+      "name": "Vogue",
+      "artist": "Fimiguerrero",
+      "art": "https://i.scdn.co/image/ab67616d00001e0229d2d459780f0e2771fadba0",
+      "url": "https://open.spotify.com/track/0Q6t8cHeeDvDEU7bCWUY99",
+      "plays": 1,
+      "last": "2026-12-29T00:04:16.452Z"
+    },
+    "4cg1yakyRSIOjxKM2I7J1q": {
+      "name": "Digits",
+      "artist": "Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a875c3ec944b4f164ab5c350",
+      "url": "https://open.spotify.com/track/4cg1yakyRSIOjxKM2I7J1q",
+      "plays": 1,
+      "last": "2026-12-29T00:07:13.351Z"
+    },
+    "4OdWhMgfS8BYilx5WAha43": {
+      "name": "No Recruits (feat. G Herbo)",
+      "artist": "Polo G, G Herbo",
+      "art": "https://i.scdn.co/image/ab67616d00001e029a7a8c03473454beae90da38",
+      "url": "https://open.spotify.com/track/4OdWhMgfS8BYilx5WAha43",
+      "plays": 1,
+      "last": "2026-12-29T00:09:02.554Z"
+    },
+    "2lLG56qpLP3UbcLuzMvkWX": {
+      "name": "Stop Breathing",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/2lLG56qpLP3UbcLuzMvkWX",
+      "plays": 1,
+      "last": "2026-12-29T00:15:09.902Z"
+    },
+    "08dz3ygXyFur6bL7Au8u8J": {
+      "name": "Over",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/08dz3ygXyFur6bL7Au8u8J",
+      "plays": 1,
+      "last": "2026-12-29T00:19:07.099Z"
+    },
+    "3dl8bSF08LQfCf4T6CCksf": {
+      "name": "On That Time",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "url": "https://open.spotify.com/track/3dl8bSF08LQfCf4T6CCksf",
+      "plays": 1,
+      "last": "2026-12-29T00:20:53.434Z"
+    },
+    "4XcZp2xqbiD8YsnPboNUDo": {
+      "name": "WE NEED ALL DA VIBES (with Young Thug & Ty Dolla $ign)",
+      "artist": "Playboi Carti, Young Thug, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/4XcZp2xqbiD8YsnPboNUDo",
+      "plays": 1,
+      "last": "2026-12-29T00:34:23.279Z"
+    },
+    "4zK082ykqJzJGzC64NXjp1": {
+      "name": "LIKE WEEZY",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/4zK082ykqJzJGzC64NXjp1",
+      "plays": 1,
+      "last": "2026-12-29T00:36:49.341Z"
+    },
+    "1bAv1DWUibxCIjAk9SlzRi": {
+      "name": "2024",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026da4ec0bce9baf42436db10a",
+      "url": "https://open.spotify.com/track/1bAv1DWUibxCIjAk9SlzRi",
+      "plays": 1,
+      "last": "2026-12-29T00:40:20.923Z"
     }
   }
 }
