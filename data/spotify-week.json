@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-29T00:40:20.923Z",
-  "updated": "2026-12-29T04:44:48.366Z",
+  "cursor": "2026-12-29T06:13:08.003Z",
+  "updated": "2026-12-29T13:44:59.368Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -552,8 +552,8 @@
       "artist": "Lil Uzi Vert",
       "art": "https://i.scdn.co/image/ab67616d00001e02d7e1c68ed8e464b03095afda",
       "url": "https://open.spotify.com/track/3EWaR09H3TkRgaLTIheYFr",
-      "plays": 1,
-      "last": "2026-12-28T19:35:35.257Z"
+      "plays": 2,
+      "last": "2026-12-29T06:13:08.003Z"
     },
     "26QJuQfM8PVAWkIm1JRyqq": {
       "name": "ss",
@@ -666,6 +666,38 @@
       "url": "https://open.spotify.com/track/1bAv1DWUibxCIjAk9SlzRi",
       "plays": 1,
       "last": "2026-12-29T00:40:20.923Z"
+    },
+    "1EJIcDYXwSqipW5dFe4uJz": {
+      "name": "EVERY CHANCE I GET (feat. Lil Baby & Lil Durk)",
+      "artist": "DJ Khaled, Lil Baby, Lil Durk",
+      "art": "https://i.scdn.co/image/ab67616d00001e02dcd4d70294f17175991ba1bb",
+      "url": "https://open.spotify.com/track/1EJIcDYXwSqipW5dFe4uJz",
+      "plays": 1,
+      "last": "2026-12-29T00:47:28.111Z"
+    },
+    "5hs2urSRIvZbmcQwvxEtat": {
+      "name": "MASSAGING ME",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c3886b1f21a75622d47c2031",
+      "url": "https://open.spotify.com/track/5hs2urSRIvZbmcQwvxEtat",
+      "plays": 1,
+      "last": "2026-12-29T05:54:36.667Z"
+    },
+    "2BJSMvOGABRxokHKB0OI8i": {
+      "name": "Shoota (feat. Lil Uzi Vert)",
+      "artist": "Playboi Carti, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a1e867d40e7bb29ced5c0194",
+      "url": "https://open.spotify.com/track/2BJSMvOGABRxokHKB0OI8i",
+      "plays": 1,
+      "last": "2026-12-29T05:57:24.265Z"
+    },
+    "1a7WZZZH7LzyvorhpOJFTe": {
+      "name": "Wasted (feat. Lil Uzi Vert)",
+      "artist": "Juice WRLD, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4",
+      "url": "https://open.spotify.com/track/1a7WZZZH7LzyvorhpOJFTe",
+      "plays": 1,
+      "last": "2026-12-29T06:01:43.162Z"
     }
   }
 }
