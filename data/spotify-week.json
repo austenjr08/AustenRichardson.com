@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-30T02:19:33.409Z",
-  "updated": "2026-12-30T09:37:03.850Z",
+  "cursor": "2026-12-30T23:47:04.689Z",
+  "updated": "2026-12-30T23:49:02.848Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -536,8 +536,8 @@
       "artist": "bleood",
       "art": "https://i.scdn.co/image/ab67616d00001e02d01f2aa597a1115ab30cc712",
       "url": "https://open.spotify.com/track/6eU2JONYwUMUxSiob4pQTM",
-      "plays": 1,
-      "last": "2026-12-28T19:23:21.898Z"
+      "plays": 2,
+      "last": "2026-12-30T19:57:43.250Z"
     },
     "7qLr3HMApUbyDkUvgIvHnB": {
       "name": "Oh U Went (feat. Drake)",
@@ -706,6 +706,22 @@
       "url": "https://open.spotify.com/track/54bm2e3tk8cliUz3VSdCPZ",
       "plays": 1,
       "last": "2026-12-30T02:19:33.409Z"
+    },
+    "76lVWU084mEPxGuRwxHE1K": {
+      "name": "family ties (with Kendrick Lamar)",
+      "artist": "Baby Keem, Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a97160f8731efb13153b358e",
+      "url": "https://open.spotify.com/track/76lVWU084mEPxGuRwxHE1K",
+      "plays": 1,
+      "last": "2026-12-30T20:57:27.452Z"
+    },
+    "3jfZ9M23l0L7RxzYMTgBTv": {
+      "name": "Looking Out for You",
+      "artist": "Joy Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e025448a3dfe8528453a3686fd6",
+      "url": "https://open.spotify.com/track/3jfZ9M23l0L7RxzYMTgBTv",
+      "plays": 2,
+      "last": "2026-12-30T23:47:04.689Z"
     }
   }
 }
