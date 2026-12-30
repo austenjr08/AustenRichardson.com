@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-29T06:13:08.003Z",
-  "updated": "2026-12-29T13:44:59.368Z",
+  "cursor": "2026-12-30T02:19:33.409Z",
+  "updated": "2026-12-30T09:37:03.850Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -698,6 +698,14 @@
       "url": "https://open.spotify.com/track/1a7WZZZH7LzyvorhpOJFTe",
       "plays": 1,
       "last": "2026-12-29T06:01:43.162Z"
+    },
+    "54bm2e3tk8cliUz3VSdCPZ": {
+      "name": "Master of Puppets (Remastered)",
+      "artist": "Metallica",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cad4832cb7b5844343278daa",
+      "url": "https://open.spotify.com/track/54bm2e3tk8cliUz3VSdCPZ",
+      "plays": 1,
+      "last": "2026-12-30T02:19:33.409Z"
     }
   }
 }
