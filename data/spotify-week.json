@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-30T23:47:04.689Z",
-  "updated": "2026-12-30T23:49:02.848Z",
+  "cursor": "2026-12-31T05:33:42.163Z",
+  "updated": "2026-12-31T06:55:30.417Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -16,8 +16,8 @@
       "artist": "A$AP Ferg, Brent Faiyaz, Salaam Remi",
       "art": "https://i.scdn.co/image/ab67616d00001e021be99f274f2046dcb080a20f",
       "url": "https://open.spotify.com/track/5oady7OSE7dH7LHiqmb3Cr",
-      "plays": 2,
-      "last": "2026-12-27T10:40:14.008Z"
+      "plays": 3,
+      "last": "2026-12-31T03:47:22.380Z"
     },
     "0ByMNEPAPpOR5H69DVrTNy": {
       "name": "Don't Stop The Music",
@@ -64,8 +64,8 @@
       "artist": "Playboi Carti, The Weeknd",
       "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
       "url": "https://open.spotify.com/track/68qeaZhtMZ6abrJCYt6nQn",
-      "plays": 1,
-      "last": "2026-12-27T10:23:35.020Z"
+      "plays": 2,
+      "last": "2026-12-31T04:51:39.131Z"
     },
     "58k32my5lKofeZRtIvBDg9": {
       "name": "HONEST",
@@ -584,8 +584,8 @@
       "artist": "Metro Boomin, Future, Don Toliver",
       "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
       "url": "https://open.spotify.com/track/2N9LEu6Pf8nDcp3GjWJT1Z",
-      "plays": 1,
-      "last": "2026-12-28T23:54:35.453Z"
+      "plays": 2,
+      "last": "2026-12-31T05:05:16.328Z"
     },
     "1cfhlm0L8NXdQW6h8iMjxN": {
       "name": "Doublë",
@@ -722,6 +722,198 @@
       "url": "https://open.spotify.com/track/3jfZ9M23l0L7RxzYMTgBTv",
       "plays": 2,
       "last": "2026-12-30T23:47:04.689Z"
+    },
+    "5wG3HvLhF6Y5KTGlK0IW3J": {
+      "name": "Trance (with Travis Scott & Young Thug)",
+      "artist": "Metro Boomin, Travis Scott, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/5wG3HvLhF6Y5KTGlK0IW3J",
+      "plays": 1,
+      "last": "2026-12-30T23:48:50.568Z"
+    },
+    "5WDLRQ3VCdVrKw0njWe5E5": {
+      "name": "Careless Whisper",
+      "artist": "George Michael",
+      "art": "https://i.scdn.co/image/ab67616d00001e02813629baee66b2ec5f90ebee",
+      "url": "https://open.spotify.com/track/5WDLRQ3VCdVrKw0njWe5E5",
+      "plays": 1,
+      "last": "2026-12-31T03:34:26.408Z"
+    },
+    "4tqcoej1zPvwePZCzuAjJd": {
+      "name": "Wet Dreamz",
+      "artist": "J. Cole",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c6e0948bbb0681ff29cdbae8",
+      "url": "https://open.spotify.com/track/4tqcoej1zPvwePZCzuAjJd",
+      "plays": 1,
+      "last": "2026-12-31T03:38:26.199Z"
+    },
+    "2Hh3ETdQKrmSI3QS0hme7g": {
+      "name": "Too Many Nights (feat. Don Toliver & with Future)",
+      "artist": "Metro Boomin, Future, Don Toliver",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
+      "url": "https://open.spotify.com/track/2Hh3ETdQKrmSI3QS0hme7g",
+      "plays": 1,
+      "last": "2026-12-31T03:50:42.805Z"
+    },
+    "2lpygKqzPFtItQ4ss3cgfb": {
+      "name": "Cinderella (feat. Ty Dolla $ign)",
+      "artist": "Mac Miller, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e022e92f776279eaf45d14a33fd",
+      "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
+      "plays": 1,
+      "last": "2026-12-31T03:59:02.104Z"
+    },
+    "14QD03EDD6abanZ655Jx0H": {
+      "name": "NOKIA",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e0282e549302f7a635fedc98331",
+      "url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H",
+      "plays": 1,
+      "last": "2026-12-31T04:03:03.607Z"
+    },
+    "5fVZC9GiM4e8vu99W0Xf6J": {
+      "name": "How to Save a Life",
+      "artist": "The Fray",
+      "art": "https://i.scdn.co/image/ab67616d00001e0259b8b957f164ce660919f1f4",
+      "url": "https://open.spotify.com/track/5fVZC9GiM4e8vu99W0Xf6J",
+      "plays": 1,
+      "last": "2026-12-31T04:07:26.703Z"
+    },
+    "3BovdzfaX4jb5KFQwoPfAw": {
+      "name": "Beat It",
+      "artist": "Michael Jackson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0232a7d87248d1b75463483df5",
+      "url": "https://open.spotify.com/track/3BovdzfaX4jb5KFQwoPfAw",
+      "plays": 1,
+      "last": "2026-12-31T04:11:45.506Z"
+    },
+    "6gBFPUFcJLzWGx4lenP6h2": {
+      "name": "goosebumps",
+      "artist": "Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53",
+      "url": "https://open.spotify.com/track/6gBFPUFcJLzWGx4lenP6h2",
+      "plays": 1,
+      "last": "2026-12-31T04:16:08.306Z"
+    },
+    "5TRPicyLGbAF2LGBFbHGvO": {
+      "name": "Flashing Lights",
+      "artist": "Kanye West, Dwele",
+      "art": "https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a",
+      "url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+      "plays": 1,
+      "last": "2026-12-31T04:20:06.286Z"
+    },
+    "0t3ZvGKlmYmVsDzBJAXK8C": {
+      "name": "Goodbyes (feat. Young Thug)",
+      "artist": "Post Malone, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e029478c87599550dd73bfa7e02",
+      "url": "https://open.spotify.com/track/0t3ZvGKlmYmVsDzBJAXK8C",
+      "plays": 1,
+      "last": "2026-12-31T04:23:01.636Z"
+    },
+    "2H2ytI7ompfNmRkI2sq8Uk": {
+      "name": "I LUV IT (feat. Playboi Carti)",
+      "artist": "Camila Cabello, Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e02127aebaf8cc68fa4d07c615f",
+      "url": "https://open.spotify.com/track/2H2ytI7ompfNmRkI2sq8Uk",
+      "plays": 1,
+      "last": "2026-12-31T04:27:51.905Z"
+    },
+    "49jtQiip2REdywl9ZDjFms": {
+      "name": "make sum noise",
+      "artist": "Winnixq",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d40ec2807b12a7cd798f8cdb",
+      "url": "https://open.spotify.com/track/49jtQiip2REdywl9ZDjFms",
+      "plays": 1,
+      "last": "2026-12-31T04:32:19.396Z"
+    },
+    "2MbdDtCv5LUVjYy9RuGTgC": {
+      "name": "WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) - Remix",
+      "artist": "Jack Harlow, Tory Lanez, DaBaby, Lil Wayne",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a3d47958d824c257a13aec3b",
+      "url": "https://open.spotify.com/track/2MbdDtCv5LUVjYy9RuGTgC",
+      "plays": 1,
+      "last": "2026-12-31T04:37:44.713Z"
+    },
+    "40riOy7x9W7GXjyGp4pjAv": {
+      "name": "Hotel California - 2013 Remaster",
+      "artist": "Eagles",
+      "art": "https://i.scdn.co/image/ab67616d00001e024637341b9f507521afa9a778",
+      "url": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv",
+      "plays": 1,
+      "last": "2026-12-31T04:44:16.531Z"
+    },
+    "0F1rlXkOcI1Iqfz9Y3BdO4": {
+      "name": "Fortworth (feat. PARTYNEXTDOOR)",
+      "artist": "Drake, PARTYNEXTDOOR",
+      "art": "https://i.scdn.co/image/ab67616d00001e02b92879e45761d711016476df",
+      "url": "https://open.spotify.com/track/0F1rlXkOcI1Iqfz9Y3BdO4",
+      "plays": 1,
+      "last": "2026-12-31T04:48:08.930Z"
+    },
+    "3Ol2xnObFdKV9pmRD2t9x8": {
+      "name": "Look Back at It",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a5c7151899ae5da4f4382d54",
+      "url": "https://open.spotify.com/track/3Ol2xnObFdKV9pmRD2t9x8",
+      "plays": 1,
+      "last": "2026-12-31T05:01:00.429Z"
+    },
+    "2jnezASa7o0lP6aif6VrIf": {
+      "name": "TEFLON DON",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02962ae887d37699fdaa788dac",
+      "url": "https://open.spotify.com/track/2jnezASa7o0lP6aif6VrIf",
+      "plays": 1,
+      "last": "2026-12-31T05:03:40.828Z"
+    },
+    "5ujh1I7NZH5agbwf7Hp8Hc": {
+      "name": "Swimming Pools (Drank) - Extended Version",
+      "artist": "Kendrick Lamar",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d58e537cea05c2156792c53d",
+      "url": "https://open.spotify.com/track/5ujh1I7NZH5agbwf7Hp8Hc",
+      "plays": 1,
+      "last": "2026-12-31T05:10:51.427Z"
+    },
+    "50iqDXGnORhaJlicOYW751": {
+      "name": "Green Room",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e023b494c1b464d41ef641de442",
+      "url": "https://open.spotify.com/track/50iqDXGnORhaJlicOYW751",
+      "plays": 1,
+      "last": "2026-12-31T05:16:40.127Z"
+    },
+    "1f5cbQtDrykjarZVrShaDI": {
+      "name": "Drowning (feat. Kodak Black)",
+      "artist": "A Boogie Wit da Hoodie, Kodak Black",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cdba7ee22968991250725ce1",
+      "url": "https://open.spotify.com/track/1f5cbQtDrykjarZVrShaDI",
+      "plays": 1,
+      "last": "2026-12-31T05:22:01.893Z"
+    },
+    "6VASMtJitNcGLlsWhPb9BC": {
+      "name": "RICK OWENS (feat. Ken Carson)",
+      "artist": "Ufo361, lucidbeatz, Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e02024e84efa66999d59afe4a20",
+      "url": "https://open.spotify.com/track/6VASMtJitNcGLlsWhPb9BC",
+      "plays": 1,
+      "last": "2026-12-31T05:24:12.530Z"
+    },
+    "67nepsnrcZkowTxMWigSbb": {
+      "name": "MELTDOWN (feat. Drake)",
+      "artist": "Travis Scott, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f",
+      "url": "https://open.spotify.com/track/67nepsnrcZkowTxMWigSbb",
+      "plays": 1,
+      "last": "2026-12-31T05:29:23.230Z"
+    },
+    "2beD5W9IkefQ04IO39XF7w": {
+      "name": "My wrist (with Young Thug)",
+      "artist": "Yeat, Young Thug",
+      "art": "https://i.scdn.co/image/ab67616d00001e021bb60fb52332db117f194f6e",
+      "url": "https://open.spotify.com/track/2beD5W9IkefQ04IO39XF7w",
+      "plays": 1,
+      "last": "2026-12-31T05:33:42.163Z"
     }
   }
 }
