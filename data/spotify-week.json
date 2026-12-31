@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-31T05:33:42.163Z",
-  "updated": "2026-12-31T06:55:30.417Z",
+  "cursor": "2026-12-31T21:33:08.292Z",
+  "updated": "2026-12-31T21:59:06.522Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -914,6 +914,22 @@
       "url": "https://open.spotify.com/track/2beD5W9IkefQ04IO39XF7w",
       "plays": 1,
       "last": "2026-12-31T05:33:42.163Z"
+    },
+    "2McT2fkH0VDqPsbiB9HWPq": {
+      "name": "CARNIVAL",
+      "artist": "¥$, Kanye West, Ty Dolla $ign",
+      "art": "https://i.scdn.co/image/ab67616d00001e029c654f315df05ae7c6ec8980",
+      "url": "https://open.spotify.com/track/2McT2fkH0VDqPsbiB9HWPq",
+      "plays": 1,
+      "last": "2026-12-31T21:32:08.689Z"
+    },
+    "5pQR7OLdUPZBvrp7H0Ol8h": {
+      "name": "Lit Like Bic",
+      "artist": "Rae Sremmurd",
+      "art": "https://i.scdn.co/image/ab67616d00001e024ca3fb4517ff722918877460",
+      "url": "https://open.spotify.com/track/5pQR7OLdUPZBvrp7H0Ol8h",
+      "plays": 1,
+      "last": "2026-12-31T21:33:08.292Z"
     }
   }
 }
