@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-31T21:33:08.292Z",
-  "updated": "2026-12-31T21:59:06.522Z",
+  "cursor": "2026-12-31T22:59:53.410Z",
+  "updated": "2027-01-01T02:55:30.876Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -672,8 +672,8 @@
       "artist": "DJ Khaled, Lil Baby, Lil Durk",
       "art": "https://i.scdn.co/image/ab67616d00001e02dcd4d70294f17175991ba1bb",
       "url": "https://open.spotify.com/track/1EJIcDYXwSqipW5dFe4uJz",
-      "plays": 1,
-      "last": "2026-12-29T00:47:28.111Z"
+      "plays": 2,
+      "last": "2026-12-31T22:17:08.700Z"
     },
     "5hs2urSRIvZbmcQwvxEtat": {
       "name": "MASSAGING ME",
@@ -930,6 +930,46 @@
       "url": "https://open.spotify.com/track/5pQR7OLdUPZBvrp7H0Ol8h",
       "plays": 1,
       "last": "2026-12-31T21:33:08.292Z"
+    },
+    "6bnF93Rx87YqUBLSgjiMU8": {
+      "name": "Heartless",
+      "artist": "The Weeknd",
+      "art": "https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36",
+      "url": "https://open.spotify.com/track/6bnF93Rx87YqUBLSgjiMU8",
+      "plays": 1,
+      "last": "2026-12-31T22:06:42.061Z"
+    },
+    "7fqzm05AMU8nxELARCtGZr": {
+      "name": "possession",
+      "artist": "Ken Carson",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/7fqzm05AMU8nxELARCtGZr",
+      "plays": 1,
+      "last": "2026-12-31T22:29:32.667Z"
+    },
+    "2zeooypNRRxcFEz5IwXPkG": {
+      "name": "pain talk (with OsamaSon)",
+      "artist": "Nettspend, OsamaSon",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c43db80bd5f5f090c02a2a41",
+      "url": "https://open.spotify.com/track/2zeooypNRRxcFEz5IwXPkG",
+      "plays": 1,
+      "last": "2026-12-31T22:34:23.504Z"
+    },
+    "3wfujdbamR3Z46F4xav7LM": {
+      "name": "Drive",
+      "artist": "The Cars",
+      "art": "https://i.scdn.co/image/ab67616d00001e02473881855ae3ceadb949a625",
+      "url": "https://open.spotify.com/track/3wfujdbamR3Z46F4xav7LM",
+      "plays": 1,
+      "last": "2026-12-31T22:55:24.664Z"
+    },
+    "0wlsgzAk1LaO8MMoXxpz7W": {
+      "name": "Duvet - Acoustic",
+      "artist": "bôa",
+      "art": "https://i.scdn.co/image/ab67616d00001e026173e498401502583046f42c",
+      "url": "https://open.spotify.com/track/0wlsgzAk1LaO8MMoXxpz7W",
+      "plays": 1,
+      "last": "2026-12-31T22:59:53.410Z"
     }
   }
 }
