@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2027-01-01T07:55:09.078Z",
-  "updated": "2027-01-01T11:29:27.755Z",
+  "cursor": "2027-01-01T19:57:45.466Z",
+  "updated": "2027-01-01T20:08:10.609Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -576,16 +576,16 @@
       "artist": "Metro Boomin, Young Thug",
       "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
       "url": "https://open.spotify.com/track/2VtgzixdB967bHDNu5A1nh",
-      "plays": 2,
-      "last": "2026-12-28T23:53:04.752Z"
+      "plays": 3,
+      "last": "2027-01-01T19:47:34.169Z"
     },
     "2N9LEu6Pf8nDcp3GjWJT1Z": {
       "name": "I Can't Save You (Interlude) [with Future & feat. Don Toliver]",
       "artist": "Metro Boomin, Future, Don Toliver",
       "art": "https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89",
       "url": "https://open.spotify.com/track/2N9LEu6Pf8nDcp3GjWJT1Z",
-      "plays": 2,
-      "last": "2026-12-31T05:05:16.328Z"
+      "plays": 3,
+      "last": "2027-01-01T19:57:45.466Z"
     },
     "1cfhlm0L8NXdQW6h8iMjxN": {
       "name": "Doublë",
@@ -1114,6 +1114,14 @@
       "url": "https://open.spotify.com/track/11pEKMLmavDu8fxOB5QjbQ",
       "plays": 1,
       "last": "2027-01-01T07:55:09.078Z"
+    },
+    "5Se32hEA9raeboZerywxka": {
+      "name": "You Broke My Heart",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02e286ee36b4015afa8832356a",
+      "url": "https://open.spotify.com/track/5Se32hEA9raeboZerywxka",
+      "plays": 1,
+      "last": "2027-01-01T19:51:53.235Z"
     }
   }
 }
