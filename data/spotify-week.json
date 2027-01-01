@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2026-12-31T22:59:53.410Z",
-  "updated": "2027-01-01T02:55:30.876Z",
+  "cursor": "2027-01-01T07:55:09.078Z",
+  "updated": "2027-01-01T11:29:27.755Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -152,8 +152,8 @@
       "artist": "Kanye West, PARTYNEXTDOOR",
       "art": "https://i.scdn.co/image/ab67616d00001e020cd942c1a864afa4e92d04f2",
       "url": "https://open.spotify.com/track/7vgTNTaEz3CsBZ1N4YQalM",
-      "plays": 1,
-      "last": "2026-12-27T11:11:50.993Z"
+      "plays": 2,
+      "last": "2027-01-01T07:38:33.483Z"
     },
     "1KMkcUvF7m3SDChDOa7i5L": {
       "name": "WITHOUT YOU",
@@ -856,16 +856,16 @@
       "artist": "A Boogie Wit da Hoodie",
       "art": "https://i.scdn.co/image/ab67616d00001e02a5c7151899ae5da4f4382d54",
       "url": "https://open.spotify.com/track/3Ol2xnObFdKV9pmRD2t9x8",
-      "plays": 1,
-      "last": "2026-12-31T05:01:00.429Z"
+      "plays": 4,
+      "last": "2027-01-01T07:06:13.588Z"
     },
     "2jnezASa7o0lP6aif6VrIf": {
       "name": "TEFLON DON",
       "artist": "Future",
       "art": "https://i.scdn.co/image/ab67616d00001e02962ae887d37699fdaa788dac",
       "url": "https://open.spotify.com/track/2jnezASa7o0lP6aif6VrIf",
-      "plays": 1,
-      "last": "2026-12-31T05:03:40.828Z"
+      "plays": 2,
+      "last": "2027-01-01T07:09:14.089Z"
     },
     "5ujh1I7NZH5agbwf7Hp8Hc": {
       "name": "Swimming Pools (Drank) - Extended Version",
@@ -888,8 +888,8 @@
       "artist": "A Boogie Wit da Hoodie, Kodak Black",
       "art": "https://i.scdn.co/image/ab67616d00001e02cdba7ee22968991250725ce1",
       "url": "https://open.spotify.com/track/1f5cbQtDrykjarZVrShaDI",
-      "plays": 1,
-      "last": "2026-12-31T05:22:01.893Z"
+      "plays": 3,
+      "last": "2027-01-01T06:58:55.488Z"
     },
     "6VASMtJitNcGLlsWhPb9BC": {
       "name": "RICK OWENS (feat. Ken Carson)",
@@ -970,6 +970,150 @@
       "url": "https://open.spotify.com/track/0wlsgzAk1LaO8MMoXxpz7W",
       "plays": 1,
       "last": "2026-12-31T22:59:53.410Z"
+    },
+    "2xB46Bj9HZ4cr058yN4Pla": {
+      "name": "Secrets",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d148290875628f92fd2f9fa9",
+      "url": "https://open.spotify.com/track/2xB46Bj9HZ4cr058yN4Pla",
+      "plays": 2,
+      "last": "2027-01-01T06:39:12.587Z"
+    },
+    "5uQOauh47VFt3B2kV9kRXw": {
+      "name": "My Shit",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f2baf6d743ae26f97777f026",
+      "url": "https://open.spotify.com/track/5uQOauh47VFt3B2kV9kRXw",
+      "plays": 2,
+      "last": "2027-01-01T06:52:47.288Z"
+    },
+    "4ai7blM2qLTZA2lEFwsB52": {
+      "name": "Reply (feat. Lil Uzi Vert)",
+      "artist": "A Boogie Wit da Hoodie, Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d148290875628f92fd2f9fa9",
+      "url": "https://open.spotify.com/track/4ai7blM2qLTZA2lEFwsB52",
+      "plays": 2,
+      "last": "2027-01-01T06:36:58.791Z"
+    },
+    "2zjGJ0dChMR0KxBZS15aqo": {
+      "name": "Baguettes in the Face (feat. NAV, Playboi Carti & A Boogie Wit da Hoodie)",
+      "artist": "Mustard, NAV, Playboi Carti, A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e0293b1e96fad758869d0974162",
+      "url": "https://open.spotify.com/track/2zjGJ0dChMR0KxBZS15aqo",
+      "plays": 3,
+      "last": "2027-01-01T07:01:50.089Z"
+    },
+    "1Gno5IBUHh6vUKp4nxu2Yd": {
+      "name": "Love Drugs and Sex",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a5c7151899ae5da4f4382d54",
+      "url": "https://open.spotify.com/track/1Gno5IBUHh6vUKp4nxu2Yd",
+      "plays": 2,
+      "last": "2027-01-01T06:55:25.686Z"
+    },
+    "1AH60dMaEfNjzDoUIFwIQi": {
+      "name": "Beast Mode (feat. PnB Rock & YoungBoy Never Broke Again)",
+      "artist": "A Boogie Wit da Hoodie, PnB Rock, YoungBoy Never Broke Again",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cdba7ee22968991250725ce1",
+      "url": "https://open.spotify.com/track/1AH60dMaEfNjzDoUIFwIQi",
+      "plays": 2,
+      "last": "2027-01-01T06:43:31.186Z"
+    },
+    "2FTeQQ5Rg9tBpgpTF5mnhE": {
+      "name": "Still Think About You",
+      "artist": "A Boogie Wit da Hoodie",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f2baf6d743ae26f97777f026",
+      "url": "https://open.spotify.com/track/2FTeQQ5Rg9tBpgpTF5mnhE",
+      "plays": 2,
+      "last": "2027-01-01T06:47:38.686Z"
+    },
+    "2cjhSZd6uZIrp4ddxvvBdn": {
+      "name": "BACKR00MS (with Travis Scott)",
+      "artist": "Playboi Carti, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e026da4ec0bce9baf42436db10a",
+      "url": "https://open.spotify.com/track/2cjhSZd6uZIrp4ddxvvBdn",
+      "plays": 1,
+      "last": "2027-01-01T07:11:54.824Z"
+    },
+    "2TKwo7J4oyyiYZvck7ky3R": {
+      "name": "Bane",
+      "artist": "Destroy Lonely",
+      "art": "https://i.scdn.co/image/ab67616d00001e0220acaeaa96bac9d8bbbbc1b2",
+      "url": "https://open.spotify.com/track/2TKwo7J4oyyiYZvck7ky3R",
+      "plays": 1,
+      "last": "2027-01-01T07:15:58.462Z"
+    },
+    "7xKm3Uo6n2yHS4pfKjD1xY": {
+      "name": "shopping (with Destroy Lonely)",
+      "artist": "Ken Carson, Destroy Lonely",
+      "art": "https://i.scdn.co/image/ab67616d00001e0243e3d686c813bd4d020dd1ef",
+      "url": "https://open.spotify.com/track/7xKm3Uo6n2yHS4pfKjD1xY",
+      "plays": 1,
+      "last": "2027-01-01T07:20:08.557Z"
+    },
+    "3CWXBLm0HSyJQIoTCFM12e": {
+      "name": "Crossed Out",
+      "artist": "Future, Metro Boomin",
+      "art": "https://i.scdn.co/image/ab67616d00001e02348af689eee674dec55c4086",
+      "url": "https://open.spotify.com/track/3CWXBLm0HSyJQIoTCFM12e",
+      "plays": 1,
+      "last": "2027-01-01T07:22:31.886Z"
+    },
+    "6zJ68ym0Buv2TpuUu8tw9A": {
+      "name": "HELICOPTER",
+      "artist": "A$AP Rocky",
+      "art": "https://i.scdn.co/image/ab67616d00001e02be35d523672e13da3debc413",
+      "url": "https://open.spotify.com/track/6zJ68ym0Buv2TpuUu8tw9A",
+      "plays": 1,
+      "last": "2027-01-01T07:25:13.384Z"
+    },
+    "0r75DNlHu4recmKUdZeMfG": {
+      "name": "Wit Da Racks (feat. 21 Savage, Travis Scott & Yak Gotti)",
+      "artist": "Young Thug, Yak Gotti, Travis Scott, 21 Savage",
+      "art": "https://i.scdn.co/image/ab67616d00001e027a7131fe88aa65881209d9ea",
+      "url": "https://open.spotify.com/track/0r75DNlHu4recmKUdZeMfG",
+      "plays": 1,
+      "last": "2027-01-01T07:29:00.285Z"
+    },
+    "2D8i2yY8z3kB5gRaUJ5weK": {
+      "name": "MM3",
+      "artist": "SoFaygo",
+      "art": "https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288",
+      "url": "https://open.spotify.com/track/2D8i2yY8z3kB5gRaUJ5weK",
+      "plays": 1,
+      "last": "2027-01-01T07:31:55.279Z"
+    },
+    "34ZjpOZw2Eqvi4bkMeiBjR": {
+      "name": "KEEPIN IT CLOUDY",
+      "artist": "LAZER DIM 700",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f17b4602aa699f5882828f3f",
+      "url": "https://open.spotify.com/track/34ZjpOZw2Eqvi4bkMeiBjR",
+      "plays": 1,
+      "last": "2027-01-01T07:34:01.585Z"
+    },
+    "1uL78kFWxhz3umTMWJu8n5": {
+      "name": "Sauce It Up",
+      "artist": "Lil Uzi Vert",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f23aee9d3be9fcbca1bc6352",
+      "url": "https://open.spotify.com/track/1uL78kFWxhz3umTMWJu8n5",
+      "plays": 1,
+      "last": "2027-01-01T07:42:00.981Z"
+    },
+    "765Esh7KnFbN1dqxu50A4t": {
+      "name": "WHAT U NEED",
+      "artist": "void, BABY BOI",
+      "art": "https://i.scdn.co/image/ab67616d00001e0258608df6e29af9559b882962",
+      "url": "https://open.spotify.com/track/765Esh7KnFbN1dqxu50A4t",
+      "plays": 1,
+      "last": "2027-01-01T07:49:08.340Z"
+    },
+    "11pEKMLmavDu8fxOB5QjbQ": {
+      "name": "Pipe Down",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/11pEKMLmavDu8fxOB5QjbQ",
+      "plays": 1,
+      "last": "2027-01-01T07:55:09.078Z"
     }
   }
 }
