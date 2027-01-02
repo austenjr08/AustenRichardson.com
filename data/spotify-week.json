@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2027-01-01T20:41:02.542Z",
-  "updated": "2027-01-02T01:21:23.873Z",
+  "cursor": "2027-01-02T05:59:58.124Z",
+  "updated": "2027-01-02T07:59:02.675Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -920,8 +920,8 @@
       "artist": "¥$, Kanye West, Ty Dolla $ign",
       "art": "https://i.scdn.co/image/ab67616d00001e029c654f315df05ae7c6ec8980",
       "url": "https://open.spotify.com/track/2McT2fkH0VDqPsbiB9HWPq",
-      "plays": 1,
-      "last": "2026-12-31T21:32:08.689Z"
+      "plays": 2,
+      "last": "2027-01-01T20:45:57.351Z"
     },
     "5pQR7OLdUPZBvrp7H0Ol8h": {
       "name": "Lit Like Bic",
@@ -1162,6 +1162,254 @@
       "url": "https://open.spotify.com/track/6q2PbvM9UEig4r8xku7VIb",
       "plays": 1,
       "last": "2027-01-01T20:41:02.542Z"
+    },
+    "3ghMzjSfLHEriTZRej6JHm": {
+      "name": "DAMN SHORTY - feat. Sexyy Red",
+      "artist": "Chief Keef, Mike WiLL Made-It, Sexyy Red",
+      "art": "https://i.scdn.co/image/ab67616d00001e023cac6be4870eed5429b98a31",
+      "url": "https://open.spotify.com/track/3ghMzjSfLHEriTZRej6JHm",
+      "plays": 1,
+      "last": "2027-01-02T02:23:41.894Z"
+    },
+    "1gyee1JuFFiP476LQpRMYU": {
+      "name": "The Red",
+      "artist": "Chevelle",
+      "art": "https://i.scdn.co/image/ab67616d00001e02bd444869348f556430c21890",
+      "url": "https://open.spotify.com/track/1gyee1JuFFiP476LQpRMYU",
+      "plays": 1,
+      "last": "2027-01-02T02:43:18.319Z"
+    },
+    "23kupkXOPOe3LBUJ0LdxBJ": {
+      "name": "BLACK BEATLES (HARDSTYLE) - SLOWED",
+      "artist": "YXMI",
+      "art": "https://i.scdn.co/image/ab67616d00001e023280ae8251ae2f6b0284d0be",
+      "url": "https://open.spotify.com/track/23kupkXOPOe3LBUJ0LdxBJ",
+      "plays": 1,
+      "last": "2027-01-02T02:58:21.312Z"
+    },
+    "3mOkTrhq0lMKLTYEcuncRW": {
+      "name": "MEMORIES - Slowed",
+      "artist": "HUSSVRX",
+      "art": "https://i.scdn.co/image/ab67616d00001e0220906f911981e803b80d466c",
+      "url": "https://open.spotify.com/track/3mOkTrhq0lMKLTYEcuncRW",
+      "plays": 1,
+      "last": "2027-01-02T03:07:11.350Z"
+    },
+    "2ML7vSeIZEmOCOiLUmz7Sv": {
+      "name": "Throw Away",
+      "artist": "Future",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c1a4bee8f56f093ba31e9fd2",
+      "url": "https://open.spotify.com/track/2ML7vSeIZEmOCOiLUmz7Sv",
+      "plays": 1,
+      "last": "2027-01-02T03:17:26.970Z"
+    },
+    "2Q3jFbyE61mCjS3SkW4toJ": {
+      "name": "Race My Mind",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/2Q3jFbyE61mCjS3SkW4toJ",
+      "plays": 1,
+      "last": "2027-01-02T03:56:47.803Z"
+    },
+    "7JXZq0JgG2zTrSOAgY8VMC": {
+      "name": "Jungle",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e022090f4f6cc406e6d3c306733",
+      "url": "https://open.spotify.com/track/7JXZq0JgG2zTrSOAgY8VMC",
+      "plays": 1,
+      "last": "2027-01-02T04:02:08.699Z"
+    },
+    "5yY9lUy8nbvjM1Uyo1Uqoc": {
+      "name": "Life Is Good (feat. Drake)",
+      "artist": "Future, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e028a01c7b77a34378a62f46402",
+      "url": "https://open.spotify.com/track/5yY9lUy8nbvjM1Uyo1Uqoc",
+      "plays": 1,
+      "last": "2027-01-02T04:06:06.901Z"
+    },
+    "7oDbkGSI3IRzKmhrTiQdID": {
+      "name": "What Did I Miss?",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fe9d3ab9adb1d3b59835b81c",
+      "url": "https://open.spotify.com/track/7oDbkGSI3IRzKmhrTiQdID",
+      "plays": 1,
+      "last": "2027-01-02T04:09:21.776Z"
+    },
+    "2tUL6dZf1mywCj5WvCPZw6": {
+      "name": "No Friends In The Industry",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f",
+      "url": "https://open.spotify.com/track/2tUL6dZf1mywCj5WvCPZw6",
+      "plays": 1,
+      "last": "2027-01-02T04:12:46.597Z"
+    },
+    "1zi7xx7UVEFkmKfv06H8x0": {
+      "name": "One Dance",
+      "artist": "Drake, Wizkid, Kyla",
+      "art": "https://i.scdn.co/image/ab67616d00001e029416ed64daf84936d89e671c",
+      "url": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
+      "plays": 1,
+      "last": "2027-01-02T04:15:43.199Z"
+    },
+    "0Y0TOsE1q11qgbi7c5WZsG": {
+      "name": "R.I.C.O. (feat. Drake)",
+      "artist": "Meek Mill, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02fd31cd96c4ba94c40532cc34",
+      "url": "https://open.spotify.com/track/0Y0TOsE1q11qgbi7c5WZsG",
+      "plays": 1,
+      "last": "2027-01-02T04:19:00.794Z"
+    },
+    "0r1Az9a4ReL7dpBvtHjq5A": {
+      "name": "MISS MY DAWG (feat. Drake)",
+      "artist": "Yeat, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e027013f42ca4a4d0965d5ad6c1",
+      "url": "https://open.spotify.com/track/0r1Az9a4ReL7dpBvtHjq5A",
+      "plays": 1,
+      "last": "2027-01-02T04:22:09.785Z"
+    },
+    "5mZJwWdxAOR4xUvSGZvvMU": {
+      "name": "6PM In New York",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e022090f4f6cc406e6d3c306733",
+      "url": "https://open.spotify.com/track/5mZJwWdxAOR4xUvSGZvvMU",
+      "plays": 1,
+      "last": "2027-01-02T04:26:53.595Z"
+    },
+    "0lEjxUUlKqjqXrVlIHFduD": {
+      "name": "P power (feat. Drake)",
+      "artist": "Gunna, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02095bca744b48a058767a8f48",
+      "url": "https://open.spotify.com/track/0lEjxUUlKqjqXrVlIHFduD",
+      "plays": 1,
+      "last": "2027-01-02T04:30:07.483Z"
+    },
+    "6n4U3TlzUGhdSFbUUhTvLP": {
+      "name": "Walk It Talk It",
+      "artist": "Migos, Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e029c188c494d8bfaf895411890",
+      "url": "https://open.spotify.com/track/6n4U3TlzUGhdSFbUUhTvLP",
+      "plays": 1,
+      "last": "2027-01-02T04:34:44.093Z"
+    },
+    "5tcpY8RPLxJ9X7O5AFFZLQ": {
+      "name": "Warmth",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/5tcpY8RPLxJ9X7O5AFFZLQ",
+      "plays": 1,
+      "last": "2027-01-02T04:48:49.718Z"
+    },
+    "1kzHTJG0IMY6v3s2voeQYo": {
+      "name": "fading light",
+      "artist": "friendly to crows, LochHaven",
+      "art": "https://i.scdn.co/image/ab67616d00001e02d8401bc033ab5db421a51471",
+      "url": "https://open.spotify.com/track/1kzHTJG0IMY6v3s2voeQYo",
+      "plays": 1,
+      "last": "2027-01-02T04:52:00.364Z"
+    },
+    "1MLZMrjfwiT5ll5vjIwwU7": {
+      "name": "Wet Hands",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a6f6056c9ded5242ca245c56",
+      "url": "https://open.spotify.com/track/1MLZMrjfwiT5ll5vjIwwU7",
+      "plays": 1,
+      "last": "2027-01-02T04:53:30.880Z"
+    },
+    "2hLRXbh7TwezpksciMibG1": {
+      "name": "Subwoofer Lullaby",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a6f6056c9ded5242ca245c56",
+      "url": "https://open.spotify.com/track/2hLRXbh7TwezpksciMibG1",
+      "plays": 1,
+      "last": "2027-01-02T04:57:02.731Z"
+    },
+    "5HsRk431fSzkKIvQPvyuRM": {
+      "name": "Dry Hands",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a6f6056c9ded5242ca245c56",
+      "url": "https://open.spotify.com/track/5HsRk431fSzkKIvQPvyuRM",
+      "plays": 1,
+      "last": "2027-01-02T04:58:11.701Z"
+    },
+    "4ZN7u9FmQa7Lp1TCafAgsn": {
+      "name": "Moog City 2",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/4ZN7u9FmQa7Lp1TCafAgsn",
+      "plays": 1,
+      "last": "2027-01-02T05:01:12.250Z"
+    },
+    "3wmvHdag2I7BpHCtWoiV9w": {
+      "name": "Moog City",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02a6f6056c9ded5242ca245c56",
+      "url": "https://open.spotify.com/track/3wmvHdag2I7BpHCtWoiV9w",
+      "plays": 1,
+      "last": "2027-01-02T05:03:52.713Z"
+    },
+    "6Dc23uTvKTKbyDfZ3WAzEO": {
+      "name": "Blind Spots",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/6Dc23uTvKTKbyDfZ3WAzEO",
+      "plays": 1,
+      "last": "2027-01-02T05:09:25.747Z"
+    },
+    "4F514WgbuukoEW4LFPi1mp": {
+      "name": "Floating Trees",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/4F514WgbuukoEW4LFPi1mp",
+      "plays": 1,
+      "last": "2027-01-02T05:13:31.116Z"
+    },
+    "6VK8OMA2FhX4KoS3QCH7rL": {
+      "name": "Aria Math",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02c918a500a7d16e0cc57bc068",
+      "url": "https://open.spotify.com/track/6VK8OMA2FhX4KoS3QCH7rL",
+      "plays": 1,
+      "last": "2027-01-02T05:18:41.090Z"
+    },
+    "0DDrhNi7QBhJkSK3lL9ghD": {
+      "name": "Axolotl",
+      "artist": "C418",
+      "art": "https://i.scdn.co/image/ab67616d00001e02aa4dda902b4c2120dfc07889",
+      "url": "https://open.spotify.com/track/0DDrhNi7QBhJkSK3lL9ghD",
+      "plays": 1,
+      "last": "2027-01-02T05:23:44.730Z"
+    },
+    "1OuCn2F9BmyTAdM0Jylo9X": {
+      "name": "Paint It Black",
+      "artist": "Wednesday Addams",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f4c83f635f660ccaf6d06de6",
+      "url": "https://open.spotify.com/track/1OuCn2F9BmyTAdM0Jylo9X",
+      "plays": 1,
+      "last": "2027-01-02T05:52:05.827Z"
+    },
+    "1Ojz92vyPK4fJ5K8RVnV5u": {
+      "name": "The Four Seasons: Concerto No. 2 in G Minor, RV 315 \"L'estate\" (summer): III. Presto",
+      "artist": "Antonio Vivaldi, Adrian Chandler, La Serenissima",
+      "art": "https://i.scdn.co/image/ab67616d00001e02577bb481664d06b0b5d5ba58",
+      "url": "https://open.spotify.com/track/1Ojz92vyPK4fJ5K8RVnV5u",
+      "plays": 1,
+      "last": "2027-01-02T05:54:54.125Z"
+    },
+    "2pC9UHkrSWH6lJPkXlMIsI": {
+      "name": "Lucifer's Waltz",
+      "artist": "Secession Studios",
+      "art": "https://i.scdn.co/image/ab67616d00001e0261eb0552afabedca22319d99",
+      "url": "https://open.spotify.com/track/2pC9UHkrSWH6lJPkXlMIsI",
+      "plays": 1,
+      "last": "2027-01-02T05:57:58.625Z"
+    },
+    "2d7C38EFmRjhBoDVQlkBwq": {
+      "name": "Requiem, K. 626 (Ed. Beyer/Levin): IIIa. Dies irae - Live",
+      "artist": "Wolfgang Amadeus Mozart, Berliner Philharmoniker, Claudio Abbado, Swedish Radio Choir, Kay Johannsen",
+      "art": "https://i.scdn.co/image/ab67616d00001e02294e552253536ac3ff9361fb",
+      "url": "https://open.spotify.com/track/2d7C38EFmRjhBoDVQlkBwq",
+      "plays": 1,
+      "last": "2027-01-02T05:59:58.124Z"
     }
   }
 }
