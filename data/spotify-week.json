@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-12-27T05:00:00.000Z",
-  "cursor": "2027-01-01T19:57:45.466Z",
-  "updated": "2027-01-01T20:08:10.609Z",
+  "cursor": "2027-01-01T20:41:02.542Z",
+  "updated": "2027-01-02T01:21:23.873Z",
   "tracks": {
     "6s3fRCeYOdwKDCrC9jI9wT": {
       "name": "Lady Killers II",
@@ -1122,6 +1122,46 @@
       "url": "https://open.spotify.com/track/5Se32hEA9raeboZerywxka",
       "plays": 1,
       "last": "2027-01-01T19:51:53.235Z"
+    },
+    "7cHhlnawdN87aZbjO6LMRN": {
+      "name": "SOUTH ATLANTA BABY",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/7cHhlnawdN87aZbjO6LMRN",
+      "plays": 1,
+      "last": "2027-01-01T20:12:49.838Z"
+    },
+    "0TlLq3lA83rQOYtrqBqSct": {
+      "name": "Nonstop",
+      "artist": "Drake",
+      "art": "https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5",
+      "url": "https://open.spotify.com/track/0TlLq3lA83rQOYtrqBqSct",
+      "plays": 1,
+      "last": "2027-01-01T20:22:02.627Z"
+    },
+    "5SIvP6TdWc9DNvKbENjnYc": {
+      "name": "PHILLY (with Travis Scott)",
+      "artist": "Playboi Carti, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/5SIvP6TdWc9DNvKbENjnYc",
+      "plays": 1,
+      "last": "2027-01-01T20:27:13.640Z"
+    },
+    "3j3SfV4hAcR4XjCvW393Gr": {
+      "name": "POP OUT",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/3j3SfV4hAcR4XjCvW393Gr",
+      "plays": 1,
+      "last": "2027-01-01T20:34:57.642Z"
+    },
+    "6q2PbvM9UEig4r8xku7VIb": {
+      "name": "HBA",
+      "artist": "Playboi Carti",
+      "art": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "url": "https://open.spotify.com/track/6q2PbvM9UEig4r8xku7VIb",
+      "plays": 1,
+      "last": "2027-01-01T20:41:02.542Z"
     }
   }
 }
